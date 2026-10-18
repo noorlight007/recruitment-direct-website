@@ -436,7 +436,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile/Tablet Menu Button */}
-          <button onClick={() => setMobileOpen(!mobileOpen)} className="lg:hidden p-2 text-gray-900 menu-btn">
+          <button onClick={() => setMobileOpen(!mobileOpen)} className="lg:hidden p-2 text-gray-900 menu-btn" aria-label={mobileOpen ? "Close menu" : "Open menu"} aria-expanded={mobileOpen}>
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>

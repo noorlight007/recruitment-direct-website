@@ -166,7 +166,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           .rd-btn-a {
             font-size: 19px !important;
             font-weight: 800 !important;
-            color: #b8860b !important;
+            color: #7a5a06 !important;
             line-height: 1.2 !important;
             display: block !important;
           }

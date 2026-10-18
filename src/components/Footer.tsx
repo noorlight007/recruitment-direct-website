@@ -848,7 +848,7 @@ export default function Footer() {
                   href="/certificates/constructionline-gold-1324569.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Constructionline Gold Certificate (PDF)"
+                  aria-label="View Certificate - Constructionline Gold (PDF)"
                 >
                   <span>View Certificate</span>
                   <span className="rd-btn-arrow">→</span>
@@ -875,7 +875,7 @@ export default function Footer() {
                   href="/certificates/cyber-essentials-4686a995.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Cyber Essentials Certificate (PDF)"
+                  aria-label="View Certificate - Cyber Essentials (PDF)"
                 >
                   <span>View Certificate</span>
                   <span className="rd-btn-arrow">→</span>
@@ -897,7 +897,7 @@ export default function Footer() {
                   href="/certificates/iso-9001-2015-gb2006088.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View ISO 9001:2015 Certificate (PDF)"
+                  aria-label="View Certificate - ISO 9001:2015 (PDF)"
                 >
                   <span>View Certificate</span>
                   <span className="rd-btn-arrow">→</span>
@@ -919,7 +919,7 @@ export default function Footer() {
                   href="/certificates/rec-corporate-membership.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View REC Corporate Membership Certificate (PDF)"
+                  aria-label="View Certificate - REC Corporate Membership (PDF)"
                 >
                   <span>View Certificate</span>
                   <span className="rd-btn-arrow">→</span>
