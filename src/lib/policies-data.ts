@@ -60,7 +60,7 @@ export const policies: PolicyItem[] = [
     status: "live",
     summary:
       "What we collect from job applicants and candidates, why, how long we keep it, and how to exercise your data rights.",
-    effectiveDate: "11 June 2026",
+    effectiveDate: "4 November 2026",
     href: "/candidate-privacy-notice",
     keywords: ["candidate data", "gdpr", "applicant privacy", "article 13"],
   },
@@ -126,7 +126,7 @@ export const policies: PolicyItem[] = [
     status: "live",
     summary:
       "How Recruitment Direct UK Ltd uses AI-assisted tools responsibly in candidate screening, in line with UK GDPR Article 22 and ICO guidance.",
-    effectiveDate: "7 September 2026",
+    effectiveDate: "4 November 2026",
     href: "/ai-automated-decision-making-policy",
     keywords: ["ai automated decision making", "article 22", "automated processing", "ico guidance", "ai ethics", "human review"],
   },

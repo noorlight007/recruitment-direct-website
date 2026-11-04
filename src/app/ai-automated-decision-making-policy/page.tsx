@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import PolicyDocument from "@/components/PolicyDocument";
 import Link from "next/link";
+
+// DPIA approval date shown in section 6.
+const DPIA_APPROVAL_DATE = "4 November 2026";
 
 export const metadata: Metadata = {
   title: "AI & Automated Decision-Making Policy | RDUK",
@@ -24,121 +28,200 @@ export const metadata: Metadata = {
   },
 };
 
+const H2 = "text-xl md:text-2xl font-bold font-heading text-black mb-4";
+const BODY = "space-y-4 text-base md:text-lg text-gray-800 leading-relaxed";
+const LINK = "text-zinc-900 underline hover:text-zinc-800";
+
+function Bullets({ items }: { items: ReactNode[] }) {
+  return (
+    <ul className="space-y-3 mt-2 pl-2">
+      {items.map((item, idx) => (
+        <li key={idx} className="flex items-start gap-3 text-gray-800">
+          <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function AIAutomatedDecisionMakingPolicyPage() {
   return (
     <PolicyDocument
       title="AI & Automated Decision-Making Policy"
-      effectiveDate="7 September 2026"
-      reviewDate="September 2027"
+      version="1.1"
+      effectiveDate="4 November 2026"
+      reviewDate="November 2027"
     >
-      {/* Purpose */}
+      {/* 1. Purpose */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          Purpose
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>1. Purpose</h2>
+        <div className={BODY}>
           <p>
-            RD1 uses AI-assisted tools as part of its candidate screening process, alongside its own recruiters&apos; professional judgement. This policy sets out how that technology is used responsibly, in line with UK GDPR (including Article 22 on automated decision-making), the Equality Act 2010, and current ICO guidance on the use of AI in recruitment.
+            This policy explains how Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) uses artificial intelligence (AI) and automated tools in recruitment, and the safeguards in place for candidates. It is written in line with UK GDPR, the Data Protection Act 2018, the Equality Act 2010 and ICO guidance.
           </p>
         </div>
       </section>
 
-      {/* What AI is, and isn't, used for */}
+      {/* 2. How we use AI */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          What AI Is, and Isn&apos;t, Used For
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>2. How we use AI</h2>
+        <div className={BODY}>
           <p>
-            AI-assisted tools are used to support early-stage screening tasks — such as initial candidate engagement, structured information gathering, and consistent first-pass questioning — helping RD1 process applications efficiently and consistently. AI-assisted output informs, but does not replace, a human recruiter&apos;s judgement: no candidate is rejected from a role, or offered a role, on the basis of an AI-generated output alone, without a human recruiter reviewing the outcome before any decision that has a legal or similarly significant effect on the candidate.
+            We use AI-assisted tools to support early-stage recruitment alongside our consultants&apos; judgement. These tools are used for:
+          </p>
+          <Bullets
+            items={[
+              "AI telephone screening calls with applicants",
+              "automated matching of candidates to vacancies in our applicant tracking system (ATS)",
+              "WhatsApp, SMS and email messages requesting documents from pre-qualified applicants",
+              "updating candidate records in our ATS",
+            ]}
+          />
+          <p className="mt-4">
+            AI output informs, but does not replace, a consultant&apos;s judgement.
           </p>
         </div>
       </section>
 
-      {/* No solely automated decisions with legal effect */}
+      {/* 3. AI telephone screening call */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          No Solely Automated Decisions with Legal Effect
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>3. AI telephone screening call</h2>
+        <div className={BODY}>
           <p>
-            In line with UK GDPR Article 22, RD1 does not make decisions that produce legal effects or similarly significantly affect a candidate (such as a final rejection from a role) based solely on automated processing. A human recruiter reviews the relevant information and makes the final decision.
+            After applying, an applicant may receive an automated AI telephone call. The call asks yes/no questions taken from the job advert, starting with right to work. Calls are not recorded and answers are saved to the candidate&apos;s ATS record.
+          </p>
+          <p>
+            If an applicant answers &ldquo;no&rdquo; to a requirement of the role, the call ends and the outcome is marked Unsuccessful. A consultant checks every Unsuccessful outcome before the application is closed.
+          </p>
+          <p>
+            Applicants who do not answer after three call attempts within 24 hours are marked &ldquo;AI Call &ndash; No Reply&rdquo;. This records that the applicant was not contacted, not that they were unsuccessful, and they remain eligible for future vacancies.
           </p>
         </div>
       </section>
 
-      {/* Fairness and bias */}
+      {/* 4. Automated matching and document requests */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          Fairness and Bias
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>4. Automated matching and document requests</h2>
+        <div className={BODY}>
           <p>
-            RD1 selects and configures its screening tools with the aim of applying the same questions and criteria consistently to every candidate for a given role, to reduce the risk of inconsistent or subjective early-stage screening. RD1 monitors outcomes for signs of unintended bias against candidates with a protected characteristic under the Equality Act 2010, and will adjust or stop using a tool or process found to produce discriminatory outcomes.
+            Our ATS matches candidates&apos; skills, qualifications and availability to vacancies. A consultant reviews every candidate before anyone is submitted to a client.
+          </p>
+          <p>
+            Pre-qualified applicants are asked by WhatsApp to reply with photos or files of their ID and qualifications, or are sent a secure SMS upload link. Applicants who do not reply are emailed the upload form. Documents are saved to the candidate&apos;s ATS record and checked by a consultant.
           </p>
         </div>
       </section>
 
-      {/* Candidate transparency */}
+      {/* 5. No solely automated decisions */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          Candidate Transparency
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>5. No solely automated decisions</h2>
+        <div className={BODY}>
           <p>
-            Candidates are told when an AI-assisted tool forms part of RD1&apos;s screening process for a role, what it is used for, and how to request a human review of any outcome, in line with our{" "}
-            <Link href="/candidate-privacy-notice" className="text-zinc-900 underline hover:text-zinc-800">
+            No candidate is rejected from, or offered, a role on the basis of AI output alone. Every Unsuccessful screening outcome is checked by a consultant, and every candidate is reviewed by a consultant before submission to a client. Decisions with legal or similarly significant effects are made by a person.
+          </p>
+        </div>
+      </section>
+
+      {/* 6. Data Protection Impact Assessment */}
+      <section className="policy-section">
+        <h2 className={H2}>6. Data Protection Impact Assessment</h2>
+        <div className={BODY}>
+          <p>
+            RDUK has completed a Data Protection Impact Assessment (DPIA) covering the AI telephone screening call, automated matching in our ATS and WhatsApp/SMS document requests. It records the personal data processed, the lawful basis, the risks to candidates and the controls applied. It was approved by the Directors on {DPIA_APPROVAL_DATE} and is reviewed annually and before any change to these tools. A copy is available to clients and public sector buyers on request.
+          </p>
+        </div>
+      </section>
+
+      {/* 7. AI provider and data */}
+      <section className="policy-section">
+        <h2 className={H2}>7. AI provider and data</h2>
+        <div className={BODY}>
+          <p>
+            The AI telephone screening call and messaging automation are provided by a specialist AI provider, acting as RDUK&apos;s data processor under a Data Processing Agreement. RDUK remains the data controller.
+          </p>
+          <Bullets
+            items={[
+              <>
+                <strong className="font-semibold text-gray-900">Candidate information:</strong> accessed from our ATS only to carry out the screening. It is not copied, enriched or resold. Results are written back to the candidate&apos;s ATS record.
+              </>,
+              <>
+                <strong className="font-semibold text-gray-900">Telephone responses:</strong> calls are processed in real time and are not recorded. No audio is stored. Transcripts are off by default and, where enabled, are deleted automatically within five days.
+              </>,
+              <>
+                <strong className="font-semibold text-gray-900">Uploaded documents:</strong> documents sent by WhatsApp, SMS upload link or email form are saved directly to the candidate&apos;s ATS record.
+              </>,
+              <>
+                <strong className="font-semibold text-gray-900">Protection:</strong> data is encrypted in transit and at rest, with role-based access, restricted administrative privileges, monitoring and audit logs. Any breach is notified to RDUK without undue delay.
+              </>,
+              <>
+                <strong className="font-semibold text-gray-900">AI training:</strong> candidate information, call responses and uploaded documents are not used to train or fine-tune AI models.
+              </>,
+            ]}
+          />
+          <p className="mt-4">
+            AI-processed personal data is governed by RDUK&apos;s{" "}
+            <Link href="/privacy-policy" className={LINK}>
+              Privacy Policy
+            </Link>
+            ,{" "}
+            <Link href="/candidate-privacy-notice" className={LINK}>
               Candidate Privacy Notice
+            </Link>{" "}
+            and{" "}
+            <Link href="/data-retention-policy" className={LINK}>
+              Data Retention &amp; Deletion Policy
             </Link>
             .
           </p>
         </div>
       </section>
 
-      {/* Data used by AI tools */}
+      {/* 8. Fairness */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          Data Used by AI Tools
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>8. Fairness</h2>
+        <div className={BODY}>
           <p>
-            Personal data processed by AI-assisted screening tools is handled in line with RD1&apos;s{" "}
-            <Link href="/privacy-policy" className="text-zinc-900 underline hover:text-zinc-800">
-              Privacy Policy
-            </Link>
-            ,{" "}
-            <Link href="/candidate-privacy-notice" className="text-zinc-900 underline hover:text-zinc-800">
-              Candidate Privacy Notice
-            </Link>
-            , and{" "}
-            <Link href="/data-retention-policy" className="text-zinc-900 underline hover:text-zinc-800">
-              Data Retention &amp; Deletion Policy
-            </Link>{" "}
-            — the same standards that apply to all other candidate data RD1 holds.
+            AI tools apply the same questions and criteria to every candidate for a role. We monitor outcomes for bias against protected characteristics under the Equality Act 2010, and will adjust or stop using any tool found to produce discriminatory outcomes.
           </p>
         </div>
       </section>
 
-      {/* Candidate rights */}
+      {/* 9. Transparency and candidate rights */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          Candidate Rights
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>9. Transparency and candidate rights</h2>
+        <div className={BODY}>
           <p>
-            Any candidate can ask for a screening decision to be reviewed by a human recruiter, ask what role AI played in their application process, or object to automated processing, by contacting RD1 via accounts@rd1.co.uk.
+            Candidates are told when AI forms part of screening, what it is used for and how to request a review. Candidates may:
+          </p>
+          <Bullets
+            items={[
+              "ask for a consultant call instead of the AI call",
+              "ask for a human review of any screening outcome",
+              "ask what role AI played in their application",
+              "object to automated processing",
+            ]}
+          />
+          <p className="mt-4">
+            Requests:{" "}
+            <a href="mailto:accounts@rd1.co.uk" className={LINK}>
+              accounts@rd1.co.uk
+            </a>{" "}
+            or{" "}
+            <a href="tel:+441324613198" className={LINK}>
+              01324 613198
+            </a>
+            .
           </p>
         </div>
       </section>
 
-      {/* Responsibility */}
+      {/* 10. Responsibility and review */}
       <section className="policy-section">
-        <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-          Responsibility
-        </h2>
-        <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
+        <h2 className={H2}>10. Responsibility and review</h2>
+        <div className={BODY}>
           <p>
-            The Directors are responsible for approving any AI-assisted tool used in RD1&apos;s recruitment process, for monitoring it for fairness and accuracy, and for reviewing this policy as the technology or relevant guidance develops.
+            The Directors approve AI tools before use, monitor them for fairness and accuracy, and review this policy annually or when tools or guidance change.
           </p>
         </div>
       </section>
