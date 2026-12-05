@@ -31,11 +31,11 @@ const openSans = Open_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://rd1.co.uk"),
-  title: "Recruitment Agency Scotland & UK | Recruitment Direct UK Ltd",
-  description: "Recruitment Direct UK supplies temporary, contract and permanent staff across Scotland and the UK, including Construction, Engineering, Logistics, Healthcare and Education Staff.",
+  title: "Recruitment & Staffing Agency Scotland & UK | RD1",
+  description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
   openGraph: {
-    title: "Recruitment Agency Scotland & UK | Recruitment Direct UK Ltd",
-    description: "Recruitment Direct UK supplies temporary, contract and permanent staff across Scotland and the UK, including Construction, Engineering, Logistics, Healthcare and Education Staff.",
+    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
+    description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
     type: "website",
     images: [
       {
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Recruitment Agency Scotland & UK | Recruitment Direct UK Ltd",
-    description: "Recruitment Direct UK supplies temporary, contract and permanent staff across Scotland and the UK, including Construction, Engineering, Logistics, Healthcare and Education Staff.",
+    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
+    description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
     images: ["https://rd1.co.uk/images/og-image.png"],
   },
 };
