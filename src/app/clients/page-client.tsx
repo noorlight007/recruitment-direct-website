@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
 import FindStaffButton from "@/components/FindStaffButton";
+import EmployerEnquiryLinks from "@/components/EmployerEnquiryLinks";
 import {
   Clock,
   ShieldAlert,
@@ -93,7 +94,7 @@ export default function ClientsPageClient() {
             transition={{ delay: 0.05 }}
             className="font-sans font-heading font-semibold text-foreground tracking-[-0.3px] text-white leading-[1.2] mb-6"
           >
-            Professional Workforce Supply
+            Temporary, Contract and Permanent Staffing for UK Employers
           </motion.h1>
 
           <motion.p
@@ -101,7 +102,7 @@ export default function ClientsPageClient() {
             transition={{ delay: 0.1 }}
             className="text-white/60 text-lg md:text-xl max-w-2xl mx-auto mb-8"
           >
-            Providing end-to-end recruitment services to help businesses hire the right talent quickly, compliantly, and cost-effectively.
+            Hire tradespeople, site managers, engineers and other specialist staff for urgent cover, longer projects or permanent roles. Share your role, location and start date and our team will discuss availability and rates.
           </motion.p>
 
           <motion.div
@@ -116,6 +117,9 @@ export default function ClientsPageClient() {
               Why Choose RDUK
             </Link>
           </motion.div>
+          <div className="mt-6 text-white">
+            <EmployerEnquiryLinks />
+          </div>
         </div>
       </section>
 

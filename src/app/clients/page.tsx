@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import ClientsPageClient from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Client Staffing Services | Recruitment Direct UK Ltd",
-  description: "Find temporary, contract and permanent staffing solutions across the UK. Partner with RDUK to fulfill your business workforce requirements.",
+  title: "Staffing Services for UK Employers | RD1",
+  description: "Hire temporary, contract and permanent staff across the UK. Get help sourcing tradespeople, site managers, engineers and other specialists from Recruitment Direct UK.",
   alternates: {
     canonical: "https://rd1.co.uk/clients",
   },
   openGraph: {
-    title: "Client Staffing Services | Recruitment Direct UK Ltd",
-    description: "Find temporary, contract and permanent staffing solutions across the UK. Partner with RDUK to fulfill your business workforce requirements.",
+    title: "Staffing Services for UK Employers | RD1",
+    description: "Hire temporary, contract and permanent staff across the UK. Get help sourcing tradespeople, site managers, engineers and other specialists from Recruitment Direct UK.",
     url: "https://rd1.co.uk/clients",
     type: "website",
     images: [
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Client Staffing Services | Recruitment Direct UK Ltd",
-    description: "Find temporary, contract and permanent staffing solutions across the UK.",
+    title: "Staffing Services for UK Employers | RD1",
+    description: "Hire temporary, contract and permanent staff across the UK.",
   },
 };
 

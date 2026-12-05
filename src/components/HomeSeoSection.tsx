@@ -1,4 +1,5 @@
 import Link from "next/link";
+import EmployerEnquiryLinks from "./EmployerEnquiryLinks";
 
 const SCOTTISH_HUBS = [
   { name: "Edinburgh", slug: "edinburgh" },
@@ -19,7 +20,7 @@ const SECTOR_LINKS = [
   { name: "Engineering", href: "/engineering-recruitment-agency" },
   { name: "Civil Engineering", href: "/civil-engineering-recruitment-agency" },
   { name: "Facilities Management", href: "/facilities-management-recruitment-agency" },
-  { name: "Logistics", href: "/logistics-recruitment-agency" },
+  { name: "Logistics in England", href: "/logistics-recruitment-agency" },
   { name: "Healthcare", href: "/healthcare-recruitment-agency" },
   { name: "Education", href: "/education-recruitment-agency" },
   { name: "Hospitality", href: "/hospitality-recruitment-agency" },
@@ -30,14 +31,14 @@ const SECTOR_LINKS = [
 
 export const HOME_FAQS = [
   {
-    question: "Which areas of Scotland does Recruitment Direct UK cover?",
+    question: "Where in the UK can employers hire staff?",
     answer:
       "We supply staff across Scotland from our base in Linlithgow, including Edinburgh, Glasgow, Aberdeen, Inverness, Falkirk and Livingston, and we also recruit across England, Wales and Northern Ireland.",
   },
   {
     question: "What types of recruitment do you offer?",
     answer:
-      "We supply temporary, contract and permanent staff across construction, engineering, facilities management, logistics, healthcare, education, hospitality, renewable energy, IT and commercial roles.",
+      "We supply temporary, contract and permanent staff across construction, engineering, facilities management, healthcare, education, hospitality, renewable energy, IT and commercial roles. We also support logistics recruitment in England.",
   },
   {
     question: "How are your temporary and contract workers paid?",
@@ -56,20 +57,23 @@ export default function HomeSeoSection() {
     <section className="bg-white border-t border-gray-100 py-16 px-4 sm:px-6 text-[#121212]">
       <div className="max-w-6xl mx-auto">
         <h2 className="font-heading text-2xl md:text-4xl font-bold tracking-tight mb-5">
-          Recruitment Agency in Scotland and the UK
+          Hire Temporary, Contract and Permanent Staff Across the UK
         </h2>
         <div className="space-y-4 text-base md:text-lg text-gray-700 leading-relaxed max-w-4xl">
           <p>
-            Recruitment Direct UK Ltd is a Scottish recruitment agency based in Linlithgow, supplying temporary, contract and permanent staff to employers across Scotland and the rest of the UK since 2006. We work with clients in construction, engineering, facilities management, logistics, healthcare, education and more.
+            Recruitment Direct UK Ltd is a Scottish recruitment agency based in Linlithgow, supplying temporary, contract and permanent staff to employers across Scotland and the rest of the UK since 2006. We supply skilled trades and site managers for construction projects, help facilities teams cover shifts and recruit engineering and technical staff for longer assignments.
           </p>
           <p>
-            Every worker we supply is paid through PAYE or engaged directly under CIS, and we hold REC Corporate Membership, ISO 9001 and Constructionline Gold. Whether you need one skilled tradesperson tomorrow or a team for a long-term project, tell us the role, the location and how many.
+            Tell us the role, site location, start date and how many people you need. Our recruitment team will discuss availability, skills and rates. We hold REC Corporate Membership, ISO 9001 and Constructionline Gold.
           </p>
         </div>
 
+        <div className="mt-6 rounded-xl border border-gray-200 px-4 py-4">
+          <EmployerEnquiryLinks />
+        </div>
         <div className="grid md:grid-cols-2 gap-10 mt-10">
           <div>
-            <h3 className="font-heading text-xl font-bold mb-3">Recruitment agencies across Scotland</h3>
+            <h3 className="font-heading text-xl font-bold mb-3">Recruitment across Scotland and the UK</h3>
             <ul className="flex flex-wrap gap-2 list-none p-0 m-0">
               {SCOTTISH_HUBS.map((c) => (
                 <li key={c.slug}>
@@ -78,6 +82,16 @@ export default function HomeSeoSection() {
                     className="inline-block rounded-full border border-gray-200 px-4 py-1.5 text-sm font-medium hover:bg-gray-50"
                   >
                     {c.name}
+                  </Link>
+                </li>
+              ))}
+              {["England", "Wales", "Northern Ireland"].map((country) => (
+                <li key={country}>
+                  <Link
+                    href={`/locations/${country.toLowerCase().replaceAll(" ", "-")}`}
+                    className="inline-block rounded-full border border-gray-200 px-4 py-1.5 text-sm font-medium hover:bg-gray-50"
+                  >
+                    {country}
                   </Link>
                 </li>
               ))}
