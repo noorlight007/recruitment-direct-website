@@ -29,13 +29,18 @@ describe("employer analytics", () => {
     trackEmployerSubmission("existing_client_order");
     trackEmployerSubmission("find_staff");
 
-    expect(analyticsWindow.dataLayer).toEqual([
-      { event: "employer_phone_click" },
-      { event: "employer_whatsapp_click" },
-      { event: "employer_enquiry_start" },
-      { event: "employer_lead_submitted", enquiry_type: "new_client_quote" },
-      { event: "employer_order_submitted", enquiry_type: "existing_client_order" },
-      { event: "employer_lead_submitted", enquiry_type: "find_staff" },
+    const commands = analyticsWindow.dataLayer?.map((entry) => Array.from(entry as ArrayLike<unknown>));
+    const expectedDestination = { send_to: "G-Q6Z221Z9M8" };
+
+    expect(commands).toEqual([
+      ["js", expect.any(Date)],
+      ["config", "G-Q6Z221Z9M8"],
+      ["event", "employer_phone_click", expectedDestination],
+      ["event", "employer_whatsapp_click", expectedDestination],
+      ["event", "employer_enquiry_start", expectedDestination],
+      ["event", "generate_lead", { ...expectedDestination, enquiry_type: "new_client_quote" }],
+      ["event", "employer_order_submitted", { ...expectedDestination, enquiry_type: "existing_client_order" }],
+      ["event", "generate_lead", { ...expectedDestination, enquiry_type: "find_staff" }],
     ]);
   });
 });

@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Script from "next/script";
-import { readCookieConsent, saveCookieConsent, trackEmployerContact, type CookieConsent } from "@/lib/employer-analytics";
+import { ga4MeasurementId, readCookieConsent, saveCookieConsent, startEmployerAnalytics, trackEmployerContact, type CookieConsent } from "@/lib/employer-analytics";
 
 export default function CookieBanner() {
   const [consent, setConsent] = useState<CookieConsent | null | undefined>(undefined);
@@ -14,6 +14,7 @@ export default function CookieBanner() {
 
   useEffect(() => {
     if (consent !== "accepted") return;
+    startEmployerAnalytics();
 
     function trackContactClick(event: MouseEvent) {
       if (event.defaultPrevented || !(event.target instanceof Element)) return;
@@ -34,17 +35,23 @@ export default function CookieBanner() {
 
   if (consent === "accepted") {
     return (
-      <Script
-        id="gtm-script"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{
-          __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});w[l].push({event:'rd1_analytics_ready'});var f=d.getElementsByTagName(s)[0],
+      <>
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${ga4MeasurementId}`}
+          strategy="afterInteractive"
+        />
+        <Script
+          id="gtm-script"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-PWQ7VMJC');`,
-        }}
-      />
+          }}
+        />
+      </>
     );
   }
 

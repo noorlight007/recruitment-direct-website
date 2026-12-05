@@ -34,30 +34,55 @@ export function saveCookieConsent(status: CookieConsent) {
   }
 }
 
+export const ga4MeasurementId = "G-Q6Z221Z9M8";
+
+type AnalyticsCommand =
+  | [command: "js", loadedAt: Date]
+  | [command: "config", measurementId: string]
+  | [command: "event", name: string, parameters: { send_to: string; enquiry_type?: string }];
+
 const contactEvents = {
   phone: "employer_phone_click",
   whatsapp: "employer_whatsapp_click",
   web: "employer_enquiry_start",
 } as const;
 
+let analyticsStarted = false;
+
+export function startEmployerAnalytics() {
+  if (analyticsStarted || readCookieConsent() !== "accepted") return;
+  analyticsStarted = true;
+  try {
+    queueAnalytics("js", new Date());
+    queueAnalytics("config", ga4MeasurementId);
+  } catch {
+    // A tag failure must never interrupt the website.
+  }
+}
+
 export function trackEmployerContact(channel: keyof typeof contactEvents) {
-  pushEmployerEvent({ event: contactEvents[channel] });
+  pushEmployerEvent(contactEvents[channel]);
 }
 
 export function trackEmployerSubmission(kind: "new_client_quote" | "existing_client_order" | "find_staff") {
-  pushEmployerEvent({
-    event: kind === "existing_client_order" ? "employer_order_submitted" : "employer_lead_submitted",
-    enquiry_type: kind,
-  });
+  pushEmployerEvent(kind === "existing_client_order" ? "employer_order_submitted" : "generate_lead", kind);
 }
 
-function pushEmployerEvent(event: { event: string; enquiry_type?: string }) {
+function pushEmployerEvent(eventName: string, enquiryType?: string) {
   if (readCookieConsent() !== "accepted") return;
-
   try {
-    const analyticsWindow = window as Window & { dataLayer?: unknown[] };
-    (analyticsWindow.dataLayer ??= []).push(event);
+    startEmployerAnalytics();
+    queueAnalytics("event", eventName, {
+      send_to: ga4MeasurementId,
+      ...(enquiryType ? { enquiry_type: enquiryType } : {}),
+    });
   } catch {
     // A tag failure must never interrupt an enquiry or navigation.
   }
+}
+
+function queueAnalytics(...command: AnalyticsCommand) {
+  const analyticsWindow = window as Window & { dataLayer?: unknown[] };
+  // The Google tag reads command arguments from this shared data layer.
+  if (command.length) (analyticsWindow.dataLayer ??= []).push(arguments);
 }
