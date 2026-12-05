@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import HospitalityAgencyPage from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Hospitality Recruitment Agency UK | Recruitment Direct UK",
-  description: "Hospitality Recruitment Agency supplying chefs, waiting staff, kitchen assistants and bar staff across the UK. Trusted since 2006.",
+  title: "Hospitality Recruitment Agency UK | Hire Staff | RD1",
+  description: "Hire chefs, kitchen assistants, waiting staff and housekeepers for venues and events. Request seasonal, temporary or permanent hospitality staff.",
   alternates: { canonical: "https://rd1.co.uk/hospitality-recruitment-agency" },
   robots: {
     index: true,
@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Hospitality Recruitment Agency UK | Recruitment Direct UK",
-    description: "Hospitality Recruitment Agency supplying temporary, contract and permanent chefs, waiting staff, kitchen assistants and bar staff across the UK.",
+    title: "Hospitality Recruitment Agency UK | Hire Staff | RD1",
+    description: "Hire chefs, kitchen assistants, waiting staff and housekeepers for venues and events. Request seasonal, temporary or permanent hospitality staff.",
     url: "https://rd1.co.uk/hospitality-recruitment-agency",
     images: [
       {
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hospitality Recruitment Agency UK | Recruitment Direct UK",
-    description: "Hospitality Recruitment Agency supplying temporary, contract and permanent chefs, waiting staff, kitchen assistants and bar staff across the UK.",
+    title: "Hospitality Recruitment Agency UK | Hire Staff | RD1",
+    description: "Hire chefs, kitchen assistants, waiting staff and housekeepers for venues and events. Request seasonal, temporary or permanent hospitality staff.",
     images: ["https://rd1.co.uk/images/Hospitalitys.png"],
   },
 };

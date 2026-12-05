@@ -7,12 +7,12 @@ import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
 
 export const metadata: Metadata = {
-  title: "Our Locations | Recruitment Direct UK",
-  description: "Find our office locations and recruitment services across England, Scotland, Wales, Ireland and Northern Ireland.",
+  title: "Recruitment Coverage Across the UK & Ireland | RD1",
+  description: "Find temporary, contract and permanent recruitment coverage by country, town or city. RD1 recruits from its Linlithgow office.",
   alternates: { canonical: "https://rd1.co.uk/locations" },
   openGraph: {
-    title: "Our Locations | Recruitment Direct UK",
-    description: "Find our office locations and recruitment services across England, Scotland, Wales, Ireland and Northern Ireland.",
+    title: "Recruitment Coverage Across the UK & Ireland | RD1",
+    description: "Find temporary, contract and permanent recruitment coverage by country, town or city. RD1 recruits from its Linlithgow office.",
     url: "https://rd1.co.uk/locations",
     type: "website",
   },
@@ -75,10 +75,10 @@ export default function LocationsPage() {
             </nav>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 sm:mb-6 leading-tight">
-              Our Recruitment Locations
+              Find Staff by Location
             </h1>
             <p className="text-base sm:text-lg text-white/80 leading-relaxed mb-8 sm:mb-12">
-              Recruitment Direct UK provides temporary, contract, and permanent staffing services nationwide. Explore our coverage map and local recruitment hubs.
+              Find recruitment coverage for your worksite. Choose a town or city to see local assignment guidance, sectors and ways to request staff from our Linlithgow team.
             </p>
 
             {/* Interactive Map (Client-side) */}

@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import ITTechSectorPageClient from "./page-client";
 
 export const metadata: Metadata = {
-  title: "IT & Technology Recruitment Agency | Tech Staffing UK | RDUK",
-  description: "Recruitment Direct UK supplies IT support, developers, network engineers, cloud, and digital tech professionals for contract and permanent jobs.",
+  title: "IT & Technology Recruitment Agency UK | RD1",
+  description: "Hire IT support engineers, developers, data analysts and infrastructure specialists. Discuss technology contractors and permanent UK appointments.",
   alternates: { canonical: "https://rd1.co.uk/it-technology-recruitment-agency" },
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "IT & Technology Recruitment Agency | Tech Staffing UK | RDUK",
-    description: "Recruitment Direct UK recruits and supplies IT support, developers, network engineers, cloud, and digital tech professionals for temporary, contract, and permanent jobs.",
+    title: "IT & Technology Recruitment Agency UK | RD1",
+    description: "Hire IT support engineers, developers, data analysts and infrastructure specialists. Discuss technology contractors and permanent UK appointments.",
     url: "https://rd1.co.uk/it-technology-recruitment-agency",
     siteName: "Recruitment Direct UK",
     type: "website",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "IT & Technology Recruitment Agency | Tech Staffing UK | RDUK",
-    description: "Recruitment Direct UK recruits and supplies IT support, developers, network engineers, cloud, and digital tech professionals for temporary, contract, and permanent jobs.",
+    title: "IT & Technology Recruitment Agency UK | RD1",
+    description: "Hire IT support engineers, developers, data analysts and infrastructure specialists. Discuss technology contractors and permanent UK appointments.",
     images: ["https://rd1.co.uk/logo.png"],
   }
 };

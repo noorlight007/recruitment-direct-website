@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import LogisticsSectorPageClient from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Logistics Recruitment Agency | Driver Supply UK | RDUK",
-  description: "Recruitment Direct UK recruits and supplies HGV drivers, warehouse operatives, and logistics support staff for temporary, contract, and permanent jobs.",
+  title: "Logistics Recruitment Agency England | Driver Hire | RD1",
+  description: "Hire construction and HGV drivers in England. Request tipper, mixer and site driver cover with clear vehicle, licence and shift requirements.",
   alternates: { canonical: "https://rd1.co.uk/logistics-recruitment-agency" },
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "Logistics Recruitment Agency | Driver Supply UK | RDUK",
-    description: "Recruitment Direct UK recruits and supplies HGV drivers, tipper drivers, concrete mixer drivers, and logistics personnel for temporary and contract work.",
+    title: "Logistics Recruitment Agency England | Driver Hire | RD1",
+    description: "Hire construction and HGV drivers in England. Request tipper, mixer and site driver cover with clear vehicle, licence and shift requirements.",
     url: "https://rd1.co.uk/logistics-recruitment-agency",
     siteName: "Recruitment Direct UK",
     type: "website",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Logistics Recruitment Agency | Driver Supply UK | RDUK",
-    description: "Recruitment Direct UK recruits and supplies HGV drivers, tipper drivers, concrete mixer drivers, and logistics personnel for temporary and contract work.",
+    title: "Logistics Recruitment Agency England | Driver Hire | RD1",
+    description: "Hire construction and HGV drivers in England. Request tipper, mixer and site driver cover with clear vehicle, licence and shift requirements.",
     images: ["https://rd1.co.uk/logo.png"],
   }
 };

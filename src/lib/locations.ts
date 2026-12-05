@@ -35,6 +35,9 @@ export interface LocationData {
   /** Sector slugs that matter most locally, max 3, most important first. */
   prioritySectors?: string[];
 
+  /** Sector labels carried through from the original town data. */
+  localSectors?: string[];
+
   /** Named industrial estates / business parks. 2-4 items. */
   employmentSites?: string[];
 

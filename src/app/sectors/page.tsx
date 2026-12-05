@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import SectorsPageClient from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Sectors We Recruit For | Recruitment Direct UK",
+  title: "Specialist Recruitment for UK Employers | RD1",
   description:
-    "Explore the core industries we support across Scotland and the UK, including construction, logistics, healthcare, engineering, and more.",
+    "Find specialist recruitment for construction trades, engineering, facilities management, healthcare, education, technology and other UK employers.",
   alternates: {
     canonical: "https://rd1.co.uk/sectors",
   },
   openGraph: {
-    title: "Sectors We Recruit For | Recruitment Direct UK",
+    title: "Specialist Recruitment for UK Employers | RD1",
     description:
-      "Explore the core industries we support across Scotland and the UK, including construction, logistics, healthcare, engineering, and more.",
+      "Find specialist recruitment for construction trades, engineering, facilities management, healthcare, education, technology and other UK employers.",
     url: "https://rd1.co.uk/sectors",
     siteName: "Recruitment Direct UK",
     type: "website",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sectors We Recruit For | Recruitment Direct UK",
+    title: "Specialist Recruitment for UK Employers | RD1",
     description:
-      "Explore the core industries we support across Scotland and the UK, including construction, logistics, healthcare, engineering, and more.",
+      "Find specialist recruitment for construction trades, engineering, facilities management, healthcare, education, technology and other UK employers.",
     images: ["https://rd1.co.uk/images/og-image.png"],
   },
 };

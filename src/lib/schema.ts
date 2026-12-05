@@ -34,19 +34,22 @@ export const organizationSchema = () => ({
   ],
 });
 
-export const employmentAgencySchema = (loc: LocationData) => ({
+export const locationServiceSchema = (loc: LocationData) => ({
   '@context': 'https://schema.org',
-  '@type': 'EmploymentAgency',
-  '@id': `${SITE}/locations/${loc.country}/${loc.slug}/#business`,
-  name: `Recruitment Direct UK — ${loc.name}`,
+  '@type': 'Service',
+  serviceType: 'Temporary, contract and permanent recruitment',
+  name: `Recruitment services in ${loc.name}`,
   url: `${SITE}/locations/${loc.country}/${loc.slug}`,
-  parentOrganization: { '@id': `${SITE}/#organization` },
-  telephone: '+441324613198',
-  email: 'sales@rd1.co.uk',
-  priceRange: '££',
-  address: HQ_ADDRESS,
+  provider: {
+    '@type': 'EmploymentAgency',
+    '@id': `${SITE}/#organization`,
+    name: 'Recruitment Direct UK Ltd',
+    url: SITE,
+    telephone: '+441324613198',
+    address: HQ_ADDRESS,
+  },
   areaServed: {
-    '@type': 'City',
+    '@type': 'Place',
     name: loc.name,
     containedInPlace: {
       '@type': 'AdministrativeArea',

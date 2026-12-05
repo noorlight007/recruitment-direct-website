@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import ConstructionAgencyPage from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Construction Recruitment Agency UK | Recruitment Direct UK",
-  description: "Construction Recruitment Agency supplying temporary, contract and permanent construction professionals across the UK and Ireland. Trusted since 2006.",
+  title: "Construction Recruitment Agency UK | Site Trades | RD1",
+  description: "Hire CSCS labourers, joiners, electricians, groundworkers or site managers. Temporary labour hire, project teams and permanent construction recruitment.",
   alternates: { canonical: "https://rd1.co.uk/construction-recruitment-agency" },
   robots: {
     index: true,
@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Construction Recruitment Agency UK | Recruitment Direct UK",
-    description: "Construction Recruitment Agency supplying temporary, contract and permanent construction professionals across the UK and Republic of Ireland.",
+    title: "Construction Recruitment Agency UK | Site Trades | RD1",
+    description: "Hire CSCS labourers, joiners, electricians, groundworkers or site managers. Temporary labour hire, project teams and permanent construction recruitment.",
     url: "https://rd1.co.uk/construction-recruitment-agency",
     images: [
       {
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Construction Recruitment Agency UK | Recruitment Direct UK",
-    description: "Construction Recruitment Agency supplying temporary, contract and permanent construction professionals across the UK and Republic of Ireland.",
+    title: "Construction Recruitment Agency UK | Site Trades | RD1",
+    description: "Hire CSCS labourers, joiners, electricians, groundworkers or site managers. Temporary labour hire, project teams and permanent construction recruitment.",
     images: ["https://rd1.co.uk/images/construction-recruitment-agency.webp"],
   },
 };

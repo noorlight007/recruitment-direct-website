@@ -143,14 +143,17 @@ export const REAL_LOCATIONS: LocationData[] = cities.map((base) => ({
   country: base.countrySlug as CountrySlug,
   region: base.widerArea,
   hubSlug: base.hubSlug,
-  districts: base.areas && base.areas.length > 0 ? base.areas : undefined,
+  districts: base.isHub || base.employmentSites?.length ? base.areas : undefined,
+  employmentSites: base.employmentSites,
+  transport: base.transport,
+  localSectors: base.localSectors,
 }));
 
 // Merge enriched data over base locations
 export const LOCATIONS: LocationData[] = [
   ...REAL_LOCATIONS.map((base) => {
-    const enriched = ENRICHED.find((e) => e.slug === base.slug);
+    const enriched = ENRICHED.find((e) => e.country === base.country && e.slug === base.slug);
     return enriched ? { ...base, ...enriched } : base;
   }),
-  ...ENRICHED.filter((e) => !REAL_LOCATIONS.some((base) => base.slug === e.slug)),
+  ...ENRICHED.filter((e) => !REAL_LOCATIONS.some((base) => base.country === e.country && base.slug === e.slug)),
 ];

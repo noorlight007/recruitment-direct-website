@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import PageClient from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Our Recruitment Services | RDUK",
-  description: "Explore our full range of staffing services including temporary, contract, and permanent solutions.",
+  title: "Recruitment Services for UK Employers | RD1",
+  description: "Hire temporary staff, contract project teams or permanent employees. Explore UK recruitment for trades, engineering, facilities and specialist roles.",
   alternates: {
     canonical: "https://rd1.co.uk/services",
   },
