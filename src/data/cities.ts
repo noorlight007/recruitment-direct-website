@@ -27,6 +27,9 @@ export type CityPageData = {
   isHub?: boolean;
   hubSlug?: string;
   widerArea: string;
+  employmentSites?: string[];
+  transport?: string[];
+  localSectors?: string[];
 };
 
 const sectorDefinitions = [
@@ -784,6 +787,9 @@ function createTown(config: {
     isHub: false,
     hubSlug: config.hubSlug,
     widerArea: config.widerArea,
+    employmentSites: config.employers,
+    transport: config.infrastructure,
+    localSectors: config.mainSectors,
   };
 }
 

@@ -46,10 +46,10 @@ export default async function FindStaffPage({ searchParams }: Props) {
           <div className="text-center mb-8">
             <span className="not-found-badge mb-3">Client Enquiry</span>
             <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-2 mb-3">
-              Find Staff Fast
+              Request Staff for Your Business
             </h1>
             <p className="text-base sm:text-lg text-[#d6d6d6]">
-              Tell us what you need. Sourcing screened temporary, contract and permanent workers across the UK 24/7.
+              Share the role, location, headcount and start date. Our recruitment team will discuss rates and availability for temporary, contract or permanent staff.
             </p>
           </div>
 

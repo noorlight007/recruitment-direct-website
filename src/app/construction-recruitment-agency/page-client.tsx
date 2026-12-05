@@ -80,18 +80,18 @@ export default function ConstructionAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                We support construction companies, principal contractors, developers, civil engineering contractors, infrastructure providers, utilities, local authorities and house builders by supplying skilled construction professionals for projects of every size.
+                Request CSCS labourers, joiners, electricians, groundworkers or site managers. We support principal contractors, housebuilders, civil engineering teams and public-sector employers with short-term cover, project labour hire and permanent recruitment.
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you require a single skilled tradesperson, site manager, project engineer or an entire project workforce, our experienced recruitment consultants combine construction recruitment expertise with AI-powered candidate search to identify suitable candidates quickly, with every shortlisted applicant consultant verified before submission.
+                Give us the site postcode, trade, start date, hours and headcount. Include the CSCS card or trade qualifications, site induction and any plant tickets the assignment requires. Our team will discuss availability and rates.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
                   AI Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
+                <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
                 </Link>
               </div>
@@ -618,7 +618,7 @@ export default function ConstructionAgencyPage() {
                 <Link href="/ai-hire-now" className={goldButtonClass}>
                   AI Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
+                <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
                 </Link>
                 <a href="tel:01324613198" className={goldButtonClass}>

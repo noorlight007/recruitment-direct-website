@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 import { cities } from "@/data/cities";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
+import EmployerEnquiryLinks from "@/components/EmployerEnquiryLinks";
 
 type CountryPageProps = {
   params: Promise<{
@@ -14,6 +15,44 @@ type CountryPageProps = {
 
 // Valid countries list
 const VALID_COUNTRIES = ["scotland", "england", "wales", "northern-ireland", "republic-of-ireland"];
+
+const COUNTRY_CONTENT: Record<string, { description: string; paragraphs: string[] }> = {
+  scotland: {
+    description: "Hire skilled trades, site managers, engineers and facilities staff across Scotland. Speak to our Linlithgow team for temporary, contract or permanent recruitment.",
+    paragraphs: [
+      "Based in Linlithgow, Recruitment Direct UK recruits skilled tradespeople, site managers, engineers and facilities staff for employers across Scotland. Our location pages cover the Central Belt, the north-east and the Highlands.",
+      "For work spread across several sites, give us the postcode and start time for each site. For island assignments, include ferry or flight schedules and any accommodation you provide.",
+    ],
+  },
+  england: {
+    description: "Find staff across England for construction, property maintenance, engineering and logistics. Hire for a single shift, a project or a permanent vacancy.",
+    paragraphs: [
+      "We recruit across England for site trades, technical teams, property maintenance and logistics. You can request short-term cover, a crew for a project or support with a permanent hire.",
+      "Start with your closest town or city below. If the role moves between locations, give us the first reporting point, the shift pattern and any requirements for a vehicle or trade tickets.",
+    ],
+  },
+  wales: {
+    description: "Recruit staff in Wales for construction, engineering, building maintenance and other roles. Share your site, shift dates and qualifications with RD1.",
+    paragraphs: [
+      "We support Welsh employers hiring for site work, technical maintenance and facilities teams. Browse Cardiff and nearby towns for help briefing a local assignment.",
+      "Share the working location, whether it is at a city premises or part of a contract with sites in several towns. Mention any Welsh-language requirements or specialist qualifications in the role brief.",
+    ],
+  },
+  "northern-ireland": {
+    description: "Request temporary, contract or permanent staff in Belfast and across Northern Ireland. Speak to RD1 about trades, engineering and facilities recruitment.",
+    paragraphs: [
+      "Find trades, engineering and facilities staff for projects and cover across Northern Ireland. The local pages below cover Belfast and towns from the North Coast to the border.",
+      "Give us the town, site access and qualifications. If the role involves work in the Republic of Ireland as well, include both work locations and the expected work pattern.",
+    ],
+  },
+  "republic-of-ireland": {
+    description: "Recruit temporary, contract or permanent staff in Dublin and neighbouring areas. Tell RD1 about the role, work location and project dates.",
+    paragraphs: [
+      "For employers in Dublin and neighbouring areas, we can discuss temporary staffing, contract assignments and permanent recruitment. Use the local pages to find the closest area to your premises.",
+      "Include the Eircode, start date, hours and any qualifications required. For work across more than one site, specify where staff report first and how travel between premises is arranged.",
+    ],
+  },
+};
 
 export function generateStaticParams() {
   return VALID_COUNTRIES.map((slug) => ({ country: slug }));
@@ -45,10 +84,7 @@ export async function generateMetadata({
   const fullTitle = `Recruitment Agency in ${countryName} | Temporary & Permanent Staff`;
   // Keep under ~60 characters so Google doesn't cut the title.
   const pageTitle = fullTitle.length <= 62 ? fullTitle : `Recruitment Agency in ${countryName} | RDUK`;
-  const pageDescription =
-    normalizedCountry === "scotland"
-      ? "Recruitment Direct UK is a Scottish recruitment agency supplying temporary, contract and permanent staff across Scotland since 2006. Call 01324 613198."
-      : `Recruitment Direct UK supplies temporary, contract and permanent staff across ${countryName}. Explore our local recruitment hubs or call 01324 613198.`;
+  const pageDescription = COUNTRY_CONTENT[normalizedCountry].description;
 
   return {
     title: pageTitle,
@@ -129,6 +165,7 @@ export default async function CountryLocationsPage({
     permanentRedirect("/locations");
   }
 
+  const localContent = COUNTRY_CONTENT[normalizedSlug];
   const countryCities = cities.filter((c) => c.countrySlug === normalizedSlug);
   const hubs = countryCities.filter((c) => c.isHub);
   const spokes = countryCities.filter((c) => !c.isHub);
@@ -172,11 +209,11 @@ export default async function CountryLocationsPage({
     },
     {
       question: "What types of staff can you supply?",
-      answer: "Temporary, contract and permanent workers across construction, engineering, facilities management, logistics, healthcare, education, hospitality, renewable energy, IT and commercial roles.",
+      answer: localContent.description,
     },
     {
       question: "How are your workers paid?",
-      answer: "Every worker is paid through our own PAYE payroll or, where genuinely self-employed in construction, engaged directly under the Construction Industry Scheme (CIS). We do not use umbrella companies.",
+      answer: "Ask our team to confirm the payment arrangements for your assignment and the country where the work will take place.",
     },
     {
       question: "How do I request staff?",
@@ -249,15 +286,8 @@ export default async function CountryLocationsPage({
               Recruitment Agency in {countryName}
             </h1>
             <div className="space-y-4 text-base sm:text-lg text-white/80 leading-relaxed mb-8 sm:mb-12">
-              <p>
-                Recruitment Direct UK Ltd is a {countryName === "Scotland" ? "Scottish " : ""}recruitment agency supplying temporary, contract and permanent staff across {countryName} since 2006. We cover every major city and local hub, from {hubList} to smaller towns across the region.
-              </p>
-              <p>
-                We recruit for construction, engineering, civil engineering, facilities management, logistics, healthcare, education, hospitality, renewable energy, IT and commercial roles. All workers are paid through PAYE or engaged directly under CIS, and we hold REC Corporate Membership, ISO 9001 and Constructionline Gold accreditation.
-              </p>
-              <p>
-                Need staff? <Link href="/find-staff" className="text-[#D4AF37] underline">Tell us the role, location and numbers</Link> or call <a href="tel:01324613198" className="text-[#D4AF37] underline">01324 613198</a>. Looking for work? <Link href="/job-search" className="text-[#D4AF37] underline">Search our live jobs</Link>.
-              </p>
+              {localContent.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              <EmployerEnquiryLinks />
             </div>
 
             {hubs.length > 0 && (

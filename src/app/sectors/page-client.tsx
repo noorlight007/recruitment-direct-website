@@ -125,7 +125,7 @@ export default function SectorsPageClient() {
             transition={{ delay: 0.1 }}
             className="text-white/60 text-lg md:text-xl max-w-2xl mx-auto"
           >
-            Supplying temporary, contract and permanent personnel across ten core industries throughout Scotland and the wider UK.
+            Find the right recruitment team for your role. We supply temporary, contract and permanent staff across sectors including construction, engineering and facilities management.
           </motion.p>
         </div>
       </section>

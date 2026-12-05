@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import EngineeringAgencyPage from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Engineering Recruitment Agency UK | Recruitment Direct UK",
-  description: "Engineering Recruitment Agency supplying temporary, contract and permanent engineering professionals across the UK and Ireland. Trusted since 2006.",
+  title: "Engineering Recruitment Agency UK | RD1",
+  description: "Recruit maintenance technicians, mechanical and electrical engineers and site specialists. Hire for shutdowns, fixed-term projects and permanent roles.",
   alternates: { canonical: "https://rd1.co.uk/engineering-recruitment-agency" },
   robots: {
     index: true,
@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Engineering Recruitment Agency UK | Recruitment Direct UK",
-    description: "Engineering Recruitment Agency supplying temporary, contract and permanent engineering professionals across the UK and Republic of Ireland.",
+    title: "Engineering Recruitment Agency UK | RD1",
+    description: "Recruit maintenance technicians, mechanical and electrical engineers and site specialists. Hire for shutdowns, fixed-term projects and permanent roles.",
     url: "https://rd1.co.uk/engineering-recruitment-agency",
     images: [
       {
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Engineering Recruitment Agency UK | Recruitment Direct UK",
-    description: "Engineering Recruitment Agency supplying temporary, contract and permanent engineering professionals across the UK and Republic of Ireland.",
+    title: "Engineering Recruitment Agency UK | RD1",
+    description: "Recruit maintenance technicians, mechanical and electrical engineers and site specialists. Hire for shutdowns, fixed-term projects and permanent roles.",
     images: ["https://rd1.co.uk/images/engineering-recruitment-agency.webp"],
   },
 };

@@ -14,7 +14,7 @@ export default function CommercialSectorPageClient() {
           <div className="rd-container">
             <div className="rd-hero">
               <span className="rd-tag">Office Recruitment & AI Call Automation</span>
-              <h1 className="rd-title">Office Recruitment & AI Call Automation Scotland & UK</h1>
+              <h1 className="rd-title">Office and Commercial Recruitment Across the UK</h1>
               <p className="rd-subtitle">
                 Flexible hiring solutions powered by AI call automation and recruitment support.
               </p>

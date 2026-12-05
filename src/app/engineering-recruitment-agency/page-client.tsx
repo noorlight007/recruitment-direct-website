@@ -84,14 +84,14 @@ export default function EngineeringAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you require a single engineer, a maintenance team, project support or permanent technical staff, our recruitment consultants take time to understand your business, technical requirements and recruitment objectives before identifying candidates suited to your vacancy.
+                For maintenance cover or shutdown work, tell us which plant or systems the engineer will work on, which certifications you require and how much handover is available. For a permanent hire, give us the discipline, site location, salary and shift pattern.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
                   AI Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
+                <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
                 </Link>
               </div>
@@ -445,7 +445,7 @@ export default function EngineeringAgencyPage() {
                 <Link href="/ai-hire-now" className={goldButtonClass}>
                   AI Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
+                <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
                 </Link>
               </div>

@@ -31,7 +31,7 @@ export default function LogisticsSectorPageClient() {
     },
     {
       question: "What locations do you cover?",
-      answer: "We supply construction drivers across Glasgow, Edinburgh, Falkirk (including Stirling, Livingston, Cumbernauld), Aberdeen, Dundee, throughout Scotland, and across the UK."
+      answer: "We recruit construction and HGV drivers for employers in England. Share the depot, worksite and required vehicle or licence class so we can discuss your requirement."
     },
     {
       question: "What compliance and vetting checks do you perform?",
@@ -77,11 +77,11 @@ export default function LogisticsSectorPageClient() {
               </h1>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                <strong>Recruitment Direct UK Ltd</strong> is a trusted <strong>Construction Driver Recruitment Agency</strong> supplying reliable, consultant-verified construction drivers across Glasgow, Edinburgh, Falkirk (see our dedicated <a href="/locations/scotland/falkirk" className="text-zinc-900 hover:underline">Recruitment Agency Falkirk</a> page), Stirling, Livingston, Cumbernauld, Aberdeen, Dundee, throughout Scotland, and across the UK.
+                <strong>Recruitment Direct UK</strong> recruits construction and HGV drivers for employers in England. Request temporary shift cover, drivers for a project or help recruiting for a permanent vacancy.
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                We supply tipper drivers, mixer drivers, and construction HGV drivers to projects across Scotland, supporting contractors who require reliable, site-ready drivers for civil engineering, infrastructure, and building projects.
+                Tell us which vehicles the role covers, the depot or reporting point and the shift pattern. Include any tickets or site inductions required for tipping, mixer or other construction driving work.
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
@@ -125,7 +125,7 @@ export default function LogisticsSectorPageClient() {
               </h2>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                Recruitment Direct supplies experienced, compliant construction drivers for civil engineering, infrastructure, and building projects. We supply tipper drivers, mixer drivers, and construction HGV drivers to projects across Scotland, supporting contractors who require reliable, site-ready drivers.
+                Recruitment Direct supplies experienced, compliant construction drivers for civil engineering, infrastructure, and building projects. We supply tipper drivers, mixer drivers, and construction HGV drivers to projects in England, supporting contractors who require reliable, site-ready drivers.
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
@@ -255,7 +255,7 @@ export default function LogisticsSectorPageClient() {
                   { title: "Residential Developments", desc: "Staffing residential construction sites with experienced material transport drivers and HIAB operators." },
                   { title: "Commercial Construction", desc: "Connecting principal contractors with reliable drivers for site clearance, material deliveries, and waste logistics." },
                   { title: "Utilities & Energy", desc: "Providing specialist drivers trained to work alongside utilities contractors and renewable energy projects." },
-                  { title: "Site Logistics", desc: "Supplying compliant low loader and skip drivers through frameworks and project agreements nationwide." }
+                  { title: "Site Logistics", desc: "Supplying compliant low loader and skip drivers through frameworks and project agreements in England." }
                 ].map((s, idx) => (
                   <div key={idx} className="bg-slate-50 p-5 rounded-xl border border-slate-100 flex flex-col justify-between">
                     <h4 className="text-black font-bold text-sm mb-1">{s.title}</h4>
@@ -470,12 +470,7 @@ export default function LogisticsSectorPageClient() {
               "addressCountry": "GB"
             },
             "priceRange": "$$",
-            "areaServed": [
-              "England",
-              "Scotland",
-              "Wales",
-              "Northern Ireland"
-            ]
+            "areaServed": "England"
           })
         }}
       />
@@ -508,7 +503,7 @@ export default function LogisticsSectorPageClient() {
             "@type": "WebPage",
             "name": "Logistics & Construction Driver Recruitment Agency",
             "url": "https://rd1.co.uk/logistics-recruitment-agency",
-            "description": "Logistics and construction driver recruitment agency supplying temporary, contract and permanent drivers across the UK.",
+            "description": "Logistics and construction driver recruitment agency supplying temporary, contract and permanent drivers in England.",
             "isPartOf": {
               "@type": "WebSite",
               "name": "Recruitment Direct UK",

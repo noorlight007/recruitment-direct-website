@@ -50,9 +50,7 @@ export const facilitiesManagement: SectorPageData = {
 
   title: 'Facilities Management Recruitment Agency | FM Staff UK',
   metaDescription:
-    'Facilities management recruitment agency supplying cleaners, caretakers, ' +
-    'maintenance technicians and FM staff across the UK. Temporary, contract ' +
-    'and permanent.',
+    'Hire hard and soft FM staff across the UK. Request maintenance engineers, cleaners, caretakers and facilities managers for shift cover or contract mobilisation.',
   h1: 'Facilities Management Recruitment Agency',
 
   intro: [
@@ -61,11 +59,9 @@ export const facilitiesManagement: SectorPageData = {
       'managed properties across the UK. We cover both hard FM — the engineering, ' +
       'maintenance and building services side — and soft FM, including cleaning, ' +
       'security, catering support and grounds maintenance.',
-    'FM staffing rarely runs to a predictable schedule. Contracts mobilise at ' +
-      'short notice, sites need cover the same day, and a missed shift on a live ' +
-      'contract has immediate consequences. We operate 24/7 with AI-supported ' +
-      'applicant screening, so sourcing begins the moment a requirement is ' +
-      'confirmed rather than the next working morning.',
+    'For shift cover or contract mobilisation, tell us the start date, site access and working hours. ' +
+      'For hard FM roles, include the building systems, required trade qualifications and any callout duties. ' +
+      'For soft FM roles, give the number of sites, shift pattern and scope of work.',
     'Every candidate is Right to Work checked and compliance screened before ' +
       'submission, with DBS or Disclosure Scotland checks arranged where the site ' +
       'or role requires it.',
