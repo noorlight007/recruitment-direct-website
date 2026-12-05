@@ -6,6 +6,7 @@ import { CheckCircle2, AlertCircle, User, Briefcase, MapPin, Sparkles, ChevronDo
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
+import { trackEmployerSubmission } from "@/lib/employer-analytics";
 import { api } from "@/services/api";
 
 interface FormErrors {
@@ -321,6 +322,7 @@ export default function AIHireNowFormPage() {
       const result = await api.post("/core/live/ai-hire-now", payload);
 
       if (result.success) {
+        trackEmployerSubmission(clientType === "existing" ? "existing_client_order" : "new_client_quote");
         setSuccessInfo({
           companyName: result.company?.name || payload.company_name,
           jobId: result.job?.jobId,

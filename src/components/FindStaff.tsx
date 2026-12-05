@@ -4,6 +4,7 @@ import { useMemo, useState, useEffect, useRef } from 'react';
 import { SECTORS } from '@/lib/sectors';
 import { POSITIONS, ALL_POSITIONS } from '@/data/positions';
 import { getAllLocations } from '@/lib/locations';
+import { trackEmployerContact, trackEmployerSubmission } from "@/lib/employer-analytics";
 import { api } from '@/services/api';
 
 // ---------------------------------------------------------------------------
@@ -117,6 +118,7 @@ export default function FindStaff({
   }
 
   function sendWhatsapp() {
+    trackEmployerContact("whatsapp");
     window.open(
       `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(summary())}`,
       '_blank',
@@ -141,7 +143,13 @@ export default function FindStaff({
         email: email,
       };
 
-      const result = await api.post("/core/find-staff/", payload);
+      const result = await api.post<{ success?: boolean; ok?: boolean; error?: string } | null>("/core/find-staff/", payload);
+      if (result?.success === false || result?.ok === false || result?.error) {
+        throw new Error(result.error || "Could not send. Call 01324 613198.");
+      }
+      if (result?.success === true || result?.ok === true) {
+        trackEmployerSubmission("find_staff");
+      }
 
       setSubmittedData({
         name,

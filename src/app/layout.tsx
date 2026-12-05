@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Poppins, Open_Sans } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 import { Providers } from "@/components/providers";
 import ButtonEffects from "@/components/ButtonEffects";
@@ -31,11 +30,11 @@ const openSans = Open_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://rd1.co.uk"),
-  title: "Recruitment Agency Scotland & UK | Recruitment Direct UK Ltd",
-  description: "Recruitment Direct UK supplies temporary, contract and permanent staff across Scotland and the UK, including Construction, Engineering, Logistics, Healthcare and Education Staff.",
+  title: "Recruitment & Staffing Agency Scotland & UK | RD1",
+  description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
   openGraph: {
-    title: "Recruitment Agency Scotland & UK | Recruitment Direct UK Ltd",
-    description: "Recruitment Direct UK supplies temporary, contract and permanent staff across Scotland and the UK, including Construction, Engineering, Logistics, Healthcare and Education Staff.",
+    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
+    description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
     type: "website",
     images: [
       {
@@ -48,8 +47,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Recruitment Agency Scotland & UK | Recruitment Direct UK Ltd",
-    description: "Recruitment Direct UK supplies temporary, contract and permanent staff across Scotland and the UK, including Construction, Engineering, Logistics, Healthcare and Education Staff.",
+    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
+    description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
     images: ["https://rd1.co.uk/images/og-image.png"],
   },
 };
@@ -67,28 +66,6 @@ export default function RootLayout({
         className={`${inter.variable} ${poppins.variable} ${openSans.variable} antialiased`}
       >
         <SiteBreadcrumbSchema />
-        {/* Google Tag Manager (deferred) */}
-        <Script
-          id="gtm-script"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-PWQ7VMJC');`,
-          }}
-        />
-        {/* Google Tag Manager (noscript) */}
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-PWQ7VMJC"
-            height="0"
-            width="0"
-            style={{ display: 'none', visibility: 'hidden' }}
-          />
-        </noscript>
-        {/* End Google Tag Manager (noscript) */}
         <Providers>
           {children}
           <ButtonEffects />

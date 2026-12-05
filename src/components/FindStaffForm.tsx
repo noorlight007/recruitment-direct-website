@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Search, Mail, Sparkles, CheckCircle2, AlertCircle, ChevronDown, X } from "lucide-react";
 import { cities } from "@/data/cities";
+import { trackEmployerContact, trackEmployerSubmission } from "@/lib/employer-analytics";
 import { api } from "@/services/api";
 
 const SECTORS: Record<string, string[]> = {
@@ -271,6 +272,7 @@ export default function FindStaffForm({
 
   // Channel Handlers
   const handleWhatsApp = () => {
+    trackEmployerContact("whatsapp");
     if (!isFormValid()) return;
     const msg = `Hi RD1, I'd like to hire staff: ${getSummaryText()}. Company: ${company.trim()}. Contact: ${name.trim()}, Phone: ${phone.trim()}, Email: ${email.trim()}. Days: ${selectedDays.join(", ")}. Salary: ${salaryMin}-${salaryMax} per ${selectedSalaryPer}. Qualifications: ${qualifications.trim()}.`;
     const url = `https://wa.me/447590882626?text=${encodeURIComponent(msg)}`;
@@ -314,6 +316,7 @@ export default function FindStaffForm({
     try {
       const result = await api.post("/core/live/ai-hire-now", payload);
       if (result.success) {
+        trackEmployerSubmission(clientType === "existing" ? "existing_client_order" : "new_client_quote");
         setSubmitSuccess(
           `Thank you! A new JobAdder job has been successfully created in the system for ${company.trim()}. Job ID: ${result.job?.jobId || "N/A"}.`
         );

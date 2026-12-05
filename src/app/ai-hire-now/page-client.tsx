@@ -51,14 +51,15 @@ function Hero() {
               href="/ai-hire-now-form?type=order"
               className="btn-ai-cta"
             >
-              AI Hire Now
+              Order staff (existing clients)
             </a>
 
             <a
               href="/ai-hire-now-form?type=quote"
+              data-employer-contact="web"
               className="btn-ai-cta"
             >
-              Request Quote
+              Request a staffing quote
             </a>
           </div>
         </motion.div>
@@ -152,13 +153,14 @@ function FinalCTA() {
             href="/ai-hire-now-form?type=order"
             className="btn-ai-cta"
           >
-            AI Hire Now
+            Order staff (existing clients)
           </a>
           <a
             href="/ai-hire-now-form?type=quote"
+            data-employer-contact="web"
             className="btn-ai-cta"
           >
-            Request Quote
+            Request a staffing quote
           </a>
         </motion.div>
       </div>

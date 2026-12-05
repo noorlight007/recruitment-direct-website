@@ -2,50 +2,53 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Script from "next/script";
+import { readCookieConsent, saveCookieConsent, trackEmployerContact, type CookieConsent } from "@/lib/employer-analytics";
 
 export default function CookieBanner() {
-  const [isVisible, setIsVisible] = useState(false);
+  const [consent, setConsent] = useState<CookieConsent | null | undefined>(undefined);
 
   useEffect(() => {
-    const consentStr = localStorage.getItem("rd1CookieConsent");
-    if (consentStr) {
-      try {
-        const consent = JSON.parse(consentStr);
-        if (consent && typeof consent === "object" && consent.timestamp) {
-          const twelveMonthsInMs = 365 * 24 * 60 * 60 * 1000;
-          const elapsed = Date.now() - Number(consent.timestamp);
-          if (elapsed < twelveMonthsInMs) {
-            setIsVisible(false);
-            return;
-          }
-        } else {
-          throw new Error("Invalid structure");
-        }
-      } catch (e) {
-        if (consentStr === "accepted" || consentStr === "rejected") {
-          const consentData = { status: consentStr, timestamp: Date.now() };
-          localStorage.setItem("rd1CookieConsent", JSON.stringify(consentData));
-          setIsVisible(false);
-          return;
-        }
-      }
-    }
-    setIsVisible(true);
+    setConsent(readCookieConsent());
   }, []);
 
-  const handleAccept = () => {
-    const consentData = { status: "accepted", timestamp: Date.now() };
-    localStorage.setItem("rd1CookieConsent", JSON.stringify(consentData));
-    setIsVisible(false);
-  };
+  useEffect(() => {
+    if (consent !== "accepted") return;
 
-  const handleReject = () => {
-    const consentData = { status: "rejected", timestamp: Date.now() };
-    localStorage.setItem("rd1CookieConsent", JSON.stringify(consentData));
-    setIsVisible(false);
-  };
+    function trackContactClick(event: MouseEvent) {
+      if (event.defaultPrevented || !(event.target instanceof Element)) return;
+      const channel = event.target.closest("a[data-employer-contact]")?.getAttribute("data-employer-contact");
+      if (channel === "phone" || channel === "whatsapp" || channel === "web") {
+        trackEmployerContact(channel);
+      }
+    }
 
-  if (!isVisible) return null;
+    document.addEventListener("click", trackContactClick, true);
+    return () => document.removeEventListener("click", trackContactClick, true);
+  }, [consent]);
+
+  function chooseConsent(status: CookieConsent) {
+    saveCookieConsent(status);
+    setConsent(readCookieConsent() ?? "rejected");
+  }
+
+  if (consent === "accepted") {
+    return (
+      <Script
+        id="gtm-script"
+        strategy="afterInteractive"
+        dangerouslySetInnerHTML={{
+          __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PWQ7VMJC');`,
+        }}
+      />
+    );
+  }
+
+  if (consent !== null) return null;
 
   return (
     <div id="rd1-cookie-banner" className="rd1-cookie-banner">
@@ -57,8 +60,8 @@ export default function CookieBanner() {
           recruitment and marketing services.
         </p>
         <div className="rd1-cookie-buttons">
-          <button onClick={handleAccept}>Accept All</button>
-          <button onClick={handleReject} className="secondary">Reject Non-Essential</button>
+          <button onClick={() => chooseConsent("accepted")}>Accept All</button>
+          <button onClick={() => chooseConsent("rejected")} className="secondary">Reject Non-Essential</button>
           <Link href="/cookie-policy" className="link">Cookie Policy</Link>
         </div>
       </div>
