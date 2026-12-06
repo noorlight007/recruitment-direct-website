@@ -194,7 +194,7 @@ export default function HireStaffPage() {
                 </div>
 
                 <div className="text-[11px] text-slate-400 text-center leading-relaxed">
-                  CallPilot AI automates candidate screening and qualification verification around the clock.
+                  Automated screening helps our team check Applicants and verify qualifications around the clock.
                 </div>
               </motion.div>
             </div>

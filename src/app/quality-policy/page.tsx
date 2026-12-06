@@ -57,7 +57,7 @@ export default function QualityPolicyPage() {
               "Applying consistent, documented processes for sourcing, screening, and compliance checking;",
               "Monitoring service performance through client and candidate feedback;",
               "Identifying and correcting non-conformances promptly; and",
-              "Continually improving our processes, including how we use technology such as CallPilot's AI-assisted screening to support, not replace, professional judgement."
+              "Continually improving our processes, including how we use technology such as AI-assisted screening to support, not replace, professional judgement."
             ].map((item, idx) => (
               <li key={idx} className="flex items-start gap-3 text-gray-800">
                 <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />

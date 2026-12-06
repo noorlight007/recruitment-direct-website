@@ -37,7 +37,7 @@ export default function BusinessContinuityPolicyPage() {
         </h2>
         <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
           <p>
-            This policy sets out how RD1 plans to maintain and recover its critical recruitment services &mdash; including candidate and client data systems, the CallPilot AI screening platform, and payroll continuity for placed workers &mdash; in the event of a significant disruption.
+            This policy sets out how RD1 plans to maintain and recover its critical recruitment services &mdash; including candidate and client data systems, the automated screening platform, and payroll continuity for placed workers &mdash; in the event of a significant disruption.
           </p>
         </div>
       </section>
@@ -49,7 +49,7 @@ export default function BusinessContinuityPolicyPage() {
         </h2>
         <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
           <p>
-            IT and systems failure or cyber incident (RD1 holds Cyber Essentials certification, No. 4686a995, as part of its baseline cyber resilience); loss of access to premises (fire, flood, utility failure); loss of key personnel; and supplier or third-party platform outage (including client-facing ATS/CRM and CallPilot infrastructure).
+            IT and systems failure or cyber incident (RD1 holds Cyber Essentials certification, No. 4686a995, as part of its baseline cyber resilience); loss of access to premises (fire, flood, utility failure); loss of key personnel; and supplier or third-party platform outage (including client-facing ATS/CRM and automated screening infrastructure).
           </p>
         </div>
       </section>
