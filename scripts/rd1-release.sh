@@ -3,7 +3,7 @@ set -Eeuo pipefail
 trap 'printf "RD1 stopped before switching the live site (line %s)\n" "$LINENO" >&2' ERR
 app=/var/www/recruitment-direct-website
 service=rd1-website
-target=7803d57106e69da4af63f7d04006f16511ea5fb7
+target=1adba95cbc871b0c9fd253814768a06485578a41
 exec 9>/run/lock/rd1-release.lock
 flock -n 9
 cd "$app"
@@ -60,12 +60,18 @@ fi
 curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/ -o "$stage/home.html"
 grep -Fq 'UK staffing you can rely on' "$stage/home.html"
 grep -Fq '>HIRE NOW</a>' "$stage/home.html"
-curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/ai-recruitment -o "$stage/ai-recruitment.html"
-grep -Fq 'See how automated screening calls support the consultant checks' "$stage/ai-recruitment.html"
-if grep -Eqi '\b(call[ -]?pilot|swoftwave|swiftwave)\b' "$stage/ai-recruitment.html"; then
-  echo 'The AI screening page still contains the old brand.'
+if grep -Eqi '>AI HIRE NOW<' "$stage/home.html"; then
+  echo 'The homepage still contains the legacy hire label.'
   false
 fi
+for path in hire-now 'hire-now-form?type=quote' 'hire-now-form?type=order' applicant-screening find-staff contact robots.txt sitemap.xml; do
+  curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk'     "http://127.0.0.1:3000/$path" -o "$stage/${path%%\?*}.html"
+done
+grep -Fq '<loc>https://rd1.co.uk/hire-now</loc>' "$stage/sitemap.xml.html"
+grep -Fq 'https://rd1.co.uk/sitemap.xml' "$stage/robots.txt.html"
+grep -Fq 'Request a Staffing Quote' "$stage/contact.html"
+legacy_redirect=$(curl -sS -o /dev/null -w '%{redirect_url}' -H 'Host: rd1.co.uk' 'http://127.0.0.1:3000/ai-hire-now-form?type=quote')
+[[ "$legacy_redirect" == */hire-now-form\?type=quote ]]
 test ! -e public/images/callpilot-logo.png
 test ! -e public/assets/callpilot_logo.png
 systemctl is-active --quiet "$service"
