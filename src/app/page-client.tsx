@@ -1,15 +1,8 @@
 "use client";
 
-import { useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-} from "@/components/ui/dialog";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import Image from "next/image";
@@ -38,23 +31,6 @@ import SearchJobsSection from "@/components/SearchJobsSection";
 import ContactSection from "@/components/ContactSection";
 
 const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
-  const [isVideoOpen, setIsVideoOpen] = useState(false);
-  const [iframeHeight, setIframeHeight] = useState(520);
-
-  useEffect(() => {
-    const handleMessage = (event: MessageEvent) => {
-      if (!event.data) return;
-      if (event.data.rd1Board === "height" || event.data.type === "RD_IFRAME_HEIGHT") {
-        const height = parseInt(event.data.height, 10);
-        if (height > 200 && height < 4000) {
-          setIframeHeight(height);
-        }
-      }
-    };
-    window.addEventListener("message", handleMessage);
-    return () => window.removeEventListener("message", handleMessage);
-  }, []);
-
   return (
     <>
       <div className="min-h-screen bg-background">
@@ -149,27 +125,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             border-color: #f6d77d !important;
             color: #b8860b !important;
           }
-          .rd-btn-caption {
-            margin-top: 12px !important;
-            display: flex !important;
-            flex-direction: column !important;
-            gap: 2px !important;
-            text-align: center !important;
-          }
-          .rd-btn-q {
-            font-size: 17px !important;
-            font-weight: 600 !important;
-            color: #585858 !important;
-            line-height: 1.2 !important;
-            display: block !important;
-          }
-          .rd-btn-a {
-            font-size: 19px !important;
-            font-weight: 800 !important;
-            color: #7a5a06 !important;
-            line-height: 1.2 !important;
-            display: block !important;
-          }
           .rd-sector-card {
             aspect-ratio: 3 / 2 !important;
             min-height: auto !important;
@@ -219,9 +174,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
               padding-top: 0 !important;
               margin-top: 0 !important;
             }
-            .rd-hero-board-col {
-              order: 2 !important;
-            }
           }
 
           @media (max-width: 768px) {
@@ -245,12 +197,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
               line-height: 52px !important;
               font-size: 15px !important;
             }
-            .rd-btn-q {
-              font-size: 14.5px !important;
-            }
-            .rd-btn-a {
-              font-size: 16px !important;
-            }
             .rd-sector-grid {
               grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
               gap: 16px !important;
@@ -269,19 +215,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             max-width: 1280px;
             margin: 0 auto;
             width: 100%;
-          }
-
-          #rd1-board {
-            width: 100% !important;
-            display: block !important;
-            border: 0 !important;
-            height: 820px;
-          }
-
-          @media (max-width: 1024px) {
-            #rd1-board {
-              height: 900px;
-            }
           }
 
           @media (max-width: 640px) {
@@ -304,9 +237,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
               margin-bottom: 8px !important;
               font-size: 14.5px !important;
             }
-            #rd1-board {
-              height: 1120px;
-            }
           }
         ` }} />
 
@@ -315,49 +245,39 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             <div className="rd-overlay"></div>
             <div className="rd-container relative z-10 w-full">
               <div className="rd-hero-inner">
-                {/* Left Column: Content and Actions */}
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
                   <h1 className="standard-h1 text-center lg:text-left w-full !text-[#121212]">
-                    UK Recruitment Agency Supplying Temporary, Contract &amp; Permanent Staff Nationwide
+                    UK staffing you can rely on
                   </h1>
                   <p className="standard-body-p text-center lg:text-left !text-[#686868] mt-2">
-                    Fast, compliant recruitment across ten specialist sectors throughout Scotland and the UK.
+                    Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check Applicants’ suitability and qualifications before putting them forward.
                   </p>
 
                   <div className="rd-button-grid">
                     <div className="rd-hero-btn-col">
-                      <a href="/ai-hire-now" className="rd-btn rd-btn-gold standard-cta-btn">AI HIRE NOW</a>
-                      <div className="rd-btn-caption">
-                        <span className="rd-btn-q">Order Staff 24/7</span>
-                        <span className="rd-btn-a">or Get a Quote</span>
-                      </div>
+                      <Link href="/find-staff" className="rd-btn rd-btn-gold standard-cta-btn">Request Staff</Link>
                     </div>
                     <div className="rd-hero-btn-col">
-                      <a href="/job-search" className="rd-btn rd-btn-outline standard-cta-btn">JOB SEARCH</a>
-                      <div className="rd-btn-caption">
-                        {/* <span className="rd-btn-a">Search Jobs</span> */}
-                      </div>
+                      <a href="tel:+441324613198" data-employer-contact="phone" className="rd-btn rd-btn-outline standard-cta-btn">
+                        Call 01324 613198
+                      </a>
                     </div>
                   </div>
                 </div>
 
-                {/* Right Column: 24/7 Applicant Call Board Animation */}
-                <div className="rd-hero-board-col w-full flex justify-center items-center">
-                  <iframe
-                    id="rd1-board"
-                    src="/assets/rd1-24-7-live-call-v3.html"
-                    className="w-full"
-                    style={{
-                      width: "100%",
-                      height: iframeHeight ? `${iframeHeight}px` : "820px",
-                      border: 0,
-                      display: "block",
-                    }}
-                    title="AI Applicant Screening — illustrative example"
-                    scrolling="no"
-                    loading="lazy"
+                <figure className="mx-auto w-full max-w-md">
+                  <Image
+                    src={stevenImg}
+                    alt="Steven Peddie, Director of Recruitment Direct UK"
+                    placeholder="blur"
+                    sizes="(max-width: 480px) 100vw, 448px"
+                    preload
+                    className="h-auto w-full rounded-xl object-cover"
                   />
-                </div>
+                  <figcaption className="mt-3 text-center text-sm text-neutral-700">
+                    <strong className="text-neutral-900">Steven Peddie</strong> · Director
+                  </figcaption>
+                </figure>
               </div>
             </div>
           </section>
@@ -365,10 +285,10 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* TRUST BAR */}
           <section className="rd-trust">
             <div className="rd-container rd-trust-grid">
-              <div>Framework Approved</div>
-              <div>UK Wide Coverage</div>
-              <div>100% Compliance</div>
-              <div>Multi-Sector Expertise</div>
+              <div>Framework-approved supplier</div>
+              <div>Constructionline Gold</div>
+              <div>REC Corporate Member</div>
+              <div>ISO 9001 certified</div>
             </div>
           </section>
 
@@ -452,61 +372,21 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
 
           {/* TEAM PAGE */}
           <section className="rd-team-page">
-            <div className="hero">
-              <div className="hero-content">
-                <h2 className="standard-h2">RECRUITMENT<br />SOLUTIONS THAT<br /><span>DELIVER RESULTS</span></h2>
-                <p>Temporary, Contract and Permanent Recruitment Solutions Across the UK.</p>
-
-                <div className="hero-buttons">
-                  <div>
-                    <a href="/ai-hire-now" className="btn gold standard-cta-btn">AI HIRE NOW</a>
-                    <small>Order Staff 24/7.</small>
-                  </div>
-                  <div>
-                    <Link
-                      href="/find-staff"
-                      className="btn outline standard-cta-btn"
-                    >
-                      Find Staff
-                    </Link>
-                    <small>Consultant Call Back.</small>
-                  </div>
-                </div>
-              </div>
-
-              <div className="hero-image-wrap">
-                <div className="hero-image">
-                  <Image
-                    src={stevenImg}
-                    alt="Steven"
-                    placeholder="blur"
-                    priority
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="director-caption">
-                  <strong className="director-name">Steven</strong>
-                  <span className="director-title">Director</span>
-                  <p className="director-tagline">Supporting clients with fast, reliable staffing solutions.</p>
-                </div>
-              </div>
-            </div>
-
             <section className="process standard-section">
               <h2 className="standard-h1">OUR RECRUITMENT PROCESS</h2>
 
               <div className="process-flow">
-                <div>Vacancy<br />Received</div>
+                <div>Hiring brief<br />agreed</div>
                 <span>→</span>
-                <div>AI Candidate<br />Skill Search</div>
+                <div>Applicants<br />sourced</div>
                 <span>→</span>
-                <div>AI Applicant<br />Call</div>
+                <div>Consultant<br />screening</div>
                 <span>→</span>
-                <div>Consultant<br />Review</div>
+                <div>Qualifications<br />verified</div>
                 <span>→</span>
-                <div>Compliance<br />Checks</div>
+                <div>Compliance<br />checked</div>
                 <span>→</span>
-                <div>Submitted to<br />Client</div>
+                <div>Shortlist<br />shared</div>
               </div>
             </section>
 
@@ -515,13 +395,13 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
 
               <div className="benefit-grid">
                 <div className="benefit-card standard-card">
-                  <h3>24/7<br />Recruitment</h3>
-                  <p className="standard-body-p">Applicants contacted day and night.</p>
+                  <h3>Flexible staffing</h3>
+                  <p className="standard-body-p">Book cover for a shift, build a project team or brief us on a permanent hire.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
-                  <h3>Consultant Checked<br />CV Submission</h3>
-                  <p className="standard-body-p">Qualified applicants submitted faster.</p>
+                  <h3>Consultant checks</h3>
+                  <p className="standard-body-p">Our team checks experience and the qualifications needed for your role.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
@@ -530,8 +410,8 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                 </div>
 
                 <div className="benefit-card standard-card">
-                  <h3>Reduce Administration<br />Costs</h3>
-                  <p className="standard-body-p">Reduce timesheet chasing and move towards 100% invoice accuracy.</p>
+                  <h3>Technology that supports the team</h3>
+                  <p className="standard-body-p">Recruitment technology helps us find and contact Applicants sooner. A consultant reviews who is put forward.</p>
                 </div>
               </div>
             </section>
@@ -574,13 +454,13 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             <section className="contact-strip">
               <div>
                 <span>CALL US</span>
-                <a href="tel:01324613198" style={{ textDecoration: 'none', color: 'inherit' }}>
+                <a href="tel:+441324613198" data-employer-contact="phone" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>01324 613198</strong>
                 </a>
               </div>
               <div>
                 <span>WHATSAPP</span>
-                <a href="https://wa.me/447590882626" style={{ textDecoration: 'none', color: 'inherit' }}>
+                <a href="https://wa.me/447590882626" data-employer-contact="whatsapp" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>Start Conversation</strong>
                 </a>
               </div>
@@ -624,169 +504,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
 
         .rd-team-page p {
           color: var(--rd-text) !important;
-        }
-
-        .rd-team-page .hero {
-          margin-top: 0 !important;
-          padding-top: 0 !important;
-          min-height: 620px;
-          display: grid;
-          grid-template-columns: 48% 52%;
-          align-items: center;
-          background:
-            linear-gradient(90deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.70) 42%, rgba(0,0,0,0.15) 100%),
-            linear-gradient(135deg, #2b1608 0%, #4a2a13 45%, #120907 100%) !important;
-          color: var(--rd-white);
-          overflow: hidden;
-        }
-
-        .rd-team-page .hero-content {
-          padding: 70px 60px;
-          z-index: 2;
-        }
-
-        .rd-team-page .hero h2 {
-          font-size: clamp(46px, 5vw, 78px) !important;
-          line-height: 1.02 !important;
-          letter-spacing: -2px !important;
-          margin: 0 0 28px !important;
-          font-weight: 900 !important;
-        }
-
-        .rd-team-page .hero h2 span {
-          background: linear-gradient(90deg, var(--rd-gold-dark), var(--rd-gold-light), var(--rd-gold));
-          -webkit-background-clip: text;
-          -webkit-text-fill-color: transparent;
-        }
-
-        .rd-team-page .hero p {
-          max-width: 560px !important;
-          font-size: 22px !important;
-          line-height: 1.45 !important;
-          margin: 0 0 40px !important;
-          color: var(--rd-white) !important;
-        }
-
-        .rd-team-page .hero-buttons {
-          display: flex;
-          gap: 24px;
-          align-items: flex-start;
-        }
-
-        .rd-team-page .hero-buttons div {
-          text-align: center;
-          width: 260px !important;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-        }
-
-        .rd-team-page .hero-buttons small {
-          display: block;
-          margin-top: 14px;
-          font-size: 16px;
-          color: #ffffff;
-        }
-
-        .rd-team-page .btn {
-          display: inline-flex !important;
-          align-items: center !important;
-          justify-content: center !important;
-          width: 100% !important;
-          min-width: 0 !important;
-          height: 64px !important;
-          line-height: 64px !important;
-          padding: 0 !important;
-          border-radius: 8px !important;
-          font-weight: 800 !important;
-          font-size: 18px !important;
-          text-decoration: none !important;
-          letter-spacing: 0.2px !important;
-          cursor: pointer !important;
-          text-transform: uppercase !important;
-        }
-
-        .rd-team-page .btn.gold {
-          color: #161616 !important;
-          background: linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%) !important;
-          border: 2px solid #f7d98a !important;
-          box-shadow:
-            inset 0 1px 0 rgba(255,255,255,.7),
-            inset 0 -2px 0 rgba(70,45,5,.35),
-            0 8px 18px rgba(184,134,11,.32) !important;
-          transition: all 0.25s ease !important;
-        }
-
-        .rd-team-page .btn.gold:hover {
-          filter: brightness(1.1) !important;
-          box-shadow:
-            inset 0 1px 0 rgba(255,255,255,.8),
-            inset 0 -2px 0 rgba(70,45,5,.4),
-            0 10px 22px rgba(184,134,11,.45) !important;
-          transform: translateY(-2px) !important;
-        }
-
-        .rd-team-page .btn.outline {
-          background: #ffffff !important;
-          color: var(--rd-black) !important;
-          border: 2px solid var(--rd-gold) !important;
-          box-shadow: none !important;
-        }
-
-        .rd-team-page .hero-image-wrap {
-          margin-top: 30px !important;
-          margin-bottom: 30px !important;
-          margin-right: 30px !important;
-          display: flex !important;
-          flex-direction: column !important;
-          align-items: center !important;
-        }
-
-        .rd-team-page .hero-image {
-          margin: 0 !important;
-          overflow: hidden !important;
-          border-radius: 12px !important;
-          width: 100% !important;
-        }
-
-        .rd-team-page .director-caption {
-          margin-top: 16px !important;
-          text-align: center !important;
-          color: #ffffff !important;
-        }
-
-        .rd-team-page .director-name {
-          display: block !important;
-          font-size: 20px !important;
-          font-weight: 800 !important;
-          color: #ffffff !important;
-        }
-
-        .rd-team-page .director-title {
-          display: block !important;
-          font-size: 15px !important;
-          font-weight: 500 !important;
-          color: #f6d77d !important;
-          text-transform: uppercase !important;
-          letter-spacing: 1.5px !important;
-          margin-top: 2px !important;
-        }
-
-        .rd-team-page .director-tagline {
-          display: block !important;
-          font-size: 13.5px !important;
-          font-style: italic !important;
-          color: #d6d6d6 !important;
-          margin-top: 6px !important;
-          max-width: 320px !important;
-          line-height: 1.4 !important;
-        }
-
-        .rd-team-page .hero-image img {
-          width: 100% !important;
-          height: 100% !important;
-          object-fit: cover !important;
-          // object-position: center right !important;
         }
 
         .rd-team-page .process,
@@ -1000,75 +717,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
         }
 
         @media (max-width: 1100px) {
-          .rd-team-page .hero {
-            grid-template-columns: 1fr !important;
-            min-height: auto !important;
-          }
-
-          .rd-team-page .hero-content {
-            padding: 50px 24px 30px !important;
-            text-align: center !important;
-          }
-
-          .rd-team-page .hero h1 {
-            font-size: clamp(32px, 7vw, 48px) !important;
-            line-height: 1.1 !important;
-            margin-bottom: 20px !important;
-          }
-
-          .rd-team-page .hero p {
-            font-size: 18px !important;
-            line-height: 1.4 !important;
-            margin: 0 auto 30px !important;
-          }
-
-          .rd-team-page .hero-buttons {
-            flex-direction: column !important;
-            align-items: stretch !important;
-            gap: 16px !important;
-            width: 100% !important;
-            max-width: 400px;
-            margin: 0 auto !important;
-          }
-
-          .rd-team-page .hero-buttons div {
-            text-align: center !important;
-            width: 100% !important;
-            max-width: 280px !important;
-            margin: 0 auto !important;
-          }
-
-          .rd-team-page .btn {
-            width: 100% !important;
-            min-width: 0 !important;
-            height: 52px !important;
-            line-height: 52px !important;
-            font-size: 15px !important;
-          }
-
-          .rd-team-page .hero-image-wrap {
-            display: flex !important;
-            flex-direction: column !important;
-            align-items: center !important;
-            margin: 0 24px 40px !important;
-          }
-
-          .rd-team-page .hero-image {
-            display: block !important;
-            height: auto !important;
-            width: auto !important;
-            margin: 0 0 16px 0 !important;
-            overflow: hidden !important;
-            border-radius: 12px !important;
-          }
-
-          .rd-team-page .hero-image img {
-            width: 100% !important;
-            height: 100% !important;
-            object-fit: cover !important;
-            object-position: center !important;
-          }
-
           .rd-team-page .process.standard-section {
             padding-top: 30px !important;
             padding-bottom: 30px !important;
@@ -1398,27 +1046,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
         <Footer />
         <FloatingElements />
 
-        <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
-          <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800">
-            <DialogHeader className="sr-only">
-              <DialogTitle>AI Screening Call Demo</DialogTitle>
-            </DialogHeader>
-            <div className="aspect-video w-full">
-              {isVideoOpen && (
-                <video
-                  src="/Video.mov"
-                  controls
-                  autoPlay
-                  preload="metadata"
-                  playsInline
-                  className="w-full h-full"
-                >
-                  Your browser does not support the video tag.
-                </video>
-              )}
-            </div>
-          </DialogContent>
-        </Dialog>
       </div>
       <style dangerouslySetInnerHTML={{
         __html: `

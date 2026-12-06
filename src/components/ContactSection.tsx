@@ -10,27 +10,13 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
     <>
       <section className="rd-contact-section standard-section">
         <div className="rd-contact-container">
-          <p className="rd-eyebrow">CONTACT US</p>
-          <h2 className="standard-h1">How can we help?</h2>
-          <p className="rd-intro standard-h2">
-            Choose the option that best suits your requirements.
-          </p>
+          <h2 className="standard-h1">Tell us what staff you need</h2>
 
           <div className="rd-contact-cards">
             <div className="rd-contact-card standard-card">
-              <h3>AI HIRE NOW</h3>
+              <h3>New to Recruitment Direct UK?</h3>
               <p className="standard-body-p">
-                Order Staff 24/7. Powered by AI.
-              </p>
-              <a href="/ai-hire-now" className="rd-contact-card-btn standard-cta-btn rd-btn-gold">
-                Hire Now →
-              </a>
-            </div>
-
-            <div className="rd-contact-card standard-card">
-              <h3>LOOKING FOR STAFF?</h3>
-              <p className="standard-body-p">
-                Temporary, Contract & Permanent.
+                Share the role, site and start date. A consultant will discuss availability and rates with you.
               </p>
               <Link
                 href="/find-staff"
@@ -40,20 +26,27 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
                     onFindStaffClick();
                   }
                 }}
-                className="rd-contact-card-btn standard-cta-btn"
+                className="rd-contact-card-btn standard-cta-btn rd-btn-gold"
               >
-                Find Staff →
+                Request Staff →
+              </Link>
+            </div>
+            <div className="rd-contact-card standard-card">
+              <h3>Already a client?</h3>
+              <p className="standard-body-p">Place a staffing order online at any time.</p>
+              <Link href="/ai-hire-now" className="rd-contact-card-btn standard-cta-btn">
+                AI Hire Now →
               </Link>
             </div>
           </div>
 
           <div className="rd-contact-links">
-            <a href="tel:01324613198" className="rd-contact-link">
+            <a href="tel:+441324613198" data-employer-contact="phone" className="rd-contact-link">
               <span>Call Us</span>
               <strong>01324 613198</strong>
             </a>
 
-            <a href="https://wa.me/447590882626" className="rd-contact-link">
+            <a href="https://wa.me/447590882626" data-employer-contact="whatsapp" className="rd-contact-link">
               <span>WhatsApp</span>
               <strong>Start Conversation</strong>
             </a>
@@ -85,16 +78,6 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
             margin: 0 auto;
         }
 
-        .rd-eyebrow {
-            color: var(--rd-brass);
-            text-align: center !important;
-            font-size: 14px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-        }
-
         .rd-contact-section h2 {
             font-size: 39.2px !important;
             font-weight: 800;
@@ -107,12 +90,6 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
             .rd-contact-section h2 {
                 font-size: 25.2px !important;
             }
-        }
-
-        .rd-intro {
-            color: var(--rd-grey);
-            font-size: 20px;
-            margin-bottom: 50px;
         }
 
         .rd-contact-cards {
