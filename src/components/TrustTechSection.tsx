@@ -7,7 +7,6 @@ const logos = [
   { src: "/assets/compliance/rec-member.png", alt: "REC Corporate Member" },
   { src: "/assets/compliance/cqs-iso9001.png", alt: "ISO 9001" },
   { src: "/assets/compliance/constructionline-gold.png", alt: "Constructionline Gold" },
-  { src: "/images/callpilot-logo.png", alt: "CallPilot" },
 ];
 
 export default function TrustTechSection() {

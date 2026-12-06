@@ -49,7 +49,7 @@ export default function WhistleblowingPolicyPage() {
         </h2>
         <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
           <p>
-            A concern is covered by this policy where the person reasonably believes it is in the public interest and shows one or more of: a criminal offence, breach of a legal obligation, miscarriage of justice, danger to health and safety, damage to the environment, or the deliberate concealment of any of these. This includes concerns about how RD1 sources, screens, or places candidates, how client or candidate data is handled, or how CallPilot&apos;s automated screening is used.
+            A concern is covered by this policy where the person reasonably believes it is in the public interest and shows one or more of: a criminal offence, breach of a legal obligation, miscarriage of justice, danger to health and safety, damage to the environment, or the deliberate concealment of any of these. This includes concerns about how RD1 sources, screens, or places candidates, how client or candidate data is handled, or how RD1&apos;s automated screening is used.
           </p>
         </div>
       </section>

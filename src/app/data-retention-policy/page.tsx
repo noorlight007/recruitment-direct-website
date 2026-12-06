@@ -50,7 +50,7 @@ export default function DataRetentionPolicyPage() {
         </h2>
         <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
           <p>
-            Applies to all personal data held by RD1 in any format &mdash; our applicant tracking system, CallPilot AI screening records, email, and paper files &mdash; covering candidates, placed workers, client contacts, and website users.
+            Applies to all personal data held by RD1 in any format &mdash; our applicant tracking system, automated screening records, email, and paper files &mdash; covering candidates, placed workers, client contacts, and website users.
           </p>
         </div>
       </section>
@@ -70,7 +70,7 @@ export default function DataRetentionPolicyPage() {
               "Placed worker/payroll-relevant records: retained for 6 years after the end of the assignment, to meet HMRC, pension auto-enrolment, and employment law limitation periods.",
               "Client contract and commercial records: retained for 6 years after the end of the business relationship, in line with the Limitation Act 1980.",
               "Right to Work documentation: retained for the duration of employment plus 2 years, per Home Office guidance.",
-              "Call recordings and screening data processed via CallPilot: retained for 12 months unless a longer period is needed for a live recruitment process or a legal claim.",
+              "Call recordings and data from automated screening: retained for 12 months unless a longer period is needed for a live recruitment process or a legal claim.",
               "Marketing consents and website enquiry data: retained until consent is withdrawn or 24 months of inactivity, whichever is sooner.",
             ].map((item, idx) => (
               <li key={idx} className="flex items-start gap-3 text-gray-800">

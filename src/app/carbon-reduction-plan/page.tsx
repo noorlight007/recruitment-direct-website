@@ -51,7 +51,7 @@ export default function CarbonReductionPlanPage() {
           <ul className="space-y-3 pl-2">
             {[
               "Hybrid working: RD1 staff work from the Linlithgow office on average 40% of working time, with the remaining 60% home-based, substantially reducing commuting-related transport emissions compared with a fully office-based model.",
-              "Video and AI-assisted screening (via CallPilot) reducing candidate and client travel for early-stage interviews.",
+              "Video and AI-assisted screening reducing candidate and client travel for early-stage interviews.",
               "Digital-first processes reducing paper, printing, and postage.",
               "Office premises let on terms that include electricity and gas within the rental charge, incentivising the landlord to manage building-level energy efficiency.",
             ].map((item, idx) => (

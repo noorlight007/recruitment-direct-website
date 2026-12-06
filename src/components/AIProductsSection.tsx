@@ -35,7 +35,7 @@ export default function AIProductsSection() {
             className={`card cursor-pointer transition-all duration-300 ${activeCard === 0 ? 'featured' : ''}`}
             onClick={() => setActiveCard(0)}
           >
-            <h3>CallPilot AI</h3>
+            <h3>Automated Screening</h3>
             <p className="subtitle">AI Applicant Screening Calls</p>
 
             <ul>

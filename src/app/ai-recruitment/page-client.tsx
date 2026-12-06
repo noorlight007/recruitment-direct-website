@@ -180,36 +180,6 @@ export default function AIRecruitmentPageClient() {
         </div>
       </section>
 
-      {/* Call Pilot Video Trigger CTA */}
-      {/* <section className="py-16 md:py-20 bg-background border-t border-white/5">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <motion.div
-            {...fadeUp}
-            className="relative overflow-hidden rounded-3xl p-10 md:p-14 text-center bg-gradient-to-r from-zinc-800 to-zinc-800 border border-white/10"
-          >
-            <div className="relative">
-              <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
-                See CallPilot in Action
-              </h2>
-              <p className="text-white/70 text-base md:text-lg max-w-2xl mx-auto mb-8">
-                Learn how CallPilot automated voice screening helps branches screen hundreds of applications in minutes.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button
-                  onClick={() => window.dispatchEvent(new CustomEvent("open-ai-call-demo"))}
-                  className="btn-ai-cta px-8 py-3 rounded-xl font-bold cursor-pointer text-center"
-                >
-                  Watch Demo Video
-                </button>
-                <Link href="/contact" className="bg-white/10 text-white hover:bg-white/20 transition-all px-8 py-3 rounded-xl font-bold text-center border border-white/10">
-                  Speak to an Expert
-                </Link>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section> */}
-
       <Footer />
     </div>
   );

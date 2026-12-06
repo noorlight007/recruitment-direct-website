@@ -53,7 +53,7 @@ export default function SocialValueStatementPage() {
             {[
               "Supporting local employment across Scotland, England, Wales, and Northern Ireland by connecting local candidates with local job opportunities.",
               "Working with candidates from a wide range of backgrounds, including those returning to work, career changers, and candidates facing barriers to employment, through fair and accessible recruitment processes.",
-              "Investing in technology (CallPilot) that improves consistency and reduces unconscious bias risk in early-stage candidate screening, alongside our Equality, Diversity and Inclusion Policy.",
+              "Investing in screening technology that improves consistency and reduces unconscious bias risk in early-stage candidate screening, alongside our Equality, Diversity and Inclusion Policy.",
               "Supporting client organisations, including in healthcare, education, and public-facing sectors, to fill roles that directly support local service delivery.",
               "Operating as a Scottish-registered, long-established SME (trading since 2006), contributing to the local business economy around Linlithgow and beyond.",
             ].map((item, idx) => (
@@ -62,7 +62,7 @@ export default function SocialValueStatementPage() {
                 <span>
                   {idx === 2 ? (
                     <>
-                      Investing in technology (CallPilot) that improves consistency and reduces unconscious bias risk in early-stage candidate screening, alongside our{" "}
+                      Investing in screening technology that improves consistency and reduces unconscious bias risk in early-stage candidate screening, alongside our{" "}
                       <Link href="/equality-diversity-inclusion-policy" className="text-zinc-900 hover:underline">
                         Equality, Diversity and Inclusion Policy
                       </Link>

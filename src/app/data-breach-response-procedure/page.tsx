@@ -49,7 +49,7 @@ export default function DataBreachResponseProcedurePage() {
         </h2>
         <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
           <p>
-            A personal data breach is any incident leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data — this includes, for example, a misdirected email containing candidate CVs, a lost or stolen device holding candidate data, unauthorised access to RD1&apos;s applicant tracking system or CallPilot screening records, or a client or supplier reporting a breach affecting shared data.
+            A personal data breach is any incident leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data — this includes, for example, a misdirected email containing candidate CVs, a lost or stolen device holding candidate data, unauthorised access to RD1&apos;s applicant tracking system or automated screening records, or a client or supplier reporting a breach affecting shared data.
           </p>
         </div>
       </section>
