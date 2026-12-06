@@ -3,7 +3,7 @@ set -Eeuo pipefail
 trap 'printf "RD1 stopped before switching the live site (line %s)\n" "$LINENO" >&2' ERR
 app=/var/www/recruitment-direct-website
 service=rd1-website
-target=a6cb70caca6633c89d93314587a80ec8e8cd5508
+target=50d844ad03feb6353a62a1923c4c85ab08f2247b
 exec 9>/run/lock/rd1-release.lock
 flock -n 9
 cd "$app"
@@ -56,6 +56,8 @@ if grep -Eqi 'class="rate-amount">[[:space:]]*Competitive([[:space:]]|<)' "$stag
   echo 'The job list still shows the Competitive Rate placeholder.'
   false
 fi
+curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/ -o "$stage/home.html"
+grep -Fq 'UK staffing you can rely on' "$stage/home.html"
 systemctl is-active --quiet "$service"
 trap - ERR
 printf 'RD1 DEPLOYED %s\n' "$(git rev-parse --short HEAD)"
