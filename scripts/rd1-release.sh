@@ -3,7 +3,7 @@ set -Eeuo pipefail
 trap 'printf "RD1 stopped before switching the live site (line %s)\n" "$LINENO" >&2' ERR
 app=/var/www/recruitment-direct-website
 service=rd1-website
-target=47a603c4ac52539268ab04adb1fa833a47718e73
+target=7803d57106e69da4af63f7d04006f16511ea5fb7
 exec 9>/run/lock/rd1-release.lock
 flock -n 9
 cd "$app"
@@ -59,8 +59,9 @@ if grep -Eqi 'class="rate-amount">[[:space:]]*Competitive([[:space:]]|<)' "$stag
 fi
 curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/ -o "$stage/home.html"
 grep -Fq 'UK staffing you can rely on' "$stage/home.html"
+grep -Fq '>HIRE NOW</a>' "$stage/home.html"
 curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/ai-recruitment -o "$stage/ai-recruitment.html"
-grep -Fq 'See how RD1 uses automated screening calls' "$stage/ai-recruitment.html"
+grep -Fq 'See how automated screening calls support the consultant checks' "$stage/ai-recruitment.html"
 if grep -Eqi '\b(call[ -]?pilot|swoftwave|swiftwave)\b' "$stage/ai-recruitment.html"; then
   echo 'The AI screening page still contains the old brand.'
   false
