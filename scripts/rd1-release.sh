@@ -3,7 +3,7 @@ set -Eeuo pipefail
 trap 'printf "RD1 stopped before switching the live site (line %s)\n" "$LINENO" >&2' ERR
 app=/var/www/recruitment-direct-website
 service=rd1-website
-target=50d844ad03feb6353a62a1923c4c85ab08f2247b
+target=cdeacace02a52b1a36b334888d65e9a5175bd271
 exec 9>/run/lock/rd1-release.lock
 flock -n 9
 cd "$app"
@@ -50,6 +50,7 @@ mv -T "$stage/.next" .next
 systemctl restart "$service"
 curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/locations/england/middlesbrough -o "$stage/health.html"
 grep -Fq 'For contractors hiring on Teesside' "$stage/health.html"
+grep -Fq 'North Ormesby' "$stage/health.html"
 curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/job-search -o "$stage/job-search.html"
 grep -Fq 'class="view-job"' "$stage/job-search.html"
 if grep -Eqi 'class="rate-amount">[[:space:]]*Competitive([[:space:]]|<)' "$stage/job-search.html"; then
