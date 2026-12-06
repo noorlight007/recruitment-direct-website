@@ -336,7 +336,7 @@ export default function EliteAISection() {
             </p>
 
             <div className="elite-new-hero-buttons">
-              <a href="/ai-hire-now" className="elite-new-primary-btn">
+              <a href="/hire-now" className="elite-new-primary-btn">
                 Book a Demo
               </a>
               <button
@@ -428,7 +428,7 @@ export default function EliteAISection() {
               automation manages high-volume applications, applicant calls, qualification
               scoring and CRM automation at scale.
             </p>
-            <a href="/ai-volume-hiring">Start Screening Journey →</a>
+            <a href="/volume-hiring">Start Screening Journey →</a>
           </div>
           <div className="elite-new-card">
             <h3>Temporary Staff</h3>

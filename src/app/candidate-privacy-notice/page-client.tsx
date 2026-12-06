@@ -162,11 +162,11 @@ export default function CandidatePrivacyNoticePage() {
               </p>
               <p>
                 A Data Protection Impact Assessment has been completed for these tools. More detail is in our{" "}
-                <Link href="/ai-automated-decision-making-policy" className={LINK}>
+                <Link href="/automated-decision-making-policy" className={LINK}>
                   Automated Decision-Making Policy
                 </Link>{" "}
                 and{" "}
-                <Link href="/ai-screening-call-statement" className={LINK}>
+                <Link href="/screening-call-statement" className={LINK}>
                   Automated Screening Call Statement
                 </Link>
                 .

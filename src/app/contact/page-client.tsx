@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -22,23 +23,6 @@ export default function ContactPage() {
           border: 1px solid rgba(255, 255, 255, 0.08);
           border-radius: 16px;
           padding: 30px;
-        }
-        .form-input {
-          background: rgba(255, 255, 255, 0.05);
-          border: 1px solid rgba(255, 255, 255, 0.1);
-          color: #fff;
-          border-radius: 8px;
-          padding: 12px;
-          width: 100%;
-          outline: none;
-          transition: all 0.2s;
-        }
-        .form-input:focus {
-          border-color: #c0c0c0;
-          background: rgba(255, 255, 255, 0.08);
-        }
-        .form-input::placeholder {
-          color: rgba(255, 255, 255, 0.4);
         }
       `}</style>
 
@@ -157,45 +141,15 @@ export default function ContactPage() {
               transition={{ delay: 0.3, duration: 0.6 }}
               className="contact-card h-fit"
             >
-              <h2 className="text-[28px] font-[800] text-white mb-6 tracking-tight">
-                Contact Our Team
+              <h2 className="text-[28px] font-[800] text-white mb-4 tracking-tight">
+                Request Staff
               </h2>
-              <form className="space-y-4">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <input
-                    type="text"
-                    placeholder="Name"
-                    className="form-input"
-                  />
-                  <input
-                    type="text"
-                    placeholder="Company"
-                    className="form-input"
-                  />
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <input
-                    type="tel"
-                    placeholder="Phone"
-                    className="form-input"
-                  />
-                  <input
-                    type="email"
-                    placeholder="Email"
-                    className="form-input"
-                  />
-                </div>
-                <div>
-                  <textarea
-                    placeholder="Message"
-                    className="form-input min-h-[100px] md:min-h-[107px] overflow-hidden resize-none"
-                  ></textarea>
-                </div>
-
-                <button type="submit" className="btn-ai-cta w-full max-w-full">
-                  Contact Our Team
-                </button>
-              </form>
+              <p className="mb-6 text-gray-300">
+                Tell us the role, location and start date. A recruitment consultant will get back to you.
+              </p>
+              <Link href="/hire-now-form?type=quote" data-employer-contact="web" className="btn-ai-cta w-full max-w-full">
+                Request a Staffing Quote
+              </Link>
             </motion.div>
           </div>
         </div>

@@ -217,7 +217,7 @@ export default function HireStaffPage() {
                 { step: "01", title: "Tell us who you need", desc: "Search a job title directly, or browse by sector and pick the exact role." },
                 { step: "02", title: "Add location & quantity", desc: "One person or twenty — tell us where and how many staff you require." },
                 { step: "03", title: "Choose how to send it", desc: "WhatsApp, email, or Hire Now for the fastest possible start." },
-                { step: "04", title: "We get to work", desc: "AI-screened candidates, recruiter verified and compliance-checked, matched to your brief." }
+                { step: "04", title: "We get to work", desc: "Screened and compliance-checked Applicants, matched to your brief." }
               ].map((item) => (
                 <div key={item.step} className="bg-[#090909]/60 border border-white/10 rounded-xl p-6 space-y-3">
                   <div className="font-mono text-sm text-[#d3a94a] font-bold">{item.step}</div>
@@ -236,7 +236,7 @@ export default function HireStaffPage() {
               <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Every sector, one agency</span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">Hire staff in any of these sectors</h2>
               <p className="text-slate-400 text-sm sm:text-base mt-3">
-                Twenty sectors, all backed by the same AI-screened, compliance-checked process. Whatever your industry, we can staff it.
+                Twenty sectors, all backed by the same consultant-led, compliance-checked process. Whatever your industry, we can staff it.
               </p>
             </div>
 

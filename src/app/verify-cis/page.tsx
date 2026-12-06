@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "CIS Verification | RDUK",
   description: "Verify Construction Industry Scheme (CIS) details securely online.",
   alternates: {
-    canonical: "https://rd1.co.uk/ai-verify-cis",
+    canonical: "https://rd1.co.uk/verify-cis",
   },
 };
 

@@ -114,7 +114,7 @@ export default function HeroSection() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
               {/* Button 1: Request Staff */}
-              <a href="/ai-hire-now" className="btn-primary flex flex-col !h-auto !py-3 !px-4 text-center items-center group w-full">
+              <a href="/hire-now" className="btn-primary flex flex-col !h-auto !py-3 !px-4 text-center items-center group w-full">
                 <span className="text-base font-bold">Request Staff</span>
                 <span className="text-[10px] opacity-80 font-semibold uppercase tracking-widest mt-0.5">Existing Clients</span>
               </a>

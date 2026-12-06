@@ -239,7 +239,7 @@ export default function FrameworkAndTenderCompliancePage() {
                   <span className="bg-[#e4f3ea] text-[#1a7a43] text-xs px-2 py-0.5 rounded-full font-semibold">new</span>
                 </li>
                 <li className="py-2.5 flex items-center justify-between">
-                  <Link href="/ai-automated-decision-making-policy" className="text-[#222222] hover:underline font-medium">
+                  <Link href="/automated-decision-making-policy" className="text-[#222222] hover:underline font-medium">
                     Automated Decision-Making Policy
                   </Link>
                   <span className="bg-[#e4f3ea] text-[#1a7a43] text-xs px-2 py-0.5 rounded-full font-semibold">new</span>

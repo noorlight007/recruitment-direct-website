@@ -48,14 +48,14 @@ function Hero() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mx-auto">
             <a
-              href="/ai-hire-now-form?type=order"
+              href="/hire-now-form?type=order"
               className="btn-ai-cta"
             >
               Order staff (existing clients)
             </a>
 
             <a
-              href="/ai-hire-now-form?type=quote"
+              href="/hire-now-form?type=quote"
               data-employer-contact="web"
               className="btn-ai-cta"
             >
@@ -150,13 +150,13 @@ function FinalCTA() {
           className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mx-auto"
         >
           <a
-            href="/ai-hire-now-form?type=order"
+            href="/hire-now-form?type=order"
             className="btn-ai-cta"
           >
             Order staff (existing clients)
           </a>
           <a
-            href="/ai-hire-now-form?type=quote"
+            href="/hire-now-form?type=quote"
             data-employer-contact="web"
             className="btn-ai-cta"
           >

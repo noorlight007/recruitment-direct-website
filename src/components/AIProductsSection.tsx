@@ -17,7 +17,7 @@ export default function AIProductsSection() {
     <section id="ai-products" className="saas-section">
       <div className="container">
 
-        <div className="tag">AI-POWERED HIRING. REAL RESULTS.</div>
+        <div className="tag">RECRUITMENT SUPPORT</div>
         <h2>Three Powerful Ways to Hire Smarter</h2>
         <p className="subtext">Faster Submissions, Human Verified.</p>
 
@@ -62,7 +62,7 @@ export default function AIProductsSection() {
               <li>technology-supported screening included</li>
               <li>Fast turnaround</li>
               <li>Reliable workers</li>
-              <li>Competitive hourly rates</li>
+              <li>Temporary staffing and shift cover</li>
             </ul>
 
             <div className="price muted">Pricing on request</div>

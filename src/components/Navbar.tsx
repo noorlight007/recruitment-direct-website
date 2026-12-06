@@ -19,7 +19,7 @@ const aiProducts = [
     title: "Hire Now",
     description: "Order Staff 24/7",
     icon: Zap,
-    link: "/ai-hire-now",
+    link: "/hire-now",
     isImage: false,
   },
   {
@@ -47,7 +47,7 @@ const aiProducts = [
   //   title: "automation Verify CIS",
   //   description: "Start CIS verification form",
   //   icon: ShieldCheck,
-  //   link: "/ai-verify-cis",
+  //   link: "/verify-cis",
   //   isImage: false,
   // },
 ];
@@ -146,7 +146,7 @@ const menuItems = [
   { label: "Job Search", href: "/job-search" },
   { label: "Sectors", href: "/sectors" },
   { label: "Locations", href: "/locations", hasDropdown: true, dropdownItems: locationsSubmenu, columns: 1 },
-  { label: "HIRE NOW", href: "/ai-hire-now", hasDropdown: true, dropdownItems: aiProducts, columns: 1 },
+  { label: "HIRE NOW", href: "/hire-now", hasDropdown: true, dropdownItems: aiProducts, columns: 1 },
   // { label: "Integrations", href: "/integrations" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },

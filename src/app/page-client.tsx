@@ -1022,7 +1022,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             </div>
 
             <div className="rd-contact-buttons">
-              <a href="/ai-hire-now" className="rd-btn rd-btn-gold">HIRE NOW</a>
+              <a href="/hire-now" className="rd-btn rd-btn-gold">HIRE NOW</a>
               <a href="/place-enquiry" className="rd-btn rd-btn-gold">PLACE ENQUIRY</a>
             </div>
           </div>

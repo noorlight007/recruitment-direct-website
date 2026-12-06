@@ -45,6 +45,7 @@ const contactEvents = {
   phone: "employer_phone_click",
   whatsapp: "employer_whatsapp_click",
   web: "employer_enquiry_start",
+  email: "employer_email_click",
 } as const;
 
 let analyticsStarted = false;

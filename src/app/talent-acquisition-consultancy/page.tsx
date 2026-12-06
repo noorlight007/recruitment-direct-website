@@ -184,7 +184,7 @@ export default function TalentAcquisitionConsultancyPage() {
 
             <div className="flex flex-wrap gap-3.5 mb-11">
               <Link
-                href="/ai-hire-now"
+                href="/hire-now"
                 className="inline-block px-6 py-3.5 rounded-lg font-heading font-extrabold text-[14.5px] uppercase tracking-[0.02em] text-[#161616] bg-gradient-to-r from-[#8a6417] via-[#f6d77d] to-[#6f4b10] border-2 border-[#f7d98a] shadow-sm hover:brightness-105 transition-all"
                 style={{
                   background: "linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%)",
@@ -266,7 +266,7 @@ export default function TalentAcquisitionConsultancyPage() {
             </div>
             <p className="mt-5 text-[#767676] text-[14.5px]">
               Exact terms are confirmed at quote stage against the scope of work.{" "}
-              <Link href="/ai-hire-now" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
+              <Link href="/hire-now" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
                 Get in touch
               </Link>{" "}
               to discuss what you need.
@@ -460,7 +460,7 @@ export default function TalentAcquisitionConsultancyPage() {
               Tell us the scope, hourly, half day or full day, and which sector or team it covers, and we will come back with a quote.
             </p>
             <Link
-              href="/ai-hire-now"
+              href="/hire-now"
               className="cta-btn inline-block px-7 py-3.5 rounded-lg font-heading font-extrabold text-[14.5px] uppercase tracking-[0.02em] shadow-md hover:brightness-110 transition-all !text-[#161616]"
               style={{
                 background: "linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%)",
@@ -484,7 +484,7 @@ export default function TalentAcquisitionConsultancyPage() {
               Find Staff
             </Link>{" "}
             &middot;{" "}
-            <Link href="/ai-recruitment" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/applicant-screening" className="text-[#121212] hover:text-[#c89528]">
               Screening Technology
             </Link>{" "}
             &middot;{" "}

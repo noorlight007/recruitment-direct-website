@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Hire Now Transparency Statement | Recruitment Direct UK",
   description: "Transparency statement on Recruitment Direct UK's Hire Now on-demand staffing platform and operational procedures.",
   alternates: {
-    canonical: "https://rd1.co.uk/ai-hire-now-statement",
+    canonical: "https://rd1.co.uk/hire-now-statement",
   },
   openGraph: {
     title: "Hire Now Transparency Statement | Recruitment Direct UK",
     description: "Transparency statement on Recruitment Direct UK's Hire Now on-demand staffing platform and operational procedures.",
-    url: "https://rd1.co.uk/ai-hire-now-statement",
+    url: "https://rd1.co.uk/hire-now-statement",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
   },

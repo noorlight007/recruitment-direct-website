@@ -106,7 +106,7 @@ export default function WhyChooseUsPage() {
             {/* <a href="/contact" className="btn-ai-cta">
               Request Staff
             </a> */}
-            <Link href="/ai-hire-now" className="btn-ai-cta">
+            <Link href="/hire-now" className="btn-ai-cta">
               Try Hire Now
             </Link>
           </motion.div>

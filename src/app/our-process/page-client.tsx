@@ -414,7 +414,7 @@ export default function OurProcessPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <Link href="/ai-hire-now" className="btn-gold">
+                <Link href="/hire-now" className="btn-gold">
                   <span>Hire Now</span>
                   <ArrowRight className="w-4 h-4 text-[#161616]" />
                 </Link>

@@ -109,12 +109,12 @@ export default function Footer() {
       title: "SCREENING & TECHNOLOGY",
       icon: <Shield className="w-5 h-5 text-zinc-900" />,
       items: [
-        { name: "Screening Transparency Policy", link: "/ai-transparency-statement" },
-        { name: "Automated Decision-Making Policy", link: "/ai-automated-decision-making-policy" },
+        { name: "Screening Transparency Policy", link: "/screening-transparency-statement" },
+        { name: "Automated Decision-Making Policy", link: "/automated-decision-making-policy" },
         { name: "Human Review Policy", link: "/human-review-statement" },
         { name: "Screening Fairness & Bias Statement", link: "/bias-fairness-statement" },
-        { name: "Hire Now Statement", link: "/ai-hire-now-statement" },
-        { name: "Automated Screening Call Statement", link: "/ai-screening-call-statement" },
+        { name: "Hire Now Statement", link: "/hire-now-statement" },
+        { name: "Automated Screening Call Statement", link: "/screening-call-statement" },
       ]
     },
     {
@@ -982,8 +982,8 @@ export default function Footer() {
                       </div>
                     </button>
                     <div className={`footer-col-links ${openMobileSections.aiPlatform ? "open" : ""}`}>
-                      <a href="/ai-hire-now">HIRE NOW</a>
-                      <a href="/ai-screening-call-statement">Automated Screening Call</a>
+                      <a href="/hire-now">HIRE NOW</a>
+                      <a href="/screening-call-statement">Automated Screening Call</a>
                       <a href="/integrations">Integrations</a>
                       <a href="/security">Security</a>
                       <a href="/accreditations">Accreditations</a>

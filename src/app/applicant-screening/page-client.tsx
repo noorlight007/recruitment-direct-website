@@ -25,7 +25,7 @@ const aiFeatures = [
   {
     title: "Hire Now Orders",
     description: "Submit volume staffing needs instantly. Our automated sourcing engine maps candidate requirements and kickstarts outreach in seconds.",
-    link: "/ai-hire-now",
+    link: "/hire-now",
     icon: Cpu,
   },
   {
@@ -41,7 +41,7 @@ const statements = [
   {
     title: "Screening Transparency Statement",
     description: "Learn about our framework parameters, data security policies, and how we handle automated communication.",
-    link: "/ai-transparency-statement",
+    link: "/screening-transparency-statement",
   },
   {
     title: "Human-in-the-Loop Policy",

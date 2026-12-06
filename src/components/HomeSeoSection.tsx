@@ -20,7 +20,7 @@ const SECTOR_LINKS = [
   { name: "Engineering", href: "/engineering-recruitment-agency" },
   { name: "Civil Engineering", href: "/civil-engineering-recruitment-agency" },
   { name: "Facilities Management", href: "/facilities-management-recruitment-agency" },
-  { name: "Logistics in England", href: "/logistics-recruitment-agency" },
+  { name: "Logistics", href: "/logistics-recruitment-agency" },
   { name: "Healthcare", href: "/healthcare-recruitment-agency" },
   { name: "Education", href: "/education-recruitment-agency" },
   { name: "Hospitality", href: "/hospitality-recruitment-agency" },

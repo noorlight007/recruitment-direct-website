@@ -127,7 +127,7 @@ export const policies: PolicyItem[] = [
     summary:
       "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR Article 22 and ICO guidance.",
     effectiveDate: "4 November 2026",
-    href: "/ai-automated-decision-making-policy",
+    href: "/automated-decision-making-policy",
     keywords: ["ai automated decision making", "article 22", "automated processing", "ico guidance", "ai ethics", "human review"],
   },
   {
@@ -138,7 +138,7 @@ export const policies: PolicyItem[] = [
     summary:
       "How our automation telephone screening system functions, data collected during candidate calls, call recording transparency, and candidate privacy protections.",
     effectiveDate: "7 September 2026",
-    href: "/ai-screening-call-statement",
+    href: "/screening-call-statement",
     keywords: ["ai screening", "voice screener", "telephone screening", "call recording", "transparency", "automated screening"],
   },
   {

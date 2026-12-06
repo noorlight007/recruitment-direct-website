@@ -11,13 +11,13 @@ export const metadata: Metadata = {
   description:
     "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
   alternates: {
-    canonical: "https://rd1.co.uk/ai-automated-decision-making-policy",
+    canonical: "https://rd1.co.uk/automated-decision-making-policy",
   },
   openGraph: {
     title: "Automated Decision-Making Policy | RDUK",
     description:
       "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
-    url: "https://rd1.co.uk/ai-automated-decision-making-policy",
+    url: "https://rd1.co.uk/automated-decision-making-policy",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
   },

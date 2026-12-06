@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: "Send RD1 the role, location and start date. A consultant will discuss your staffing request.",
   robots: { index: false, follow: true },
   alternates: {
-    canonical: "https://rd1.co.uk/ai-hire-now-form",
+    canonical: "https://rd1.co.uk/hire-now-form",
   },
 };
 

@@ -226,7 +226,7 @@ export default function BiasFairnessStatementPage() {
                   <a href="/data-protection-gdpr-policy" className="text-zinc-900 hover:underline">Data Protection and GDPR Policy</a>.
                 </li>
                 <li>
-                  <a href="/ai-transparency-statement" className="text-zinc-900 hover:underline">Screening Transparency Statement</a>.
+                  <a href="/screening-transparency-statement" className="text-zinc-900 hover:underline">Screening Transparency Statement</a>.
                 </li>
                 <li>
                   <a href="/human-review-statement" className="text-zinc-900 hover:underline">Human Review Statement</a>.

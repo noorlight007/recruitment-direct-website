@@ -293,7 +293,7 @@ export default function ServicesPage() {
             </div>
 
             <div className="mt-10">
-              <Link href="/ai-hire-now" className="btn-gold">
+              <Link href="/hire-now" className="btn-gold">
                 <span>Hire Now</span>
                 <span>→</span>
               </Link>
@@ -504,7 +504,7 @@ export default function ServicesPage() {
             </p>
 
             <div>
-              <Link href="/ai-hire-now" className="btn-gold">
+              <Link href="/hire-now" className="btn-gold">
                 <span>Hire Now</span>
                 <span>→</span>
               </Link>

@@ -18,8 +18,15 @@ export default function CookieBanner() {
 
     function trackContactClick(event: MouseEvent) {
       if (event.defaultPrevented || !(event.target instanceof Element)) return;
-      const channel = event.target.closest("a[data-employer-contact]")?.getAttribute("data-employer-contact");
-      if (channel === "phone" || channel === "whatsapp" || channel === "web") {
+      const link = event.target.closest<HTMLAnchorElement>("a[href]");
+      if (!link) return;
+      const href = link.getAttribute("href") ?? "";
+      const phone = href.replace(/[\s()-]/g, "");
+      const channel = link.dataset.employerContact
+        ?? (/^tel:(?:0|\+44)(?:1324613198|7590882626)$/.test(phone) ? "phone" : undefined)
+        ?? (/^https:\/\/wa\.me\/447590882626(?:[/?#]|$)/.test(href) ? "whatsapp" : undefined)
+        ?? (/^mailto:sales@rd1\.co\.uk(?:\?|$)/i.test(href) ? "email" : undefined);
+      if (channel === "phone" || channel === "whatsapp" || channel === "web" || channel === "email") {
         trackEmployerContact(channel);
       }
     }

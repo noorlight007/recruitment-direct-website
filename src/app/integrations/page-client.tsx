@@ -208,7 +208,7 @@ export default function IntegrationsPage() {
                   ))}
                 </ul>
                 <div className="mt-8">
-                  <Link href="/ai-hire-now" className="btn-gold">
+                  <Link href="/hire-now" className="btn-gold">
                     <span>Hire Now</span>
                     <ArrowRight className="w-4 h-4 text-[#161616]" />
                   </Link>
@@ -594,7 +594,7 @@ export default function IntegrationsPage() {
               </p>
 
               <div>
-                <Link href="/ai-hire-now" className="btn-gold">
+                <Link href="/hire-now" className="btn-gold">
                   <span>Hire Now</span>
                   <ArrowRight className="w-4 h-4 text-[#161616]" />
                 </Link>

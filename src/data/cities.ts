@@ -309,7 +309,7 @@ const flagshipCities: CityPageData[] = [
     ],
     localMarket: [
       "Edinburgh has a diverse employment market covering financial and professional services, tourism, hospitality, education, healthcare, technology, construction, engineering and facilities management.",
-      "Our team can manage individual appointments, urgent temporary cover and larger workforce requirements. We combine experienced recruitment consultants, nationwide candidate sourcing and AI-supported applicant screening to identify suitable people quickly.",
+      "Our team can manage individual appointments, urgent temporary cover and larger workforce requirements. We combine experienced recruitment consultants, nationwide candidate sourcing and applicant screening to identify suitable people quickly.",
       "Candidates are reviewed for experience, availability and role suitability before submission. Relevant Right to Work, qualification and compliance checks are completed in line with the requirements of each assignment.",
     ],
     areas: [
@@ -334,7 +334,7 @@ const flagshipCities: CityPageData[] = [
     localMarket: [
       "Glasgow has a large and varied employment market covering construction, engineering, infrastructure, healthcare, education, technology, logistics, commercial services, facilities management and hospitality.",
       "RDUK supports organisations across Glasgow and neighbouring local authority areas with flexible recruitment solutions.",
-      "Our consultants combine local market knowledge, nationwide candidate sourcing and AI-supported applicant screening.",
+      "Our consultants combine local market knowledge, nationwide candidate sourcing and applicant screening.",
     ],
     areas: [
       "Glasgow city centre", "Finnieston", "Partick", "Hillington", "Govan", "Pollokshields", "Maryhill",
@@ -404,7 +404,7 @@ const flagshipCities: CityPageData[] = [
     localMarket: [
       "London has one of the United Kingdom's largest and most varied employment markets, creating demand across construction, infrastructure, facilities management, healthcare, education, logistics, technology, commercial services and hospitality.",
       "RDUK supports employers with individual vacancies, urgent workforce requirements and high-volume recruitment campaigns.",
-      "Our consultants combine nationwide candidate sourcing with AI-supported applicant screening and relevant compliance checks.",
+      "Our consultants combine nationwide candidate sourcing with applicant screening and relevant compliance checks.",
     ],
     areas: [
       "Central London", "Westminster", "City of London", "Camden", "Islington", "Hackney", "Hammersmith and Fulham",
@@ -452,7 +452,7 @@ const flagshipCities: CityPageData[] = [
     localMarket: [
       "Manchester has a varied regional economy with demand across construction, infrastructure, logistics, healthcare, education, digital technology, professional services and hospitality.",
       "RDUK supports employers requiring one key appointment or an entire project workforce.",
-      "Nationwide candidate sourcing and AI-supported applicant screening help our consultants respond quickly to changing recruitment requirements.",
+      "Nationwide candidate sourcing and applicant screening help our consultants respond quickly to changing recruitment requirements.",
     ],
     areas: [
       "Manchester city centre", "Salford", "Trafford", "Stockport", "Bolton", "Bury", "Oldham", "Rochdale",
@@ -635,7 +635,7 @@ const flagshipCities: CityPageData[] = [
     ],
     localMarket: [
       "Nottingham has an active regional economy creating demand across construction, healthcare, education, technology, logistics, commercial office and hospitality.",
-      "Our consultants combine local market knowledge with AI-supported candidate screening and robust compliance procedures.",
+      "Our consultants combine local market knowledge with applicant screening and robust compliance procedures.",
     ],
     areas: [
       "Nottingham city centre", "Beeston", "Clifton", "Lenton", "Sherwood", "West Bridgford", "Wollaton",

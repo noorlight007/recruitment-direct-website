@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Screening Transparency Statement | Recruitment Direct UK",
   description: "Our policy and commitment to responsible use of automated tools, human oversight, and algorithmic transparency in recruitment operations.",
   alternates: {
-    canonical: "https://rd1.co.uk/ai-transparency-statement",
+    canonical: "https://rd1.co.uk/screening-transparency-statement",
   },
   openGraph: {
     title: "Screening Transparency Statement | Recruitment Direct UK",
     description: "Our policy and commitment to responsible use of automated tools, human oversight, and algorithmic transparency in recruitment operations.",
-    url: "https://rd1.co.uk/ai-transparency-statement",
+    url: "https://rd1.co.uk/screening-transparency-statement",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
   },

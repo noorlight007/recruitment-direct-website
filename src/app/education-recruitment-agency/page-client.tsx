@@ -38,7 +38,7 @@ export default function EducationAgencyPage() {
     },
     {
       question: "Do you supply staff through frameworks?",
-      answer: "Yes. Recruitment Direct UK Ltd is an approved supplier on key local authority and national educational staffing frameworks, ensuring full compliance and competitive pricing structures."
+      answer: "Yes. Recruitment Direct UK Ltd is an approved supplier on key local authority and national educational staffing frameworks, with clear terms and compliance checks structures."
     },
     {
       question: "Do you provide temporary or supply cover?",
@@ -88,10 +88,10 @@ export default function EducationAgencyPage() {
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
-                <Link href="/ai-hire-now" className={goldButtonClass}>
+                <Link href="/hire-now" className={goldButtonClass}>
                   Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
+                <Link href="/hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
                 </Link>
               </div>
@@ -293,10 +293,10 @@ export default function EducationAgencyPage() {
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
-                <Link href="/ai-hire-now" className={goldButtonClass}>
+                <Link href="/hire-now" className={goldButtonClass}>
                   Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
+                <Link href="/hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
                 </Link>
                 <a href="tel:01324613198" className={goldButtonClass}>
@@ -362,7 +362,7 @@ export default function EducationAgencyPage() {
                 Submit supply staffing requests 24/7. automation screens our database to match qualified teachers and classroom assistants in minutes.
               </p>
               <div className="flex justify-center">
-                <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>
+                <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>
                   Submit Vacancy
                 </Link>
               </div>

@@ -88,10 +88,10 @@ export default function ConstructionAgencyPage() {
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
-                <Link href="/ai-hire-now" className={goldButtonClass}>
+                <Link href="/hire-now" className={goldButtonClass}>
                   Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
+                <Link href="/hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
                 </Link>
               </div>
@@ -615,10 +615,10 @@ export default function ConstructionAgencyPage() {
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
-                <Link href="/ai-hire-now" className={goldButtonClass}>
+                <Link href="/hire-now" className={goldButtonClass}>
                   Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
-                <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
+                <Link href="/hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
                 </Link>
                 <a href="tel:01324613198" className={goldButtonClass}>
@@ -684,7 +684,7 @@ export default function ConstructionAgencyPage() {
                 Submit staffing requests 24/7. automation screens our database to match qualified construction workers in minutes.
               </p>
               <div className="flex justify-center">
-                <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>
+                <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>
                   Submit Vacancy
                 </Link>
               </div>
