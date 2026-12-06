@@ -1,5 +1,6 @@
 import type { LocationData, CountrySlug } from '@/lib/locations';
 import { cities } from '@/data/cities';
+import { NAMED_LOCALITIES } from './named-localities';
 
 // ---------------------------------------------------------------------------
 // LOCATION DATA
@@ -136,24 +137,31 @@ export const ENRICHED: LocationData[] = [
   },
 ];
 
-// Map 354 real locations from cities dataset
-export const REAL_LOCATIONS: LocationData[] = cities.map((base) => ({
-  slug: base.slug,
-  name: base.city,
-  country: base.countrySlug as CountrySlug,
-  region: base.widerArea,
-  hubSlug: base.hubSlug,
-  districts: base.isHub || base.employmentSites?.length ? base.areas : undefined,
-  employmentSites: base.employmentSites,
-  transport: base.transport,
-  localSectors: base.localSectors,
-}));
+// Keep the editorial lists where present. Use named gazetteer places where the
+// earlier feed had a generic placeholder or no usable district list.
+export const REAL_LOCATIONS: LocationData[] = cities.map((base) => {
+  const namedLocalities = NAMED_LOCALITIES[`${base.countrySlug}/${base.slug}`];
+  return {
+    slug: base.slug,
+    name: base.city,
+    country: base.countrySlug as CountrySlug,
+    region: base.widerArea,
+    hubSlug: base.hubSlug,
+    districts: namedLocalities ?? base.areas,
+    ...(namedLocalities && { localitySource: 'geonames' }),
+    employmentSites: base.employmentSites,
+    transport: base.transport,
+    localSectors: base.localSectors,
+  };
+});
 
 // Merge enriched data over base locations
 export const LOCATIONS: LocationData[] = [
   ...REAL_LOCATIONS.map((base) => {
     const enriched = ENRICHED.find((e) => e.country === base.country && e.slug === base.slug);
-    return enriched ? { ...base, ...enriched } : base;
+    return enriched
+      ? { ...base, ...enriched, localitySource: enriched.districts ? undefined : base.localitySource }
+      : base;
   }),
   ...ENRICHED.filter((e) => !REAL_LOCATIONS.some((base) => base.country === e.country && base.slug === e.slug)),
 ];
