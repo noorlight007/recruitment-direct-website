@@ -1,14 +1,10 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import mapboxgl from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 import { useRouter } from "next/navigation";
-import { ChevronLeft } from "lucide-react";
 import Link from "next/link";
-import { cities, CityPageData } from "@/data/cities";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 
 mapboxgl.accessToken = process.env.NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN || "";
 
@@ -102,82 +98,30 @@ const offices: OfficeLocation[] = [
   },
 ];
 
-// Helper to format the tooltip name
-const formatTooltipName = (name: string) => {
-  if (name.includes("(Head Office)") || name.includes("(HO)")) {
-    return `Edinburgh<br/><span style="font-size: 12px; font-weight: 500; opacity: 0.8; display: block; margin-top: 2px;">(Head Office)</span>`;
-  }
-  return name;
-};
+const coverageBounds: mapboxgl.LngLatBoundsLike = [[-10.6, 49.8], [2.1, 59.0]];
 
-// Handcrafted responsive center and zoom defaults to frame the UK perfectly inside the smaller container
-// Increased map scale by 20% (zoom +0.26) and re-centered to make the UK more dominant and keep Scotland, Cardiff, and London visible.
-const getMapDefaults = (width?: number) => {
-  const currentWidth = width ?? (typeof window !== "undefined" ? window.innerWidth : 1024);
-  let zoom = 5.41;
-  let center: [number, number] = [-3.8, 55.00];
-  if (currentWidth < 360) zoom = 3.91;
-  else if (currentWidth < 480) zoom = 4.16;
-  else if (currentWidth < 600) zoom = 4.36;
-  else if (currentWidth < 768) zoom = 4.56;
-  else if (currentWidth < 992) zoom = 4.76;
-  else if (currentWidth < 1200) zoom = 5.20;
-  return {
-    center,
-    zoom,
-  };
-};
+function fitCoverage(map: mapboxgl.Map) {
+  const { clientWidth, clientHeight } = map.getContainer();
+  const horizontal = Math.min(96, Math.round(clientWidth * 0.13));
+  const vertical = Math.round(clientHeight * 0.07);
+  const camera = map.cameraForBounds(coverageBounds, {
+    padding: { top: vertical, bottom: vertical, left: horizontal, right: horizontal },
+  });
+  if (camera) map.jumpTo({ ...camera, pitch: 0, bearing: 0 });
+}
 
 interface UKCoverageMapProps {
   isEmbed?: boolean;
 }
-
-const getCityData = (officeName: string): CityPageData | null => {
-  const cleanName = officeName.replace(" (HO)", "").replace(" (Head Office)", "").trim();
-  return cities.find((c) => c.city.toLowerCase() === cleanName.toLowerCase()) || null;
-};
 
 export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
   const router = useRouter();
   const mapContainerRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const mapRef = useRef<mapboxgl.Map | null>(null);
-  const activePopupRef = useRef<mapboxgl.Popup | null>(null);
 
-  const [selectedOffice, setSelectedOffice] = useState<OfficeLocation | null>(null);
-  const [selectedCityData, setSelectedCityData] = useState<CityPageData | null>(null);
-
-  // Handle clicking on the interactive sidebar city buttons
-  const handleCityClick = (office: OfficeLocation) => {
-    router.push(office.url);
-  };
-
-  const handleBack = () => {
-    if (typeof window !== "undefined" && window.history.length > 1) {
-      router.back();
-    } else {
-      router.push("/");
-    }
-  };
-
-  // Reset map view to fit defaults
   const handleResetView = () => {
-    if (!mapRef.current) return;
-
-    // Clear active popup
-    if (activePopupRef.current) {
-      activePopupRef.current.remove();
-    }
-
-    const containerWidth = mapContainerRef.current?.clientWidth ?? (typeof window !== "undefined" ? window.innerWidth : 1024);
-    const defaults = getMapDefaults(containerWidth);
-    mapRef.current.flyTo({
-      center: defaults.center,
-      zoom: defaults.zoom,
-      pitch: 0,
-      bearing: 0,
-      duration: 1500,
-    });
+    if (mapRef.current) fitCoverage(mapRef.current);
   };
 
   useEffect(() => {
@@ -191,104 +135,30 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
     const initMap = (): (() => void) | undefined => {
       if (!mapContainerRef.current || !canvasRef.current) return undefined;
 
-      const initialWidth = mapContainerRef.current?.clientWidth ?? (typeof window !== "undefined" ? window.innerWidth : 1024);
-      const defaults = getMapDefaults(initialWidth);
-
-      // 1. Initialize Mapbox using standard Dark-v11 style in a flat 2D projection
     const map = new mapboxgl.Map({
       container: mapContainerRef.current,
       style: "mapbox://styles/mapbox/dark-v11",
-      projection: { name: "mercator" } as any, // Force flat Mercator projection so Scotland is not distorted by Globe curvature
-      center: defaults.center,
-      zoom: defaults.zoom,
-      pitch: 0,
-      bearing: 0,
+      projection: { name: "mercator" },
+      center: [-4.25, 54.6],
+      zoom: 5,
+      minPitch: 0,
+      maxPitch: 0,
       interactive: !isEmbed,
       attributionControl: false,
     });
 
     mapRef.current = map;
+    fitCoverage(map);
 
-    // 2. Configure navigation controls/behaviors based on isEmbed
-    if (isEmbed) {
+    if (!isEmbed) {
       map.scrollZoom.disable();
-      map.boxZoom.disable();
       map.dragRotate.disable();
-      map.dragPan.disable();
-      map.keyboard.disable();
-      map.doubleClickZoom.disable();
-      map.touchZoomRotate.disable();
-    } else {
-      map.scrollZoom.enable();
-      map.boxZoom.enable();
-      map.dragPan.enable();
-      map.keyboard.enable();
-      map.doubleClickZoom.enable();
-      map.touchZoomRotate.enable();
-      map.dragRotate.disable(); // Lock orientation
-      map.touchZoomRotate.disableRotation(); // Lock rotation on pinch
-      
-      // Fit UK & Ireland bounds initially
-      const ukBounds: [[number, number], [number, number]] = [
-        [-10.5, 49.8],
-        [2.5, 58.6]
-      ];
-      map.fitBounds(ukBounds, {
-        padding: {
-          top: typeof window !== "undefined" && window.innerWidth < 768 ? 80 : 100,
-          bottom: typeof window !== "undefined" && window.innerWidth < 768 ? 200 : 100,
-          left: typeof window !== "undefined" && window.innerWidth < 768 ? 24 : 100,
-          right: typeof window !== "undefined" && window.innerWidth < 768 ? 24 : 100
-        },
-        animate: false
-      });
-      
-      // Background click resets city selection
-      map.on("click", (e) => {
-        const target = e.originalEvent.target as HTMLElement;
-        if (!target.closest("[id^='marker-']")) {
-          setSelectedOffice(null);
-          setSelectedCityData(null);
-          map.fitBounds(ukBounds, {
-            padding: {
-              top: typeof window !== "undefined" && window.innerWidth < 768 ? 80 : 100,
-              bottom: typeof window !== "undefined" && window.innerWidth < 768 ? 200 : 100,
-              left: typeof window !== "undefined" && window.innerWidth < 768 ? 24 : 100,
-              right: typeof window !== "undefined" && window.innerWidth < 768 ? 24 : 100
-            },
-            duration: 1000
-          });
-        }
-      });
+      map.touchZoomRotate.disableRotation();
     }
 
-    // 3. Initialize ResizeObserver to dynamically update map layout
-    const resizeObserver = new ResizeObserver((entries) => {
-      if (mapRef.current) {
-        mapRef.current.resize();
-        if (isEmbed) {
-          for (let entry of entries) {
-            const width = entry.contentRect.width;
-            const newDefaults = getMapDefaults(width);
-            mapRef.current.setZoom(newDefaults.zoom);
-            baseCenter = newDefaults.center;
-          }
-        } else {
-          const ukBounds: [[number, number], [number, number]] = [
-            [-10.5, 49.8],
-            [2.5, 58.6]
-          ];
-          mapRef.current.fitBounds(ukBounds, {
-            padding: {
-              top: typeof window !== "undefined" && window.innerWidth < 768 ? 80 : 100,
-              bottom: typeof window !== "undefined" && window.innerWidth < 768 ? 200 : 100,
-              left: typeof window !== "undefined" && window.innerWidth < 768 ? 24 : 100,
-              right: typeof window !== "undefined" && window.innerWidth < 768 ? 24 : 100
-            },
-            duration: 500
-          });
-        }
-      }
+    const resizeObserver = new ResizeObserver(() => {
+      map.resize();
+      fitCoverage(map);
     });
     resizeObserver.observe(mapContainerRef.current);
 
@@ -377,10 +247,10 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
     let animationFrameId: number;
     const cameraStartTime = Date.now();
     let pulseStep = 0;
-    let baseCenter = defaults.center;
 
     // 6. Setup Custom Layers and Animations on map load
     map.on("load", () => {
+      fitCoverage(map);
       const allLayers = map.getStyle().layers;
 
       // Add NASA Black Marble raster source and layer to show city lights at night
@@ -568,13 +438,6 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
         lastCameraState = { zoom, lng: center.lng, lat: center.lat };
       }
 
-      // Keep map static, stable, and flat (pitch: 0, bearing: 0) to ensure accurate proportions.
-      if (isEmbed) {
-        map.setCenter(baseCenter);
-      }
-      map.setPitch(0);
-      map.setBearing(0);
-
       const now = Date.now();
       const nowSec = now / 1000;
 
@@ -715,9 +578,6 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
         resizeObserver.disconnect();
         observer.disconnect();
         cancelAnimationFrame(animationFrameId);
-        if (activePopupRef.current) {
-          activePopupRef.current.remove();
-        }
         if (mapRef.current) {
           mapRef.current.remove();
         }
@@ -763,41 +623,40 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
             padding: 100px 24px;
           }
 
-          /* Dedicated Locations Full Page Wrapper */
           .locations-page-section {
             position: relative;
             width: 100%;
-            height: calc(100vh - 56px); /* minus top bar on mobile */
-            overflow: hidden;
-            background: linear-gradient(180deg, #020202 0%, #080808 50%, #1d1d1d 100%);
           }
 
-          @media (min-width: 992px) {
-            .locations-page-section {
-              height: auto;
-              min-height: 850px;
-              padding: 60px 24px 100px;
-              background: linear-gradient(180deg, #020202 0%, #080808 50%, #1d1d1d 100%);
-            }
+          .locations-page-section .map-wrapper {
+            padding: 0;
           }
 
-          /* Ensure full screen map container when not embedded */
           .locations-page-section #map-container {
-            width: 100%;
-            height: 100%;
-            border-radius: 0;
-            box-shadow: none;
+            height: clamp(410px, 62vw, 620px) !important;
+            min-height: 0 !important;
+            max-height: none !important;
+            aspect-ratio: auto !important;
             animation: none;
-            background: linear-gradient(180deg, #000000 0%, #000000 80%, #1c1c1c 100%);
+            box-shadow: none;
           }
 
-          @media (min-width: 992px) {
-            .locations-page-section #map-container {
-              height: 800px;
-              border-radius: 24px;
-              box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85), 0 0 45px rgba(34, 34, 34, 0.18);
-              animation: floatMap 12s ease-in-out infinite;
-              background: linear-gradient(180deg, #000000 0%, #000000 80%, #1c1c1c 100%);
+          .coverage-map-reset {
+            position: absolute;
+            right: 16px;
+            bottom: 16px;
+            z-index: 50;
+            padding: 8px 12px;
+            color: white;
+            background: #151515;
+            border: 1px solid #777;
+            border-radius: 6px;
+            font-size: 13px;
+          }
+
+          @media (max-width: 700px) {
+            .locations-page-section .city-label-text {
+              display: none;
             }
           }
 
@@ -1199,48 +1058,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
         </defs>
       </svg>
 
-      {/* DEDICATED FULL PAGE LAYOUT (only when isEmbed={false}) */}
-      {!isEmbed && (
-        <>
-          {/* Desktop Navbar */}
-          <div className="hidden lg:block">
-            <Navbar />
-          </div>
-
-          {/* Mobile Top Bar */}
-          <div className="lg:hidden h-14 w-full bg-[#0e0e0e]/85 backdrop-blur-md border-b border-white/5 flex items-center justify-between px-4 z-20 relative select-none">
-            <div className="flex-1 flex justify-start">
-              <button 
-                onClick={handleBack}
-                className="flex items-center gap-1.5 text-white/90 hover:text-white transition-all py-1.5 px-3 rounded-full border border-white/10 hover:border-white/20 bg-white/5 hover:bg-white/10 text-xs font-semibold focus:outline-none focus-visible:ring-1 focus-visible:ring-white/30"
-              >
-                <ChevronLeft className="w-4 h-4 text-white" />
-                <span>Back</span>
-              </button>
-            </div>
-            <div className="flex-shrink-0 text-center px-2">
-              <span className="text-white font-bold text-sm sm:text-base tracking-wide">
-                Locations
-              </span>
-            </div>
-            <div className="flex-1 flex justify-end">
-              {/* Symmetrical empty spacer to perfectly center the title */}
-              <div className="w-[74px]" />
-            </div>
-          </div>
-        </>
-      )}
-
-      <section className={isEmbed ? "uk-map-section" : "locations-page-section flex flex-col justify-between"}>
-        {/* Desktop Page Title if not embedded */}
-        {!isEmbed && (
-          <div className="hidden lg:block max-w-7xl mx-auto px-4 mb-4 text-center pt-24">
-            <h2 className="text-white text-4xl font-extrabold tracking-tight">Our Locations</h2>
-            <p className="text-white/60 text-base mt-2">Explore our recruitment services across flagship cities in the UK and Ireland</p>
-          </div>
-        )}
-
-        {/* <div className="background-gradient"></div> */}
+      <section className={isEmbed ? "uk-map-section" : "locations-page-section"} aria-label="UK and Ireland recruitment coverage map">
         <div className="map-wrapper w-full flex-1 lg:flex-initial relative flex flex-col justify-start lg:justify-center pt-2 lg:pt-0 px-4 lg:px-0">
           <div id="map-container" style={{ background: "linear-gradient(135deg, #000000 0%, #000000 80%, #1c1c1c 100%)" }}>
             <div ref={mapContainerRef} id="map" />
@@ -1256,18 +1074,16 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
 
             {/* Custom Projected React-rendered Markers positioned directly via JS projection in the animation loop */}
             {offices.map((office) => (
-              <div
+              <Link
                 key={office.name}
+                href={office.url}
+                aria-label={office.name.replace(" (HO)", "")}
                 id={`marker-${office.name.replace(/[^a-zA-Z0-9]/g, "-")}`}
                 className="absolute z-40 cursor-pointer group city-marker-touch-target"
                 style={{
                   left: 0,
                   top: 0,
                   transform: "translate(-50%, -50%) translate(-9999px, -9999px)",
-                }}
-                onClick={(e) => {
-                  e.stopPropagation();
-                  router.push(office.url);
                 }}
               >
                 {/* City hub: Refined Champagne-Gold Node */}
@@ -1278,7 +1094,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
                 </svg>
                 
                 {/* Premium Floating Tooltip on Hover */}
-                <div className="absolute bottom-[calc(100%+8px)] left-1/2 -translate-x-1/2 bg-[#060606] text-white text-[12px] font-semibold py-1.5 px-3 rounded-lg border border-white/10 shadow-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap text-center">
+                <div className="absolute bottom-[calc(100%+8px)] left-1/2 -translate-x-1/2 bg-[#060606] text-white text-[12px] font-semibold py-1.5 px-3 rounded-lg border border-white/10 shadow-2xl opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap text-center">
                   {office.name.includes("Edinburgh") ? (
                     <>
                       Edinburgh
@@ -1305,8 +1121,13 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
                     <span className="city-label-suffix"> (Head Office)</span>
                   )}
                 </span>
-              </div>
+              </Link>
             ))}
+            {!isEmbed && (
+              <button type="button" className="coverage-map-reset" onClick={handleResetView}>
+                Reset map
+              </button>
+            )}
           </div>
 
 
@@ -1329,12 +1150,6 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
           )}
         </div>
 
-        {/* Desktop Footer */}
-        {!isEmbed && (
-          <div className="hidden lg:block w-full">
-            <Footer />
-          </div>
-        )}
       </section>
     </>
   );

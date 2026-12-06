@@ -313,8 +313,8 @@ export default function Footer() {
         /* Main grid */
         .rd-footer-main {
           display: grid;
-          grid-template-columns: 1fr auto;
-          gap: 64px;
+          grid-template-columns: minmax(0, 1fr) minmax(224px, 260px);
+          gap: 28px;
           align-items: flex-start;
           border-top: 1px solid rgba(255,255,255,0.18);
           padding-top: 40px;
@@ -325,16 +325,17 @@ export default function Footer() {
         /* 5 left columns */
         .rd-footer-columns {
           display: grid;
-          grid-template-columns: repeat(5, minmax(0, 1fr));
-          gap: 28px;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
+          gap: 24px;
           flex: 1;
           margin-top: 5px;
         }
 
         .footer-col {
-          padding-right: 16px;
+          min-width: 0;
+          padding-right: 12px;
           border-right: 1px solid rgba(255, 255, 255, 0.12);
-          min-height: 240px;
+          overflow-wrap: anywhere;
         }
 
         .footer-col:last-child {
@@ -364,7 +365,7 @@ export default function Footer() {
           margin: 0 0 20px;
           font-size: 15px;
           text-transform: uppercase;
-          letter-spacing: 2px;
+          letter-spacing: 1px;
           font-weight: 700;
           color: #F4F4F2 !important;
         }
@@ -669,8 +670,8 @@ export default function Footer() {
           }
 
           .rd-footer-columns {
-            grid-template-columns: repeat(3, 1fr);
-            gap: 28px;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+            gap: 24px;
           }
 
           .rd-footer-right {
