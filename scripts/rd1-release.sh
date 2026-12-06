@@ -13,11 +13,16 @@ test -r .env
 test -d .next
 test "$(git branch --show-current)" = main
 old=$(git rev-parse HEAD)
-git diff HEAD --quiet -- . ':(exclude).env'
+git diff --cached --quiet
+if ! git diff HEAD --quiet -- . ':(exclude).env' ':(exclude)yarn.lock'; then
+  echo 'Unexpected tracked VPS-local changes. Files:'
+  git diff HEAD --name-only -- . ':(exclude).env' ':(exclude)yarn.lock'
+  exit 1
+fi
 git fetch https://github.com/noorlight007/recruitment-direct-website.git main
 git merge-base --is-ancestor "$target" FETCH_HEAD
 git merge-base --is-ancestor "$old" "$target"
-git diff --quiet "$old" "$target" -- .env package.json package-lock.json
+git diff --quiet "$old" "$target" -- .env yarn.lock package.json package-lock.json
 stage=$(mktemp -d /var/www/rd1-release.XXXXXX)
 git archive "$target" | tar -x -C "$stage"
 for name in .env .env.local .env.production .env.production.local; do
