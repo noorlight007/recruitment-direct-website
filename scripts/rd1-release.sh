@@ -3,7 +3,7 @@ set -Eeuo pipefail
 trap 'printf "RD1 stopped before switching the live site (line %s)\n" "$LINENO" >&2' ERR
 app=/var/www/recruitment-direct-website
 service=rd1-website
-target=1adba95cbc871b0c9fd253814768a06485578a41
+target=c64f666f45500e9f4421a1e1ed8f83c0ae2e0a0e
 exec 9>/run/lock/rd1-release.lock
 flock -n 9
 cd "$app"
