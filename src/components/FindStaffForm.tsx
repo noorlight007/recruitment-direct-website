@@ -935,7 +935,7 @@ export default function FindStaffForm({
                 Email
               </button>
 
-              {/* AI Hire Now Button */}
+              {/* Hire Now Button */}
               <button
                 type="button"
                 onClick={handleAIHireNow}
@@ -944,7 +944,7 @@ export default function FindStaffForm({
               >
                 <span className="flex items-center gap-2">
                   <Sparkles className="w-4 h-4 text-[#d3a94a] flex-shrink-0" />
-                  {isSubmitting ? "Creating..." : "AI Hire Now"}
+                  {isSubmitting ? "Creating..." : "Hire Now"}
                 </span>
               </button>
             </div>

@@ -92,17 +92,17 @@ export default function TermsOfUsePage() {
             </div>
           </section>
 
-          {/* 4. AI-Assisted Services */}
+          {/* 4. Technology-Assisted Services */}
           <section className="terms-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              4. AI-Assisted Services
+              4. Technology-Assisted Services
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support recruitment, communication, compliance and business operations.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support recruitment, communication, compliance and business operations.
               </p>
               <p>
-                AI-assisted services may include:
+                technology-assisted services may include:
               </p>
               <ul className="space-y-3 mt-2 pl-2">
                 {[
@@ -120,7 +120,7 @@ export default function TermsOfUsePage() {
                 ))}
               </ul>
               <p className="mt-4">
-                AI-generated information is provided for assistance purposes only and should not be relied upon as professional, legal, financial or employment advice.
+                automatically generated information is provided for assistance purposes only and should not be relied upon as professional, legal, financial or employment advice.
               </p>
               <p>
                 All recruitment decisions remain subject to appropriate human review and oversight.
@@ -220,7 +220,7 @@ export default function TermsOfUsePage() {
                   "Reliance upon information contained on this website.",
                   "Temporary website unavailability.",
                   "Technical issues, interruptions or errors.",
-                  "AI-generated content or automated communications."
+                  "automatically generated content or automated communications."
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />

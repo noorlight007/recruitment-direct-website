@@ -32,13 +32,13 @@ const sectorsList = [
     name: "Construction",
     slug: "construction",
     icon: HardHat,
-    description: "Sourcing skilled trades, plant operators, site management, and labourers for major commercial and residential projects.",
+    description: "Skilled trades, plant operators, site managers and labourers on major commercial and residential projects.",
   },
   {
     name: "Engineering",
     slug: "engineering",
     icon: Wrench,
-    description: "Technical, mechanical, electrical and structural personnel for manufacturing, design, and infrastructure installations.",
+    description: "Technical, mechanical, electrical and structural specialists across manufacturing, design and infrastructure.",
   },
   {
     name: "Renewables & Energy",
@@ -125,7 +125,7 @@ export default function SectorsPageClient() {
             transition={{ delay: 0.1 }}
             className="text-white/60 text-lg md:text-xl max-w-2xl mx-auto"
           >
-            Find the right recruitment team for your role. We supply temporary, contract and permanent staff across sectors including construction, engineering and facilities management.
+            Talk to a consultant about your vacancy. We supply temporary, contract and permanent staff across sectors including construction, engineering and facilities management.
           </motion.p>
         </div>
       </section>
@@ -180,7 +180,7 @@ export default function SectorsPageClient() {
           >
             <div className="relative">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
-                Need staff for your sector?
+                Need specialist staff?
               </h2>
               <p className="text-white/70 text-base md:text-lg max-w-2xl mx-auto mb-8">
                 Connect with our dedicated recruitment consultants to secure qualified personnel today.

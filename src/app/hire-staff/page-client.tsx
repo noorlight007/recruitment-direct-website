@@ -43,7 +43,7 @@ const CORE_SECTORS = ["Construction", "Renewables", "Engineering", "Logistics", 
 const FAQS = [
   {
     question: "How quickly can you find me staff?",
-    answer: "Enquiries submitted through AI Hire Now are processed immediately, triggering candidate matching against our database. Recruitment consultants verify all profiles. WhatsApp and email requests are received directly by consultants for prompt setup."
+    answer: "Enquiries submitted through Hire Now are processed immediately, triggering candidate matching against our database. Recruitment consultants verify all profiles. WhatsApp and email requests are received directly by consultants for prompt setup."
   },
   {
     question: "Which sectors do you cover?",
@@ -62,8 +62,8 @@ const FAQS = [
     answer: "No. Submitting your staffing requirement or asking for a quote is completely free of charge. You will only discuss fee structures and terms once we start submitting candidates for your review."
   },
   {
-    question: "What is AI Hire Now?",
-    answer: "AI Hire Now is our direct system integration. It automatically creates a new job post in our CRM and triggers an AI search across our candidate pool, bypassing wait times to get matching started instantly."
+    question: "What is Hire Now?",
+    answer: "Hire Now is our direct system integration. It automatically creates a new job post in our CRM and triggers an automated search across our candidate pool, bypassing wait times to get matching started instantly."
   }
 ];
 
@@ -117,7 +117,7 @@ export default function HireStaffPage() {
                   <span className="text-[#d3a94a] block mt-2">Any Sector. Any Role. Fast.</span>
                 </h1>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
-                  From a x4 Pharmacist in Newcastle to 24 labourers in Liverpool — tell us who you need and we'll find them, fast. Backed by AI-powered screening, every candidate recruiter verified, and a UK-wide network built since 2006.
+                  From a x4 Pharmacist in Newcastle to 24 labourers in Liverpool — tell us who you need and we'll find them, fast. Backed by technology-supported screening, every candidate recruiter verified, and a UK-wide network built since 2006.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-2">
                   <button
@@ -216,7 +216,7 @@ export default function HireStaffPage() {
               {[
                 { step: "01", title: "Tell us who you need", desc: "Search a job title directly, or browse by sector and pick the exact role." },
                 { step: "02", title: "Add location & quantity", desc: "One person or twenty — tell us where and how many staff you require." },
-                { step: "03", title: "Choose how to send it", desc: "WhatsApp, email, or AI Hire Now for the fastest possible start." },
+                { step: "03", title: "Choose how to send it", desc: "WhatsApp, email, or Hire Now for the fastest possible start." },
                 { step: "04", title: "We get to work", desc: "AI-screened candidates, recruiter verified and compliance-checked, matched to your brief." }
               ].map((item) => (
                 <div key={item.step} className="bg-[#090909]/60 border border-white/10 rounded-xl p-6 space-y-3">

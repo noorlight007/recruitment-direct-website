@@ -16,35 +16,35 @@ import {
 
 const aiProducts = [
   {
-    title: "AI Hire Now",
+    title: "Hire Now",
     description: "Order Staff 24/7",
     icon: Zap,
     link: "/ai-hire-now",
     isImage: false,
   },
   {
-    title: "Ask AI Steve",
+    title: "Ask Steve",
     description: "Recruitment support 24/7",
     icon: UserCheck,
     link: "/",
     isImage: false,
   },
   {
-    title: "AI Applicant Screening Call",
+    title: "Applicant Screening Call",
     description: "Watch screening in action",
     icon: Phone,
     link: "/",
     isImage: false,
   },
   // {
-  //   title: "AI Verify Supplier",
+  //   title: "automation Verify Supplier",
   //   description: "Start supplier verification form",
   //   icon: ShieldCheck,
   //   link: "/verify-supplier-form",
   //   isImage: false,
   // },
   // {
-  //   title: "AI Verify CIS",
+  //   title: "automation Verify CIS",
   //   description: "Start CIS verification form",
   //   icon: ShieldCheck,
   //   link: "/ai-verify-cis",
@@ -146,7 +146,7 @@ const menuItems = [
   { label: "Job Search", href: "/job-search" },
   { label: "Sectors", href: "/sectors" },
   { label: "Locations", href: "/locations", hasDropdown: true, dropdownItems: locationsSubmenu, columns: 1 },
-  { label: "AI Recruitment", href: "/ai-recruitment", hasDropdown: true, dropdownItems: aiProducts, columns: 1 },
+  { label: "HIRE NOW", href: "/ai-hire-now", hasDropdown: true, dropdownItems: aiProducts, columns: 1 },
   // { label: "Integrations", href: "/integrations" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -218,9 +218,9 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleOpenAIRecruitment = () => {
-      setActiveDropdown("AI Recruitment");
+      setActiveDropdown("HIRE NOW");
       setMobileOpen(true);
-      setMobileSubmenu("AI Recruitment");
+      setMobileSubmenu("HIRE NOW");
     };
 
     const handleOpenClients = () => {
@@ -247,9 +247,9 @@ export default function Navbar() {
 
     const checkHash = () => {
       if (window.location.hash === "#ai-recruitment") {
-        setActiveDropdown("AI Recruitment");
+        setActiveDropdown("HIRE NOW");
         setMobileOpen(true);
-        setMobileSubmenu("AI Recruitment");
+        setMobileSubmenu("HIRE NOW");
       } else if (window.location.hash === "#clients") {
         setActiveDropdown("Clients");
         setMobileOpen(true);
@@ -336,10 +336,10 @@ export default function Navbar() {
                                   target={subItem.link?.startsWith("http") ? "_blank" : undefined}
                                   rel={subItem.link?.startsWith("http") ? "noopener noreferrer" : undefined}
                                   onClick={(e) => {
-                                    if (subItem.title === "Ask AI Steve") {
+                                    if (subItem.title === "Ask Steve") {
                                       e.preventDefault();
                                       window.dispatchEvent(new CustomEvent('open-ai-steve'));
-                                    } else if (subItem.title === "AI Applicant Screening Call") {
+                                    } else if (subItem.title === "Applicant Screening Call") {
                                       e.preventDefault();
                                       setIsVideoOpen(true);
                                     }
@@ -487,10 +487,10 @@ export default function Navbar() {
                                   <Link
                                     href={subItem.link}
                                     onClick={(e) => {
-                                      if (subItem.title === "Ask AI Steve") {
+                                      if (subItem.title === "Ask Steve") {
                                         e.preventDefault();
                                         window.dispatchEvent(new CustomEvent('open-ai-steve'));
-                                      } else if (subItem.title === "AI Applicant Screening Call") {
+                                      } else if (subItem.title === "Applicant Screening Call") {
                                         e.preventDefault();
                                         setIsVideoOpen(true);
                                       }
@@ -580,7 +580,7 @@ export default function Navbar() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800">
           <DialogHeader className="sr-only">
-            <DialogTitle>AI Screening Call Demo</DialogTitle>
+            <DialogTitle>Automated Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

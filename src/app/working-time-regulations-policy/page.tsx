@@ -4,14 +4,14 @@ import PolicyDocument from "@/components/PolicyDocument";
 export const metadata: Metadata = {
   title: "Working Time Regulations Compliance Policy | RDUK",
   description:
-    "Recruitment Direct UK Ltd's compliance with the Working Time Regulations 1998, covering maximum hours, rest breaks and annual leave for placed workers.",
+    "How RD1 applies the Working Time Regulations 1998 to placed workers, including maximum hours, rest breaks and annual leave.",
   alternates: {
     canonical: "https://rd1.co.uk/working-time-regulations-policy",
   },
   openGraph: {
     title: "Working Time Regulations Compliance Policy | RDUK",
     description:
-      "Recruitment Direct UK Ltd's compliance with the Working Time Regulations 1998, covering maximum hours, rest breaks and annual leave for placed workers.",
+      "How RD1 applies the Working Time Regulations 1998 to placed workers, including maximum hours, rest breaks and annual leave.",
     url: "https://rd1.co.uk/working-time-regulations-policy",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Working Time Regulations Compliance Policy | RDUK",
-    description: "Recruitment Direct UK Ltd's compliance with the Working Time Regulations 1998, covering maximum hours, rest breaks and annual leave for placed workers.",
+    description: "How RD1 applies the Working Time Regulations 1998 to placed workers, including maximum hours, rest breaks and annual leave.",
   },
 };
 

@@ -215,14 +215,14 @@ export default function AntiBriberyPolicyPage() {
             </div>
           </section>
 
-          {/* 7. Technology and AI-Assisted Operations */}
+          {/* 7. Technology and Technology-Assisted Operations */}
           <section className="abp-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              7. Technology and AI-Assisted Operations
+              7. Technology and Technology-Assisted Operations
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support recruitment, communication, compliance and administrative processes.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support recruitment, communication, compliance and administrative processes.
               </p>
               <p>
                 All technology systems must be used ethically, transparently and in accordance with applicable laws and company policies.

@@ -3,7 +3,7 @@ import HospitalityAgencyPage from "./page-client";
 
 export const metadata: Metadata = {
   title: "Hospitality Recruitment Agency UK | Hire Staff | RD1",
-  description: "Hire chefs, kitchen assistants, waiting staff and housekeepers for venues and events. Request seasonal, temporary or permanent hospitality staff.",
+  description: "Hire chefs, kitchen assistants, waiting staff and housekeepers. RD1 supplies seasonal, temporary and permanent staff across hospitality.",
   alternates: { canonical: "https://rd1.co.uk/hospitality-recruitment-agency" },
   robots: {
     index: true,
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title: "Hospitality Recruitment Agency UK | Hire Staff | RD1",
-    description: "Hire chefs, kitchen assistants, waiting staff and housekeepers for venues and events. Request seasonal, temporary or permanent hospitality staff.",
+    description: "Hire chefs, kitchen assistants, waiting staff and housekeepers. RD1 supplies seasonal, temporary and permanent staff across hospitality.",
     url: "https://rd1.co.uk/hospitality-recruitment-agency",
     images: [
       {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Hospitality Recruitment Agency UK | Hire Staff | RD1",
-    description: "Hire chefs, kitchen assistants, waiting staff and housekeepers for venues and events. Request seasonal, temporary or permanent hospitality staff.",
+    description: "Hire chefs, kitchen assistants, waiting staff and housekeepers. RD1 supplies seasonal, temporary and permanent staff across hospitality.",
     images: ["https://rd1.co.uk/images/Hospitalitys.png"],
   },
 };

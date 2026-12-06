@@ -4,7 +4,7 @@ export default function GeneralSection() {
   return (
     <>
       {/* ========================= */}
-      {/* AI SPEED SECTION */}
+      {/* automation SPEED SECTION */}
       {/* ========================= */}
 
       <section className="ai-speed-section" id="about">
@@ -15,7 +15,7 @@ export default function GeneralSection() {
               <div className="hero-content">
 
                   <h1>
-                      <span className="navy">AI SPEED.</span><br />
+                      <span className="navy">automation SPEED.</span><br />
                       <span className="gold">HUMAN VERIFICATION.</span>
                   </h1>
 
@@ -32,7 +32,7 @@ export default function GeneralSection() {
 
                   <div className="hero-buttons">
                       <a href="/ai-hire-now" className="btn-gold">Request Staff</a>
-                      <a href="/ai-hire-now" className="btn-outline">AI Hire Now</a>
+                      <a href="/ai-hire-now" className="btn-outline">Hire Now</a>
                   </div>
 
               </div>
@@ -86,7 +86,7 @@ export default function GeneralSection() {
 
                   <div className="flow-card">
                       {/* <span>02</span> */}
-                      <h3>AI CALLS</h3>
+                      <h3>automation CALLS</h3>
                       <p>Applicants contacted instantly.</p>
                   </div>
 

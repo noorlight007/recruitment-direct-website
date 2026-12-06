@@ -60,7 +60,7 @@ export default function HumanReviewStatementPage() {
                 Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) is committed to ensuring that appropriate human oversight and review are maintained throughout our recruitment, compliance and business operations.
               </p>
               <p>
-                Whilst we utilise artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to improve efficiency, service delivery and compliance, we recognise the importance of human judgement, accountability and decision-making.
+                Whilst we use automated technologies, including machine learning, to improve efficiency, service delivery and compliance, we recognise the importance of human judgement, accountability and decision-making.
               </p>
             </div>
           </section>
@@ -72,7 +72,7 @@ export default function HumanReviewStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                The purpose of this statement is to confirm that AI-assisted technologies are used to support business operations and do not replace human responsibility, accountability or professional judgement.
+                The purpose of this statement is to confirm that technology-assisted technologies are used to support business operations and do not replace human responsibility, accountability or professional judgement.
               </p>
             </div>
           </section>
@@ -95,7 +95,7 @@ export default function HumanReviewStatementPage() {
                   "GDPR compliance processes.",
                   "Client relationship management.",
                   "Business operations and administration.",
-                  "AI-assisted communications."
+                  "technology-assisted communications."
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />
@@ -104,7 +104,7 @@ export default function HumanReviewStatementPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                Human review may be applied before, during or after AI-assisted processes depending on the nature of the activity.
+                Human review may be applied before, during or after technology-assisted processes depending on the nature of the activity.
               </p>
             </div>
           </section>
@@ -116,7 +116,7 @@ export default function HumanReviewStatementPage() {
             </h2>
             <div className="space-y-6 text-base md:text-lg text-gray-800 leading-relaxed">
               <div>
-                <p className="mb-2">AI technologies may assist with:</p>
+                <p className="mb-2">Automated tools may assist with:</p>
                 <ul className="space-y-3 mt-2 pl-2">
                   {[
                     "Applicant screening.",
@@ -162,7 +162,7 @@ export default function HumanReviewStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may utilise AI-assisted systems to support:
+                Recruitment Direct UK Limited may utilise technology-assisted systems to support:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -196,7 +196,7 @@ export default function HumanReviewStatementPage() {
               <ul className="space-y-3 mt-2 pl-2">
                 {[
                   "Maintaining accountability for decisions.",
-                  "Reviewing AI-assisted outputs where appropriate.",
+                  "Reviewing technology-assisted outputs where appropriate.",
                   "Promoting fairness and consistency.",
                   "Reducing the risk of errors.",
                   "Ensuring compliance with applicable legislation."
@@ -208,7 +208,7 @@ export default function HumanReviewStatementPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                The use of AI does not remove human responsibility for decisions made by Recruitment Direct UK Limited.
+                The use of Automation does not remove human responsibility for decisions made by Recruitment Direct UK Limited.
               </p>
             </div>
           </section>
@@ -220,7 +220,7 @@ export default function HumanReviewStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited will continue to assess the effectiveness of AI-assisted technologies and ensure that appropriate human oversight remains in place as technology and regulatory requirements evolve.
+                Recruitment Direct UK Limited will continue to assess the effectiveness of technology-assisted technologies and ensure that appropriate human oversight remains in place as technology and regulatory requirements evolve.
               </p>
             </div>
           </section>

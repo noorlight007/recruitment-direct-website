@@ -45,12 +45,12 @@ export default function EducationAgencyPage() {
       answer: "Yes. We specialize in providing supply teachers and support staff for daily cover, emergency morning bookings, sickness, maternity leave, and long-term contract coverage."
     },
     {
-      question: "How does AI Hire Now work?",
-      answer: "Submit your vacancy details online 24/7. AI screens our database to match qualified candidates before an education consultant reviews the requirements and verifies the shortlist."
+      question: "How does Hire Now work?",
+      answer: "Submit your vacancy details online 24/7. automation screens our database to match qualified candidates before an education consultant reviews the requirements and verifies the shortlist."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, we have supported schools and local authorities with reliable recruitment. We combine AI candidate matching with rigorous human compliance checks to deliver dependable education staff."
+      answer: "Since 2006, we have supported schools and local authorities with reliable recruitment. We combine automation candidate matching with rigorous human compliance checks to deliver dependable education staff."
     }
   ];
 
@@ -84,12 +84,12 @@ export default function EducationAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you need daily emergency supply cover or are looking for permanent staff, our experienced consultants combine education sector expertise with AI search to match candidates quickly and verify all credentials.
+                Whether you need daily emergency supply cover or are looking for permanent staff, our experienced consultants combine education sector expertise with automation search to match candidates quickly and verify all credentials.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -156,9 +156,9 @@ export default function EducationAgencyPage() {
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
-                  <h3 className="text-black font-bold text-lg mb-2">AI-Driven Supply</h3>
+                  <h3 className="text-black font-bold text-lg mb-2">Technology-Assisted Supply</h3>
                   <p className="text-slate-600 text-sm leading-relaxed">
-                    AI screening matches certified, available supply staff to your school quickly to cover sudden absences or emergencies.
+                    automation screening matches certified, available supply staff to your school quickly to cover sudden absences or emergencies.
                   </p>
                 </div>
               </div>
@@ -294,7 +294,7 @@ export default function EducationAgencyPage() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -359,7 +359,7 @@ export default function EducationAgencyPage() {
               <GraduationCap className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Supply Cover?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit supply staffing requests 24/7. AI screens our database to match qualified teachers and classroom assistants in minutes.
+                Submit supply staffing requests 24/7. automation screens our database to match qualified teachers and classroom assistants in minutes.
               </p>
               <div className="flex justify-center">
                 <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

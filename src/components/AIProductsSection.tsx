@@ -25,7 +25,7 @@ export default function AIProductsSection() {
           onClick={() => setIsVideoOpen(true)}
           className="btn btn-primary btn-saas mb-12 cursor-pointer"
         >
-          AI Call Demo
+          Screening Call Demo
         </a>
 
         <div className="cards mt-10">
@@ -36,10 +36,10 @@ export default function AIProductsSection() {
             onClick={() => setActiveCard(0)}
           >
             <h3>Automated Screening</h3>
-            <p className="subtitle">AI Applicant Screening Calls</p>
+            <p className="subtitle">Applicant Screening Calls</p>
 
             <ul>
-              <li>AI calls applicants</li>
+              <li>automation calls applicants</li>
               <li>Role-based screening</li>
               <li>Instant results</li>
               <li>Document requests</li>
@@ -47,7 +47,7 @@ export default function AIProductsSection() {
 
             <div className="price">£1.00 / minute</div>
 
-            <Link href="/contact" className="btn btn-primary btn-saas mt-6">Start AI Call Journey →</Link>
+            <Link href="/contact" className="btn btn-primary btn-saas mt-6">Start Screening Journey →</Link>
           </div>
 
           {/* CARD 2 */}
@@ -59,7 +59,7 @@ export default function AIProductsSection() {
             <p className="subtitle">Hourly Workforce Supply</p>
 
             <ul>
-              <li>AI-powered screening included</li>
+              <li>technology-supported screening included</li>
               <li>Fast turnaround</li>
               <li>Reliable workers</li>
               <li>Competitive hourly rates</li>
@@ -80,7 +80,7 @@ export default function AIProductsSection() {
 
             <ul>
               <li>Full hiring support</li>
-              <li>AI-powered screening included</li>
+              <li>technology-supported screening included</li>
               <li>CVs delivered fast</li>
               <li>Transparent fees</li>
             </ul>
@@ -96,7 +96,7 @@ export default function AIProductsSection() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800 lg:left-auto lg:right-10 lg:top-1/2 lg:-translate-y-1/2 lg:translate-x-0 lg:max-w-[45%] lg:h-auto">
           <DialogHeader className="sr-only">
-            <DialogTitle>AI Screening Call Demo</DialogTitle>
+            <DialogTitle>Automated Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

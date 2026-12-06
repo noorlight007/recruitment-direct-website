@@ -106,15 +106,15 @@ export default function Footer() {
       ]
     },
     {
-      title: "AI & TECHNOLOGY",
+      title: "SCREENING & TECHNOLOGY",
       icon: <Shield className="w-5 h-5 text-zinc-900" />,
       items: [
-        { name: "AI Transparency Policy", link: "/ai-transparency-statement" },
-        { name: "AI & Automated Decision-Making Policy", link: "/ai-automated-decision-making-policy" },
+        { name: "Screening Transparency Policy", link: "/ai-transparency-statement" },
+        { name: "Automated Decision-Making Policy", link: "/ai-automated-decision-making-policy" },
         { name: "Human Review Policy", link: "/human-review-statement" },
-        { name: "AI Fairness & Bias Statement", link: "/bias-fairness-statement" },
-        { name: "AI Hire Now Statement", link: "/ai-hire-now-statement" },
-        { name: "AI Screening Call Statement", link: "/ai-screening-call-statement" },
+        { name: "Screening Fairness & Bias Statement", link: "/bias-fairness-statement" },
+        { name: "Hire Now Statement", link: "/ai-hire-now-statement" },
+        { name: "Automated Screening Call Statement", link: "/ai-screening-call-statement" },
       ]
     },
     {
@@ -457,7 +457,7 @@ export default function Footer() {
           align-items: stretch;
         }
 
-        /* AI STEVE CARD (Preserved but scaled down) */
+        /* automation STEVE CARD (Preserved but scaled down) */
         .rd-ai-steve-card {
           padding: 18px;
           border-radius: 18px;
@@ -595,7 +595,7 @@ export default function Footer() {
           font-weight: 400;
         }
 
-        /* Connect directly under AI Steve */
+        /* Connect directly under Steve */
         .footer-connect {
           margin-top: 32px;
           margin-bottom: 24px;
@@ -966,7 +966,7 @@ export default function Footer() {
                     </div>
                   </div>
 
-                  {/* 2. AI PLATFORM */}
+                  {/* 2. HIRING SUPPORT */}
                   <div className="footer-col">
                     <button
                       type="button"
@@ -975,16 +975,15 @@ export default function Footer() {
                       aria-expanded={openMobileSections.aiPlatform}
                     >
                       <div className="footer-col-header-content">
-                        <h4>AI Platform</h4>
+                        <h4>Hiring Support</h4>
                         <span className={`footer-col-chevron ${openMobileSections.aiPlatform ? "open" : ""}`}>
                           <ChevronDown className="w-4 h-4" />
                         </span>
                       </div>
                     </button>
                     <div className={`footer-col-links ${openMobileSections.aiPlatform ? "open" : ""}`}>
-                      <a href="/ai-hire-now">AI Hire Now</a>
-                      <a href="/ai-recruitment">AI Recruitment</a>
-                      <a href="/ai-screening-call-statement">AI Screening Call</a>
+                      <a href="/ai-hire-now">HIRE NOW</a>
+                      <a href="/ai-screening-call-statement">Automated Screening Call</a>
                       <a href="/integrations">Integrations</a>
                       <a href="/security">Security</a>
                       <a href="/accreditations">Accreditations</a>
@@ -1088,21 +1087,21 @@ export default function Footer() {
                 </div>
 
 
-                {/* RIGHT SIDE: KEEP EXISTING AI STEVE DESIGN */}
+                {/* RIGHT SIDE: KEEP EXISTING automation STEVE DESIGN */}
                 <div className="rd-footer-right">
 
-                  {/* ASK AI STEVE PANEL */}
+                  {/* ASK automation STEVE PANEL */}
                   <div className="rd-ai-steve-card">
                     <div className="rd-ai-top">
                       <div className="rd-ai-orb">
-                        <div className="rd-orb-core">AI</div>
+                        <div className="rd-orb-core">RD</div>
                         <span></span>
                       </div>
 
                       <div>
-                        <h3>Ask AI Steve</h3>
+                        <h3>Ask Steve</h3>
                         <p className="rd-live"><span></span> Live Now</p>
-                        <p className="rd-ai-text text-white">Instant answers.<br />Smart AI calls.</p>
+                        <p className="rd-ai-text text-white">Instant answers.</p>
                       </div>
                     </div>
 
@@ -1117,7 +1116,7 @@ export default function Footer() {
                       }}
                       className="btn btn-primary btn-saas w-full mt-4 !justify-between text-white flex items-center justify-between cursor-pointer"
                     >
-                      <span className="rd-ai-btn-text">Ask AI Steve</span>
+                      <span className="rd-ai-btn-text">Ask Steve</span>
                       <b className="rd-ai-btn-arrow">→</b>
                     </button>
 
@@ -1160,7 +1159,7 @@ export default function Footer() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800">
           <DialogHeader className="sr-only">
-            <DialogTitle>AI Screening Call Demo</DialogTitle>
+            <DialogTitle>Automated Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

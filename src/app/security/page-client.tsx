@@ -153,7 +153,7 @@ export default function SecurityPage() {
               </p>
               <div className="mt-4 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed">
                 Our recruitment process involves applicant information, client requirements, documents, communication records and compliance checks. That is why our systems and workflows are designed to support secure handling, controlled access, audit visibility and consultant-led review.
-                We use AI-supported recruitment technology to improve speed and organisation, but final recruitment decisions, compliance checks and client communication remain with our consultant and compliance team.
+                We use technology-assisted recruitment technology to improve speed and organisation, but final recruitment decisions, compliance checks and client communication remain with our consultant and compliance team.
               </div>
             </motion.div>
           </div>
@@ -281,7 +281,7 @@ export default function SecurityPage() {
                   GDPR-Aware Recruitment Process
                 </h3>
                 <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                  RDUK uses AI-supported GDPR compliance workflows to help organise applicant, client and recruitment data more consistently.
+                  RDUK uses technology-assisted GDPR compliance workflows to help organise applicant, client and recruitment data more consistently.
                   Our process supports clearer records, improved audit visibility and better organisation of recruitment information.
                 </p>
                 <div className="border-t border-gray-200 pt-6">
@@ -304,12 +304,12 @@ export default function SecurityPage() {
                     ))}
                   </ul>
                   <p className="text-xs text-muted-dark mt-4 italic">
-                    AI supports the process, but GDPR responsibility remains subject to human review and company compliance controls.
+                    Automated tools support the process, but GDPR responsibility remains subject to human review and company compliance controls.
                   </p>
                 </div>
               </motion.div>
 
-              {/* AI AWR Compliance Support */}
+              {/* Automated AWR Compliance Support */}
               <motion.div
                 initial={{ opacity: 0, x: 25 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -320,10 +320,10 @@ export default function SecurityPage() {
                   <Scale className="w-6 h-6 text-[#8a6417]" />
                 </div>
                 <h3 className="text-2xl font-bold mb-4 font-heading">
-                  AI AWR Compliance Support
+                  Automated AWR Compliance Support
                 </h3>
                 <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                  For relevant assignments, RDUK uses AI-supported AWR compliance workflows to help organise assignment and worker information.
+                  For relevant assignments, RDUK uses technology-assisted AWR compliance workflows to help organise assignment and worker information.
                   This supports the consultant and compliance team by making AWR-related information easier to review during the recruitment and placement process.
                 </p>
                 <div className="border-t border-gray-200 pt-6">
@@ -353,12 +353,12 @@ export default function SecurityPage() {
           </div>
         </section>
 
-        {/* AI Document Checking Support & CRM Access Control */}
+        {/* Automated Document Checking Support & CRM Access Control */}
         <section className="py-20 bg-gray-50 border-y border-gray-100">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
               
-              {/* AI Document Checking Support */}
+              {/* Automated Document Checking Support */}
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -368,14 +368,14 @@ export default function SecurityPage() {
                   <Eye className="w-6 h-6 text-zinc-900" />
                 </div>
                 <h3 className="text-2xl font-bold font-heading mb-4 text-[#121212]">
-                  AI Document Checking Support
+                  Automated Document Checking Support
                 </h3>
                 <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                  RDUK uses AI-supported document checking to help organise and review applicant documents more efficiently.
+                  RDUK uses technology-assisted document checking to help organise and review applicant documents more efficiently.
                   This supports faster document processing while keeping consultant and compliance review in place.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark">
-                  AI document checking support can help with:
+                  Automated document checking support can help with:
                 </h4>
                 <ul className="space-y-2 text-sm font-medium">
                   <li className="flex items-center gap-2">• Document status visibility & missing prompts</li>
@@ -422,7 +422,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
-        {/* Consultant-Led, AI-Supported */}
+        {/* Consultant-Led, Technology-Assisted */}
         <section className="py-20 bg-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -436,12 +436,12 @@ export default function SecurityPage() {
                   <UserCheck className="w-6 h-6 text-[#8a6417]" />
                 </div>
                 <h2 className="text-3xl font-bold font-heading mb-4 text-[#121212]">
-                  Consultant-Led, AI-Supported
+                  Consultant-Led, Technology-Assisted
                 </h2>
                 <p className="text-base text-muted-dark leading-relaxed">
-                  AI is used to improve speed, organisation and consistency across recruitment workflows.
+                  Automated tools are used to improve speed, organisation and consistency across recruitment workflows.
                   It supports applicant matching, communication, screening, document collection, compliance organisation and CRM updates.
-                  However, AI does not replace consultant judgement.
+                  However, Automation does not replace consultant judgement.
                 </p>
               </motion.div>
 
@@ -476,7 +476,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
-        {/* Responsible Use of AI */}
+        {/* Responsible Use of Automation */}
         <section className="py-20 bg-gold-light border-y border-gray-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
@@ -490,15 +490,15 @@ export default function SecurityPage() {
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
-                Responsible Use of AI
+                Responsible Use of Automation
               </h2>
               
               <div className="space-y-6 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
                 <p>
-                  RDUK uses AI-supported tools to improve recruitment efficiency, but the process remains controlled and human-reviewed.
+                  RDUK uses technology-assisted tools to improve recruitment efficiency, but the process remains controlled and human-reviewed.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark text-center">
-                  Our responsible AI approach is based on:
+                  Our approach to responsible automation includes:
                 </h4>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto text-left">
                   {[
@@ -517,7 +517,7 @@ export default function SecurityPage() {
                   ))}
                 </ul>
                 <p className="pt-4 text-xs text-muted-dark text-center">
-                  This helps combine the speed of AI with the control of an experienced recruitment team.
+                  This helps combine the speed of automation with the control of an experienced recruitment team.
                 </p>
               </div>
             </motion.div>

@@ -124,7 +124,7 @@ export default function DataRetentionPolicyPage() {
                   {[
                     "Recruitment databases.",
                     "CRM systems.",
-                    "AI-assisted systems.",
+                    "technology-assisted systems.",
                     "Cloud-based systems.",
                     "Email systems.",
                     "Digital records.",
@@ -169,14 +169,14 @@ export default function DataRetentionPolicyPage() {
             </div>
           </section>
 
-          {/* 5. AI-Assisted Data Management */}
+          {/* 5. Technology-Assisted Data Management */}
           <section className="drp-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              5. AI-Assisted Data Management
+              5. Technology-Assisted Data Management
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support data management and compliance activities.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support data management and compliance activities.
               </p>
               <p>
                 These technologies may assist with:
@@ -198,7 +198,7 @@ export default function DataRetentionPolicyPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                All AI-assisted activities remain subject to appropriate human oversight and review.
+                All technology-assisted activities remain subject to appropriate human oversight and review.
               </p>
             </div>
           </section>

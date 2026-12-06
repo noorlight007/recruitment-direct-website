@@ -95,7 +95,7 @@ export default function CarbonReductionPlanPage() {
                   "Remote meetings and video conferencing.",
                   "Electronic documentation and digital signatures.",
                   "Cloud-based recruitment and compliance systems.",
-                  "AI-assisted recruitment and compliance processes.",
+                  "technology-assisted recruitment and compliance processes.",
                   "Reduced printing and paper usage.",
                   "Digital communication and record management.",
                   "Responsible use of office resources and energy."
@@ -146,7 +146,7 @@ export default function CarbonReductionPlanPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited utilises artificial intelligence (&ldquo;AI&rdquo;), automation and cloud-based technologies to improve operational efficiency and support sustainability objectives.
+                Recruitment Direct UK Limited utilises automated tools and cloud-based technologies to improve operational efficiency and support sustainability objectives.
               </p>
               <p>
                 These technologies assist with:

@@ -396,12 +396,12 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
               <div className="benefit-grid">
                 <div className="benefit-card standard-card">
                   <h3>Flexible staffing</h3>
-                  <p className="standard-body-p">Book cover for a shift, build a project team or brief us on a permanent hire.</p>
+                  <p className="standard-body-p">Book shift cover, build a project team or brief us on a permanent hire.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
                   <h3>Consultant checks</h3>
-                  <p className="standard-body-p">Our team checks experience and the qualifications needed for your role.</p>
+                  <p className="standard-body-p">Our team checks that experience and qualifications match your role.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
@@ -1011,7 +1011,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           <div className="rd-container rd-contact-box">
             <div>
               <h2>Contact Us</h2>
-              <h3>Looking for Staff?</h3>
+              <h3>Need Staff?</h3>
               <p>Whether you need temporary, contract or permanent personnel, our team is here to help.</p>
             </div>
 
@@ -1022,7 +1022,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             </div>
 
             <div className="rd-contact-buttons">
-              <a href="/ai-hire-now" className="rd-btn rd-btn-gold">AI HIRE NOW</a>
+              <a href="/ai-hire-now" className="rd-btn rd-btn-gold">HIRE NOW</a>
               <a href="/place-enquiry" className="rd-btn rd-btn-gold">PLACE ENQUIRY</a>
             </div>
           </div>

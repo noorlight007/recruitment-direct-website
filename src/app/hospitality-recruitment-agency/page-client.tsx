@@ -45,12 +45,12 @@ export default function HospitalityAgencyPage() {
       answer: "Yes. We offer permanent recruitment solutions to connect hospitality businesses with experienced chefs, front-of-house managers, and kitchen staff."
     },
     {
-      question: "How does AI Hire Now work?",
-      answer: "Submit your staffing request online 24/7. AI screens our database to identify suitable candidates, and our recruitment team reviews and verifies the shortlist before introducing them."
+      question: "How does Hire Now work?",
+      answer: "Submit your staffing request online 24/7. automation screens our database to identify suitable candidates, and our recruitment team reviews and verifies the shortlist before introducing them."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has provided flexible and reliable staffing. We combine AI technology with comprehensive human verification to supply skilled hospitality personnel quickly."
+      answer: "Since 2006, Recruitment Direct UK Ltd has provided flexible and reliable staffing. We combine automation technology with comprehensive human verification to supply skilled hospitality personnel quickly."
     }
   ];
 
@@ -84,12 +84,12 @@ export default function HospitalityAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you need a single chef cover for a weekend shift or an entire bar and waiting team for a corporate event, we combine AI database searching with consultant verification to match candidates quickly.
+                Whether you need a single chef cover for a weekend shift or an entire bar and waiting team for a corporate event, we combine automation database searching with consultant verification to match candidates quickly.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -128,7 +128,7 @@ export default function HospitalityAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                Our AI recruitment software operates 24/7, tracking candidate availability and matching their certificates with shift demands. This allows our consultants to cover unexpected chef shortages or build event teams rapidly.
+                Our automation recruitment software operates 24/7, tracking candidate availability and matching their certificates with shift demands. This allows our consultants to cover unexpected chef shortages or build event teams rapidly.
               </p>
             </section>
 
@@ -296,7 +296,7 @@ export default function HospitalityAgencyPage() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -361,7 +361,7 @@ export default function HospitalityAgencyPage() {
               <Utensils className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Catering Staff?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. AI screens our database to match qualified chefs, servers, and kitchen porters in minutes.
+                Submit staffing requests 24/7. automation screens our database to match qualified chefs, servers, and kitchen porters in minutes.
               </p>
               <div className="flex justify-center">
                 <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

@@ -171,14 +171,14 @@ export default function CyberSecurityITPolicyPage() {
             </div>
           </section>
 
-          {/* 6. AI-Assisted Technology */}
+          {/* 6. Technology-Assisted Technology */}
           <section className="csip-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              6. AI-Assisted Technology
+              6. Technology-Assisted Technology
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may utilise artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support recruitment, compliance, administration and information management activities.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support recruitment, compliance, administration and information management activities.
               </p>
               <p>
                 These technologies may assist with:
@@ -200,7 +200,7 @@ export default function CyberSecurityITPolicyPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                All AI-assisted activities remain subject to appropriate human oversight and review.
+                All technology-assisted activities remain subject to appropriate human oversight and review.
               </p>
             </div>
           </section>

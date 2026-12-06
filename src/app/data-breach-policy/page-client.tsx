@@ -168,14 +168,14 @@ export default function DataBreachPolicyPage() {
             </div>
           </section>
 
-          {/* 5. AI-Assisted Compliance and Monitoring */}
+          {/* 5. Technology-Assisted Compliance and Monitoring */}
           <section className="dbp-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              5. AI-Assisted Compliance and Monitoring
+              5. Technology-Assisted Compliance and Monitoring
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may utilise artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support compliance, information security and data management activities.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support compliance, information security and data management activities.
               </p>
               <p>
                 These technologies may assist with:
@@ -196,7 +196,7 @@ export default function DataBreachPolicyPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                All AI-assisted activities remain subject to appropriate human oversight and review.
+                All technology-assisted activities remain subject to appropriate human oversight and review.
               </p>
             </div>
           </section>
@@ -292,7 +292,7 @@ export default function DataBreachPolicyPage() {
                   "Access controls and user permissions.",
                   "Secure authentication procedures.",
                   "Secure remote and hybrid working arrangements.",
-                  "AI-assisted compliance and database management technologies."
+                  "technology-assisted compliance and database management technologies."
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />

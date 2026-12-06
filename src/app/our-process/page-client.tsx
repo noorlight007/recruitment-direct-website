@@ -154,7 +154,7 @@ export default function OurProcessPage() {
                 Recruitment Direct UK Ltd has built a recruitment process designed around speed, compliance and clear communication.
               </p>
               <div className="mt-4 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed">
-                Our process supports new clients, existing clients and applicants, using experienced consultants alongside AI-supported recruitment technology to improve response times, reduce administration and help suitable applicants move through the process faster.
+                Our process supports new clients, existing clients and applicants, using experienced consultants alongside technology-supported recruitment technology to improve response times, reduce administration and help suitable applicants move through the process faster.
               </div>
             </motion.div>
           </div>
@@ -176,15 +176,15 @@ export default function OurProcessPage() {
               {[
                 {
                   title: "1. New Client Places a Staff Order or Enquiry",
-                  desc: "New clients can use AI Hire Now to place a staff order or submit a staffing enquiry 24/7. The client tells us what staff they need, where the role is based, when they need cover to start, the shift pattern, pay rate, required skills, tickets, licences, experience and any site-specific requirements. This allows the process to begin immediately, even if the client has not worked with Recruitment Direct UK Ltd before."
+                  desc: "New clients can use Hire Now to place a staff order or submit a staffing enquiry 24/7. The client tells us what staff they need, where the role is based, when they need cover to start, the shift pattern, pay rate, required skills, tickets, licences, experience and any site-specific requirements. This allows the process to begin immediately, even if the client has not worked with Recruitment Direct UK Ltd before."
                 },
                 {
-                  title: "2. AI Candidate Skill Search Is Triggered 24/7",
-                  desc: "When the staff order or enquiry is submitted, it triggers AI Candidate Skill Search 24/7. The requirement is matched against applicant data straight away, helping identify suitable applicants before a consultant reviews the request."
+                  title: "2. Automated Applicant Matching Is Triggered 24/7",
+                  desc: "When the staff order or enquiry is submitted, it triggers Automated Applicant Matching 24/7. The requirement is matched against applicant data straight away, helping identify suitable applicants before a consultant reviews the request."
                 },
                 {
                   title: "3. Consultant Reviews the Requirement",
-                  desc: "A consultant reviews the staff order or enquiry, checks the role details and reviews any applicant matches identified through AI Candidate Skill Search. This gives the consultant a faster starting point when speaking with the new client."
+                  desc: "A consultant reviews the staff order or enquiry, checks the role details and reviews any applicant matches identified through Automated Applicant Matching. This gives the consultant a faster starting point when speaking with the new client."
                 },
                 {
                   title: "4. Consultant Confirms Prices, Terms and Next Steps",
@@ -196,7 +196,7 @@ export default function OurProcessPage() {
                 },
                 {
                   title: "6. Recruitment Activity Proceeds",
-                  desc: "Once prices, terms and account setup are confirmed, the consultant proceeds with recruitment activity. This includes reviewing applicants already highlighted by AI Candidate Skill Search, contacting suitable applicants, placing adverts where required, completing compliance checks and preparing applicants for submission."
+                  desc: "Once prices, terms and account setup are confirmed, the consultant proceeds with recruitment activity. This includes reviewing applicants already highlighted by Automated Applicant Matching, contacting suitable applicants, placing adverts where required, completing compliance checks and preparing applicants for submission."
                 },
                 {
                   title: "7. Submission or Placement",
@@ -239,19 +239,19 @@ export default function OurProcessPage() {
               {[
                 {
                   title: "1. Existing Client Places a Staff Order 24/7",
-                  desc: "Existing clients use AI Hire Now to order staff 24/7. The client submits the staffing requirement online, including role details, location, start date, shift pattern, pay rate, required skills, tickets, licences, experience and any assignment information."
+                  desc: "Existing clients use Hire Now to order staff 24/7. The client submits the staffing requirement online, including role details, location, start date, shift pattern, pay rate, required skills, tickets, licences, experience and any assignment information."
                 },
                 {
-                  title: "2. AI Candidate Skill Search Is Triggered 24/7",
-                  desc: "When the staff order is submitted, it triggers AI Candidate Skill Search 24/7. The requirement is matched against applicant data immediately, helping identify suitable applicants before the consultant reviews the order."
+                  title: "2. Automated Applicant Matching Is Triggered 24/7",
+                  desc: "When the staff order is submitted, it triggers Automated Applicant Matching 24/7. The requirement is matched against applicant data immediately, helping identify suitable applicants before the consultant reviews the order."
                 },
                 {
                   title: "3. Consultant Reviews the Order",
-                  desc: "The consultant reviews the order, checks the client requirement and reviews the applicant matches identified by AI Candidate Skill Search. This helps the consultant respond faster and prioritise suitable applicants."
+                  desc: "The consultant reviews the order, checks the client requirement and reviews the applicant matches identified by Automated Applicant Matching. This helps the consultant respond faster and prioritise suitable applicants."
                 },
                 {
                   title: "4. Applicant Contact and Screening",
-                  desc: "Suitable applicants are contacted quickly using AI-supported communication and consultant-led screening. This includes availability checks, role-specific questions, WhatsApp or SMS communication and document upload requests where required."
+                  desc: "Suitable applicants are contacted quickly using technology-supported communication and consultant-led screening. This includes availability checks, role-specific questions, WhatsApp or SMS communication and document upload requests where required."
                 },
                 {
                   title: "5. Compliance and Documentation",
@@ -259,7 +259,7 @@ export default function OurProcessPage() {
                 },
                 {
                   title: "6. Submission, Advert Placement or Further Search",
-                  desc: "If suitable applicants are available, the consultant submits them to the client for review. If more applicants are required, RDUK places an advert, continues database searching and uses AI-supported applicant contact to speed up the process."
+                  desc: "If suitable applicants are available, the consultant submits them to the client for review. If more applicants are required, RDUK places an advert, continues database searching and uses technology-supported applicant contact to speed up the process."
                 },
                 {
                   title: "7. Placement Confirmation",
@@ -309,8 +309,8 @@ export default function OurProcessPage() {
                   desc: "Applicants apply for available roles through our job adverts, website, job boards or direct communication with Recruitment Direct UK Ltd. Once an application is received, our team begins reviewing suitability for the role."
                 },
                 {
-                  title: "2. AI-Supported Applicant Contact",
-                  desc: "Applicants are contacted quickly using our AI-supported recruitment process. This speeds up response times and supports screening outside normal office hours."
+                  title: "2. Technology-Assisted Applicant Contact",
+                  desc: "Applicants are contacted quickly using our technology-supported recruitment process. This speeds up response times and supports screening outside normal office hours."
                 },
                 {
                   title: "3. Role-Specific Screening",
@@ -326,7 +326,7 @@ export default function OurProcessPage() {
                 },
                 {
                   title: "6. Consultant Review",
-                  desc: "Our consultants review the applicant’s information before any submission or placement. AI supports the process, but the final review remains with the consultant team."
+                  desc: "Our consultants review the applicant’s information before any submission or placement. automation supports the process, but the final review remains with the consultant team."
                 },
                 {
                   title: "7. Client Submission or Placement",
@@ -357,7 +357,7 @@ export default function OurProcessPage() {
           </div>
         </section>
 
-        {/* AI-Supported, Consultant-Led Recruitment Section */}
+        {/* Technology-Assisted, Consultant-Led Recruitment Section */}
         <section className="py-20 bg-gold-light border-y border-gray-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
@@ -367,22 +367,22 @@ export default function OurProcessPage() {
             >
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#f6d77d]/20 border border-[#c89528]/30 mb-6">
                 <Zap className="w-4 h-4 text-[#8a6417]" />
-                <span className="text-sm font-bold uppercase tracking-wider text-[#8a6417]">AI Supported & Consultant Led</span>
+                <span className="text-sm font-bold uppercase tracking-wider text-[#8a6417]">Technology-Assisted & Consultant Led</span>
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
-                AI-Supported, Consultant-Led Recruitment
+                Technology-Assisted, Consultant-Led Recruitment
               </h2>
               
               <div className="space-y-6 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
                 <p>
-                  Our process uses AI to improve speed, organisation and communication, but our consultants remain at the centre of recruitment decisions.
+                  Our process uses automation to improve speed, organisation and communication, but our consultants remain at the centre of recruitment decisions.
                 </p>
                 <p>
-                  Every AI Hire Now staff order or enquiry triggers AI Candidate Skill Search 24/7, helping suitable applicants be identified earlier and prepared for consultant review.
+                  Every Hire Now staff order or enquiry triggers Automated Applicant Matching 24/7, helping suitable applicants be identified earlier and prepared for consultant review.
                 </p>
                 <p>
-                  AI supports faster matching, communication, screening and document collection, while our consultant team checks suitability, compliance and client requirements before submission or placement.
+                  automation supports faster matching, communication, screening and document collection, while our consultant team checks suitability, compliance and client requirements before submission or placement.
                 </p>
               </div>
             </motion.div>
@@ -403,10 +403,10 @@ export default function OurProcessPage() {
               
               <div className="space-y-4 text-base text-muted-dark max-w-2xl mx-auto leading-relaxed mb-10 text-left md:text-center">
                 <p>
-                  New clients can use AI Hire Now to place a staff order or submit a staffing enquiry 24/7. Our consultant team will contact you to confirm prices, terms, account setup and next steps before recruitment activity or placement is confirmed.
+                  New clients can use Hire Now to place a staff order or submit a staffing enquiry 24/7. Our consultant team will contact you to confirm prices, terms, account setup and next steps before recruitment activity or placement is confirmed.
                 </p>
                 <p>
-                  Existing clients can use AI Hire Now to order staff 24/7, triggering AI Candidate Skill Search immediately so suitable applicants are identified and prepared for consultant review.
+                  Existing clients can use Hire Now to order staff 24/7, triggering Automated Applicant Matching immediately so suitable applicants are identified and prepared for consultant review.
                 </p>
                 <p>
                   Applicants can apply for live vacancies and complete the screening and document process when contacted by our team.
@@ -415,7 +415,7 @@ export default function OurProcessPage() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Link href="/ai-hire-now" className="btn-gold">
-                  <span>AI Hire Now</span>
+                  <span>Hire Now</span>
                   <ArrowRight className="w-4 h-4 text-[#161616]" />
                 </Link>
                 <Link href="/job-search" className="btn-outline-dark">

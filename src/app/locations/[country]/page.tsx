@@ -18,21 +18,21 @@ const VALID_COUNTRIES = ["scotland", "england", "wales", "northern-ireland", "re
 
 const COUNTRY_CONTENT: Record<string, { description: string; paragraphs: string[] }> = {
   scotland: {
-    description: "Hire skilled trades, site managers, engineers and facilities staff across Scotland. Speak to our Linlithgow team for temporary, contract or permanent recruitment.",
+    description: "Hire trades, site managers, engineers and facilities staff across Scotland. Speak to our Linlithgow team about temporary, contract or permanent hires.",
     paragraphs: [
       "Based in Linlithgow, Recruitment Direct UK recruits skilled tradespeople, site managers, engineers and facilities staff for employers across Scotland. Our location pages cover the Central Belt, the north-east and the Highlands.",
       "For work spread across several sites, give us the postcode and start time for each site. For island assignments, include ferry or flight schedules and any accommodation you provide.",
     ],
   },
   england: {
-    description: "Find staff across England for construction, property maintenance, engineering and logistics. Hire for a single shift, a project or a permanent vacancy.",
+    description: "Hire construction, maintenance, engineering and logistics staff across England. Book a single shift, build a project team or fill a permanent vacancy.",
     paragraphs: [
       "We recruit across England for site trades, technical teams, property maintenance and logistics. You can request short-term cover, a crew for a project or support with a permanent hire.",
       "Start with your closest town or city below. If the role moves between locations, give us the first reporting point, the shift pattern and any requirements for a vehicle or trade tickets.",
     ],
   },
   wales: {
-    description: "Recruit staff in Wales for construction, engineering, building maintenance and other roles. Share your site, shift dates and qualifications with RD1.",
+    description: "Hire construction, engineering and building maintenance staff across Wales. Tell RD1 the site, shift dates and qualifications you need.",
     paragraphs: [
       "We support Welsh employers hiring for site work, technical maintenance and facilities teams. Browse Cardiff and nearby towns for help briefing a local assignment.",
       "Share the working location, whether it is at a city premises or part of a contract with sites in several towns. Mention any Welsh-language requirements or specialist qualifications in the role brief.",
@@ -41,7 +41,7 @@ const COUNTRY_CONTENT: Record<string, { description: string; paragraphs: string[
   "northern-ireland": {
     description: "Request temporary, contract or permanent staff in Belfast and across Northern Ireland. Speak to RD1 about trades, engineering and facilities recruitment.",
     paragraphs: [
-      "Find trades, engineering and facilities staff for projects and cover across Northern Ireland. The local pages below cover Belfast and towns from the North Coast to the border.",
+      "Find trades, engineering and facilities staff across Northern Ireland. Book shift cover or build a project team. The local pages below cover Belfast and towns from the North Coast to the border.",
       "Give us the town, site access and qualifications. If the role involves work in the Republic of Ireland as well, include both work locations and the expected work pattern.",
     ],
   },

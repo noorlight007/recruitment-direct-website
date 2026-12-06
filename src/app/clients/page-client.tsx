@@ -29,13 +29,13 @@ const fadeUp = {
 const serviceCards = [
   {
     title: "Temporary Staffing",
-    description: "Get quick access to vetted, flexible workers for short-term projects, seasonal workload spikes, or cover.",
+    description: "Bring in checked workers when projects, seasonal peaks or staff absences stretch your team.",
     link: "/temporary-staff",
     icon: Clock,
   },
   {
     title: "Contract Recruitment",
-    description: "Secure specialized technical contract staff and consultants for specific projects or fixed-term durations.",
+    description: "Bring specialist technical staff and consultants onto projects and fixed-term contracts.",
     link: "/contract-staff",
     icon: ShieldAlert,
   },
@@ -47,7 +47,7 @@ const serviceCards = [
   },
   {
     title: "Talent Acquisition Consultancy",
-    description: "Hourly, half day and full day consultancy engagements for hiring, sourcing and benchmarking, without signing up to full HR outsourcing. UK wide.",
+    description: "Book hourly, half-day or full-day consultancy on hiring, sourcing and benchmarking, without committing to full HR outsourcing. UK wide.",
     link: "/talent-acquisition-consultancy",
     icon: Handshake,
     badge: "New",
@@ -85,7 +85,7 @@ export default function ClientsPageClient() {
           >
             <Sparkles className="w-4 h-4 text-[#D4AF37]" />
             <span className="text-sm font-semibold text-primary">
-              Staffing Solutions for UK Employers
+              UK Employer Staffing
             </span>
           </motion.div>
 
@@ -94,7 +94,7 @@ export default function ClientsPageClient() {
             transition={{ delay: 0.05 }}
             className="font-sans font-heading font-semibold text-foreground tracking-[-0.3px] text-white leading-[1.2] mb-6"
           >
-            Temporary, Contract and Permanent Staffing for UK Employers
+            Temporary, Contract and Permanent Staffing Across the UK
           </motion.h1>
 
           <motion.p
@@ -102,7 +102,7 @@ export default function ClientsPageClient() {
             transition={{ delay: 0.1 }}
             className="text-white/60 text-lg md:text-xl max-w-2xl mx-auto mb-8"
           >
-            Hire tradespeople, site managers, engineers and other specialist staff for urgent cover, longer projects or permanent roles. Share your role, location and start date and our team will discuss availability and rates.
+            Book urgent cover, build a project team or fill a permanent role. Hire tradespeople, site managers, engineers and other specialists. Share your role, location and start date and our team will discuss availability and rates.
           </motion.p>
 
           <motion.div
@@ -190,7 +190,7 @@ export default function ClientsPageClient() {
               </div>
               <h3 className="text-2xl font-bold text-white">ATS & JobAdder Integration</h3>
               <p className="text-white/60 text-sm leading-relaxed">
-                Our operations are integrated with JobAdder and modern ATS platforms. This ensures candidate registrations flow cleanly, resulting in faster onboarding times and reducing administrative friction for your internal teams.
+                Our operations are integrated with JobAdder and modern ATS platforms. This helps your team register Applicants, onboard them faster and cut administration.
               </p>
             </motion.div>
           </div>

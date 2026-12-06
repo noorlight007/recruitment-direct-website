@@ -99,7 +99,7 @@ export default function SupplierVerificationFormPage() {
       <main className="pt-[10px] pb-8">
         <section className="supplier-verify-page">
           <div className="supplier-form-container">
-            <h1>AI Supplier Verification</h1>
+            <h1>Supplier Verification</h1>
             <p className="intro-text">
               Complete the form below so we can verify your supplier details.
             </p>
@@ -372,7 +372,7 @@ export default function SupplierVerificationFormPage() {
                 className="submit-button"
               >
                 {isSubmitting ? "Submitting..." : "Submit Supplier Verification"}
-                <span>AI VERIFICATION CHECK</span>
+                <span>VERIFICATION CHECK</span>
               </button>
 
               {formMessage && <p id="supplierFormMessage">{formMessage}</p>}

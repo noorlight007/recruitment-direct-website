@@ -7,14 +7,14 @@ import FloatingElements from "@/components/FloatingElements";
 export const metadata: Metadata = {
   title: "Framework & Tender Compliance | Recruitment Direct UK",
   description:
-    "Recruitment Direct UK Ltd's compliance pack for procurement, framework and tender evaluation: every relevant policy, certificate and statement in one place.",
+    "Review RD1 policies, certificates and statements during procurement, framework and tender evaluations.",
   alternates: {
     canonical: "https://rd1.co.uk/framework-and-tender-compliance",
   },
   openGraph: {
     title: "Framework & Tender Compliance | Recruitment Direct UK",
     description:
-      "Recruitment Direct UK Ltd's compliance pack for procurement, framework and tender evaluation: every relevant policy, certificate and statement in one place.",
+      "Review RD1 policies, certificates and statements during procurement, framework and tender evaluations.",
     url: "https://rd1.co.uk/framework-and-tender-compliance",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Framework & Tender Compliance | Recruitment Direct UK",
-    description: "Recruitment Direct UK Ltd's compliance pack for procurement, framework and tender evaluation: every relevant policy, certificate and statement in one place.",
+    description: "Review RD1 policies, certificates and statements during procurement, framework and tender evaluations.",
   },
 };
 
@@ -199,10 +199,10 @@ export default function FrameworkAndTenderCompliancePage() {
               </ul>
             </div>
 
-            {/* 4. Data Protection & AI */}
+            {/* 4. Data Protection & Automation */}
             <div>
               <h2 className="text-[#282828] font-bold text-lg border-b-2 border-slate-100 pb-2 mb-3">
-                Data Protection &amp; AI
+                Data Protection &amp; Automation
               </h2>
               <ul className="divide-y divide-slate-100">
                 <li className="py-2.5 flex items-center justify-between">
@@ -240,7 +240,7 @@ export default function FrameworkAndTenderCompliancePage() {
                 </li>
                 <li className="py-2.5 flex items-center justify-between">
                   <Link href="/ai-automated-decision-making-policy" className="text-[#222222] hover:underline font-medium">
-                    AI &amp; Automated Decision-Making Policy
+                    Automated Decision-Making Policy
                   </Link>
                   <span className="bg-[#e4f3ea] text-[#1a7a43] text-xs px-2 py-0.5 rounded-full font-semibold">new</span>
                 </li>

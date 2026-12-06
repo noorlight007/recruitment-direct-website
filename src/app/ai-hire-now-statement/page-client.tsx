@@ -14,7 +14,7 @@ export default function AITransparencyStatementPage() {
       <main className="flex-grow pt-[20px] md:pt-[40px] pb-20 px-6 max-w-4xl mx-auto w-full aihns-container">
         {/* Page Title */}
         <h1 className="text-3xl md:text-5xl font-bold font-heading text-black mb-6 tracking-tight">
-          AI Hire Now Statement
+          Hire Now Statement
         </h1>
 
         {/* Company Address Block */}
@@ -57,10 +57,10 @@ export default function AITransparencyStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) is committed to using artificial intelligence (&ldquo;AI&rdquo;) responsibly to improve recruitment speed, efficiency and service delivery.
+                Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) is committed to using automated decision-support technology responsibly to improve recruitment speed, efficiency and service delivery.
               </p>
               <p>
-                Our AI Hire Now approach enables applicants to be engaged rapidly following application, helping to reduce delays and improve the recruitment experience for both applicants and clients.
+                Our Hire Now approach enables applicants to be engaged rapidly following application, helping to reduce delays and improve the recruitment experience for both applicants and clients.
               </p>
             </div>
           </section>
@@ -72,19 +72,19 @@ export default function AITransparencyStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                The purpose of this statement is to explain how Recruitment Direct UK Limited uses AI-assisted recruitment technologies to accelerate recruitment processes while maintaining compliance, transparency and human oversight.
+                The purpose of this statement is to explain how Recruitment Direct UK Limited uses technology-assisted recruitment technologies to accelerate recruitment processes while maintaining compliance, transparency and human oversight.
               </p>
             </div>
           </section>
 
-          {/* 3. AI Hire Now Process */}
+          {/* 3. Hire Now Process */}
           <section className="aihns-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              3. AI Hire Now Process
+              3. Hire Now Process
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may utilise AI-assisted technologies to:
+                Recruitment Direct UK Limited may utilise technology-assisted technologies to:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -116,13 +116,13 @@ export default function AITransparencyStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                AI technologies are used to support recruitment activities and improve operational efficiency.
+                We use automated tools to support recruitment activities and improve operational efficiency.
               </p>
               <p>
                 Final recruitment decisions, applicant submissions, placements and employment-related decisions remain subject to human review and approval.
               </p>
               <p>
-                AI technologies do not replace professional judgement or human responsibility.
+                Automated tools do not replace professional judgement or human responsibility.
               </p>
             </div>
           </section>
@@ -134,7 +134,7 @@ export default function AITransparencyStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                All AI-assisted recruitment activities operate in conjunction with:
+                All technology-assisted recruitment activities operate in conjunction with:
               </p>
               <ul className="space-y-3 mt-2 pl-2">
                 <li>
@@ -147,29 +147,29 @@ export default function AITransparencyStatementPage() {
                   <a href="/data-protection-gdpr-policy" className="text-zinc-900 hover:underline">Data Protection and GDPR Policy</a>.
                 </li>
                 <li>
-                  <a href="/ai-transparency-statement" className="text-zinc-900 hover:underline">AI Transparency Statement</a>.
+                  <a href="/ai-transparency-statement" className="text-zinc-900 hover:underline">Screening Transparency Statement</a>.
                 </li>
                 <li>
                   <a href="/human-review-statement" className="text-zinc-900 hover:underline">Human Review Statement</a>.
                 </li>
                 <li>
-                  <a href="/bias-fairness-statement" className="text-zinc-900 hover:underline">AI Fairness and Bias Statement</a>.
+                  <a href="/bias-fairness-statement" className="text-zinc-900 hover:underline">Screening Fairness and Bias Statement</a>.
                 </li>
               </ul>
               <p className="mt-4">
-                Recruitment Direct UK Limited is committed to ensuring that AI technologies are used lawfully, fairly and responsibly.
+                Recruitment Direct UK Limited is committed to ensuring that Automated tools are used lawfully, fairly and responsibly.
               </p>
             </div>
           </section>
 
-          {/* 6. Benefits of AI Hire Now */}
+          {/* 6. Benefits of Hire Now */}
           <section className="aihns-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              6. Benefits of AI Hire Now
+              6. Benefits of Hire Now
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                The AI Hire Now approach helps to:
+                The Hire Now approach helps to:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -197,7 +197,7 @@ export default function AITransparencyStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited will continue to review and improve AI-assisted recruitment technologies to ensure they remain effective, compliant and aligned with business and client requirements.
+                Recruitment Direct UK Limited will continue to review and improve technology-assisted recruitment technologies to ensure they remain effective, compliant and aligned with business and client requirements.
               </p>
             </div>
           </section>
@@ -208,7 +208,7 @@ export default function AITransparencyStatementPage() {
               Director Approval
             </h3>
             <p className="text-base text-gray-800 leading-relaxed italic">
-              I confirm that this AI Hire Now Statement has been reviewed and approved on behalf of Recruitment Direct UK Limited.
+              I confirm that this Hire Now Statement has been reviewed and approved on behalf of Recruitment Direct UK Limited.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-800 pt-2">
               <div>

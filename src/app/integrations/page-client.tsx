@@ -112,7 +112,7 @@ export default function IntegrationsPage() {
                 Integrations
               </h1>
               <p className="text-xl md:text-2xl text-muted-dark max-w-3xl mx-auto leading-relaxed font-normal">
-                Recruitment Direct UK Ltd uses connected AI-supported recruitment, compliance and CRM workflows to help make the recruitment process faster, clearer and easier to manage.
+                Recruitment Direct UK Ltd uses connected technology-supported recruitment, compliance and CRM workflows to help make the recruitment process faster, clearer and easier to manage.
               </p>
               <div className="mt-4 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed">
                 Our integrations support staff orders, applicant matching, communication, document collection, compliance checks, account setup and consultant review.
@@ -156,7 +156,7 @@ export default function IntegrationsPage() {
                   {[
                     "Staff orders and new client enquiries",
                     "Applicant applications",
-                    "AI Candidate Skill Search",
+                    "Automated Applicant Matching",
                     "Applicant communication",
                     "Screening questions",
                     "Document upload links",
@@ -177,7 +177,7 @@ export default function IntegrationsPage() {
           </div>
         </section>
 
-        {/* AI Hire Now Integration */}
+        {/* Hire Now Integration */}
         <section className="py-20 bg-gray-50 border-y border-gray-100">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -188,7 +188,7 @@ export default function IntegrationsPage() {
                 className="order-2 md:order-1 bg-white p-8 rounded-2xl border border-gray-100 shadow-sm"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  AI Hire Now supports:
+                  Hire Now supports:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -209,7 +209,7 @@ export default function IntegrationsPage() {
                 </ul>
                 <div className="mt-8">
                   <Link href="/ai-hire-now" className="btn-gold">
-                    <span>AI Hire Now</span>
+                    <span>Hire Now</span>
                     <ArrowRight className="w-4 h-4 text-[#161616]" />
                   </Link>
                 </div>
@@ -225,11 +225,11 @@ export default function IntegrationsPage() {
                   <Zap className="w-6 h-6 text-[#8a6417]" />
                 </div>
                 <h2 className="text-3xl font-bold font-heading mb-4 text-[#121212]">
-                  AI Hire Now Integration
+                  Hire Now Integration
                 </h2>
                 <p className="text-base text-muted-dark leading-relaxed">
-                  AI Hire Now allows existing clients to order staff 24/7 and new clients to submit staffing requirements online.
-                  When a staff order or enquiry is submitted, it triggers AI Candidate Skill Search 24/7, helping identify suitable applicants before a consultant reviews the requirement.
+                  Hire Now allows existing clients to order staff 24/7 and new clients to submit staffing requirements online.
+                  When a staff order or enquiry is submitted, it triggers Automated Applicant Matching 24/7, helping identify suitable applicants before a consultant reviews the requirement.
                   This connects the client requirement directly with applicant matching, helping the consultant team respond faster.
                 </p>
               </motion.div>
@@ -237,7 +237,7 @@ export default function IntegrationsPage() {
           </div>
         </section>
 
-        {/* AI Candidate Skill Search */}
+        {/* Automated Applicant Matching */}
         <section className="py-20 bg-white">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -250,12 +250,12 @@ export default function IntegrationsPage() {
                   <Search className="w-6 h-6 text-zinc-900" />
                 </div>
                 <h2 className="text-3xl font-bold font-heading mb-4 text-[#121212]">
-                  AI Candidate Skill Search
+                  Automated Applicant Matching
                 </h2>
                 <p className="text-base text-muted-dark leading-relaxed">
-                  AI Candidate Skill Search matches staffing requirements against applicant information.
-                  When an AI Hire Now order or enquiry is submitted, the requirement is matched against applicant data such as skills, experience, location, availability, tickets and licences.
-                  This helps prepare suitable applicants for consultant review before submission, advert placement or further screening.
+                  Automated Applicant Matching matches staffing requirements against applicant information.
+                  When an Hire Now order or enquiry is submitted, the requirement is matched against applicant data such as skills, experience, location, availability, tickets and licences.
+                  This helps prepare suitable Applicants so consultants can review them before submission, advert placement or further screening.
                 </p>
               </motion.div>
 
@@ -266,7 +266,7 @@ export default function IntegrationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  AI Candidate Skill Search supports:
+                  Automated Applicant Matching supports:
                 </h3>
                 <ul className="space-y-3 mb-4">
                   {[
@@ -342,7 +342,7 @@ export default function IntegrationsPage() {
                   CRM and Recruitment System Integration
                 </h2>
                 <p className="text-base text-muted-dark leading-relaxed">
-                  Our AI-supported process is designed to connect with recruitment CRM and applicant tracking workflows.
+                  Our technology-supported process is designed to connect with recruitment CRM and applicant tracking workflows.
                   This helps ensure staff orders, applicant responses, documents, screening information and consultant notes are organised in one place for review.
                 </p>
               </motion.div>
@@ -382,15 +382,15 @@ export default function IntegrationsPage() {
                 </div>
               </div>
 
-              {/* AI Verify Supplier Integration */}
+              {/* automation Verify Supplier Integration */}
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    AI Verify Supplier Integration
+                    automation Verify Supplier Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
-                    RDUK uses AI-supported supplier verification workflows to help organise supplier information and support review.
-                    AI Verify Supplier integration is designed to improve visibility, reduce manual administration and help supplier information be checked in a more structured way.
+                    RDUK uses technology-supported supplier verification workflows to help organise supplier information and support review.
+                    automation Verify Supplier integration is designed to improve visibility, reduce manual administration and help supplier information be checked in a more structured way.
                   </p>
                 </div>
                 <div className="border-t border-gray-200 pt-4 mt-2">
@@ -404,14 +404,14 @@ export default function IntegrationsPage() {
                 </div>
               </div>
 
-              {/* AI GDPR Compliance Integration */}
+              {/* automation GDPR Compliance Integration */}
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    AI GDPR Compliance Integration
+                    automation GDPR Compliance Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
-                    RDUK uses AI-supported GDPR compliance workflows to help organise applicant, client and recruitment information within the process.
+                    RDUK uses technology-supported GDPR compliance workflows to help organise applicant, client and recruitment information within the process.
                     The purpose is to support clearer records, reduce manual checking and help maintain a more consistent compliance workflow.
                   </p>
                 </div>
@@ -426,14 +426,14 @@ export default function IntegrationsPage() {
                 </div>
               </div>
 
-              {/* AI AWR Compliance Integration */}
+              {/* automation AWR Compliance Integration */}
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    AI AWR Compliance Integration
+                    automation AWR Compliance Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
-                    RDUK uses AI-supported AWR compliance workflows to help organise relevant assignment and worker information.
+                    RDUK uses technology-supported AWR compliance workflows to help organise relevant assignment and worker information.
                     This supports the consultant and compliance team by helping make AWR-related information easier to review during the recruitment and placement process.
                   </p>
                 </div>
@@ -448,14 +448,14 @@ export default function IntegrationsPage() {
                 </div>
               </div>
 
-              {/* AI Document Checking Integration */}
+              {/* automation Document Checking Integration */}
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    AI Document Checking Integration
+                    automation Document Checking Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
-                    RDUK uses AI-supported document checking to help organise and review applicant documents more efficiently.
+                    RDUK uses technology-supported document checking to help organise and review applicant documents more efficiently.
                     Where required, applicants can provide documents through secure upload links, allowing the recruitment team to review the information needed for the role.
                   </p>
                 </div>
@@ -545,7 +545,7 @@ export default function IntegrationsPage() {
           </div>
         </section>
 
-        {/* Consultant-Led, AI-Supported */}
+        {/* Consultant-Led, Technology-Assisted */}
         <section className="py-20 bg-gold-light border-y border-gray-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
@@ -559,7 +559,7 @@ export default function IntegrationsPage() {
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
-                Consultant-Led, AI-Supported
+                Consultant-Led, Technology-Assisted
               </h2>
               
               <div className="space-y-6 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
@@ -567,7 +567,7 @@ export default function IntegrationsPage() {
                   Our integrations are designed to support the consultant team, not replace it.
                 </p>
                 <p>
-                  AI helps speed up matching, communication, screening, document collection, compliance organisation and CRM updates, while consultants remain responsible for reviewing applicants, checking suitability, confirming compliance and managing client relationships.
+                  automation helps speed up matching, communication, screening, document collection, compliance organisation and CRM updates, while consultants remain responsible for reviewing applicants, checking suitability, confirming compliance and managing client relationships.
                 </p>
                 <p>
                   This gives clients the benefit of faster technology while keeping recruitment decisions in experienced hands.
@@ -590,12 +590,12 @@ export default function IntegrationsPage() {
               </h2>
               
               <p className="text-base text-muted-dark max-w-2xl mx-auto leading-relaxed mb-10">
-                By connecting staff orders, AI Candidate Skill Search, applicant communication, credit account setup, CRM workflows, compliance checks, document collection and consultant review, RDUK helps clients move from staffing requirement to suitable applicant review more quickly.
+                By connecting staff orders, Automated Applicant Matching, applicant communication, credit account setup, CRM workflows, compliance checks, document collection and consultant review, RDUK helps clients move from staffing requirement to suitable applicant review more quickly.
               </p>
 
               <div>
                 <Link href="/ai-hire-now" className="btn-gold">
-                  <span>AI Hire Now</span>
+                  <span>Hire Now</span>
                   <ArrowRight className="w-4 h-4 text-[#161616]" />
                 </Link>
               </div>

@@ -35,7 +35,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
               <h3>Already a client?</h3>
               <p className="standard-body-p">Place a staffing order online at any time.</p>
               <Link href="/ai-hire-now" className="rd-contact-card-btn standard-cta-btn">
-                AI Hire Now →
+                Hire Now →
               </Link>
             </div>
           </div>

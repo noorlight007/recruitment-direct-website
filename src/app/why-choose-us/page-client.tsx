@@ -25,9 +25,9 @@ const reasons = [
   },
   {
     icon: Bot,
-    title: "AI-Powered Screening and Automation",
+    title: "Technology-Assisted Screening and Automation",
     description:
-      "We use AI-driven call technology and automation to contact applicants quickly, gather key information and streamline the recruitment process. This reduces admin time and speeds up candidate delivery.",
+      "We use technology-supported call technology and automation to contact applicants quickly, gather key information and streamline the recruitment process. This reduces admin time and speeds up candidate delivery.",
     highlight: true,
   },
   {
@@ -57,7 +57,7 @@ const reasons = [
 ];
 
 const stats = [
-  { value: "24/7", label: "AI-Powered Response" },
+  { value: "24/7", label: "Technology-Assisted Response" },
   { value: "9+", label: "Sectors Covered" },
   { value: "UK", label: "Wide Coverage" },
   { value: "100%", label: "Pre-Qualified" },
@@ -93,7 +93,7 @@ export default function WhyChooseUsPage() {
             transition={{ delay: 0.1 }}
             className="subtitle text-foreground/70 max-w-3xl mx-auto"
           >
-            Faster hiring with AI. Verified by recruitment experts. Trusted
+            Faster hiring with automation. Verified by recruitment experts. Trusted
             across Scotland and the UK.
           </motion.p>
 
@@ -107,7 +107,7 @@ export default function WhyChooseUsPage() {
               Request Staff
             </a> */}
             <Link href="/ai-hire-now" className="btn-ai-cta">
-              Try AI Hire Now
+              Try Hire Now
             </Link>
           </motion.div>
         </div>
@@ -177,7 +177,7 @@ export default function WhyChooseUsPage() {
                 >
                   {reason.highlight && (
                     <div className="absolute -top-3 left-7 px-3 py-1 rounded-full bg-white text-primary-foreground text-xs font-base flex items-center gap-1">
-                      <Sparkles className="w-3 h-3" /> AI Edge
+                      <Sparkles className="w-3 h-3" /> automation Edge
                     </div>
                   )}
 

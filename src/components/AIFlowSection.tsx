@@ -19,12 +19,12 @@ export default function AIFlowSection() {
             className="demo-pill"
             onClick={() => setIsVideoOpen(true)}
           >
-            AI Call Demo
+            Screening Call Demo
           </button>
 
-          <h2>AI Volume Hiring – How It Works</h2>
+          <h2>Volume Hiring – How It Works</h2>
           <p className="subtitle">
-            From job post to fast submission — AI handles the screening, you close the hire.
+            From job post to fast submission — automation handles the screening, you close the hire.
           </p>
 
           <div className="flow-grid">
@@ -32,7 +32,7 @@ export default function AIFlowSection() {
             <div className="flow-card">
               <div className="step-badge">1</div>
               <div className="icon">▣</div>
-              <h3>AI Volume Hiring</h3>
+              <h3>Volume Hiring</h3>
               <div className="flow-item">
                 <strong>Job Posted</strong>
                 <span>Advert published to JobAdder</span>
@@ -49,10 +49,10 @@ export default function AIFlowSection() {
             <div className="flow-card">
               <div className="step-badge">2</div>
               <div className="icon">☎</div>
-              <h3>AI Screening Calls</h3>
+              <h3>Automated Screening Calls</h3>
               <div className="flow-item">
-                <strong>24/7 AI Screening</strong>
-                <span>AI calls applicants automatically</span>
+                <strong>24/7 Automated Screening</strong>
+                <span>automation calls applicants automatically</span>
               </div>
               <div className="flow-item">
                 <strong>Role-Based Screening</strong>
@@ -88,7 +88,7 @@ export default function AIFlowSection() {
 
           <div className="bottom-cta">
             <div>
-              <strong>AI does the heavy lifting. You make the placement.</strong>
+              <strong>automation does the heavy lifting. You make the placement.</strong>
               <span>Reduce manual admin. Screen more applicants. Submit faster.</span>
             </div>
             <a
@@ -104,7 +104,7 @@ export default function AIFlowSection() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800 lg:left-auto lg:right-10 lg:top-1/2 lg:-translate-y-1/2 lg:translate-x-0 lg:max-w-[45%] lg:h-auto">
           <DialogHeader className="sr-only">
-            <DialogTitle>AI Screening Call Demo</DialogTitle>
+            <DialogTitle>Automated Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

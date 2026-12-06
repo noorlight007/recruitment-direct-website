@@ -5,14 +5,14 @@ import PolicyDocument from "@/components/PolicyDocument";
 export const metadata: Metadata = {
   title: "Safer Recruitment & Vetting Policy | Recruitment Direct UK",
   description:
-    "The DBS, PVG and background vetting checks Recruitment Direct UK Ltd carries out for roles involving children or vulnerable adults.",
+    "How RD1 uses DBS, PVG and background checks when roles involve children or vulnerable adults.",
   alternates: {
     canonical: "https://rd1.co.uk/safer-recruitment-vetting-policy",
   },
   openGraph: {
     title: "Safer Recruitment & Vetting Policy | Recruitment Direct UK",
     description:
-      "The DBS, PVG and background vetting checks Recruitment Direct UK Ltd carries out for roles involving children or vulnerable adults.",
+      "How RD1 uses DBS, PVG and background checks when roles involve children or vulnerable adults.",
     url: "https://rd1.co.uk/safer-recruitment-vetting-policy",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Safer Recruitment & Vetting Policy | Recruitment Direct UK",
-    description: "The DBS, PVG and background vetting checks Recruitment Direct UK Ltd carries out for roles involving children or vulnerable adults.",
+    description: "How RD1 uses DBS, PVG and background checks when roles involve children or vulnerable adults.",
   },
 };
 

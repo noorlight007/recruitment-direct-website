@@ -22,7 +22,7 @@ const steps = [
   },
   {
     number: "02",
-    title: "AI Search",
+    title: "automation Search",
     desc: "Suitable applicants identified from database and network.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none">
@@ -44,7 +44,7 @@ const steps = [
   },
   {
     number: "04",
-    title: "AI Screening",
+    title: "Automated Screening",
     desc: "Applicants contacted instantly and screened automatically.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none">
@@ -115,7 +115,7 @@ export default function HowItWorksSection() {
             Our Recruitment Process
           </h2>
           <p className="subtitle max-w-[820px] mx-auto text-[#585858]">
-            A structured recruitment process combining AI-driven screening with consultant control
+            A structured recruitment process combining technology-supported screening with consultant control
             to deliver qualified temporary, contract and permanent staff fast.
           </p>
         </motion.div>

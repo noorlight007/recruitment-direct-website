@@ -3,13 +3,13 @@ import PageClient from "./page-client";
 
 export const metadata: Metadata = {
   title: "Complaints Policy & Procedure | Recruitment Direct UK",
-  description: "Recruitment Direct UK's formal complaints procedure for candidates and clients, ensuring prompt, transparent resolution.",
+  description: "How Applicants and clients can raise a complaint with Recruitment Direct UK and what happens next.",
   alternates: {
     canonical: "https://rd1.co.uk/complaints-policy",
   },
   openGraph: {
     title: "Complaints Policy & Procedure | Recruitment Direct UK",
-    description: "Recruitment Direct UK's formal complaints procedure for candidates and clients, ensuring prompt, transparent resolution.",
+    description: "How Applicants and clients can raise a complaint with Recruitment Direct UK and what happens next.",
     url: "https://rd1.co.uk/complaints-policy",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Complaints Policy & Procedure | Recruitment Direct UK",
-    description: "Recruitment Direct UK's formal complaints procedure for candidates and clients, ensuring prompt, transparent resolution.",
+    description: "How Applicants and clients can raise a complaint with Recruitment Direct UK and what happens next.",
   },
 };
 

@@ -124,7 +124,7 @@ export default function VerifySupplierPage() {
             transition={{ delay: 0.2 }}
             className="subtitle text-foreground/70 max-w-3xl mx-auto mb-8 leading-relaxed"
           >
-            An AI-driven, 24/7 verification process ensuring every subcontractor
+            Online verification is available 24/7, ensuring every subcontractor
             and supplier meets compliance — VAT, Companies House, directors and
             more — with structured, auditable records.
           </motion.p>
@@ -309,7 +309,7 @@ export default function VerifySupplierPage() {
               <h2 className="font-sans font-heading font-semibold text-foreground tracking-[-0.3px] text-white leading-[1.2] mb-6">System & Data Handling</h2>
               <p className="subtitle text-foreground/70 leading-relaxed mb-4">
                 Supplier data is verified and structured automatically through
-                our AI system.
+                our verification system.
               </p>
               <p className="text-foreground/70 leading-relaxed">
                 Approved supplier details are automatically integrated into our
@@ -378,7 +378,7 @@ export default function VerifySupplierPage() {
                 Start Supplier Verification
               </h2>
               <p className="subtitle text-white/90 max-w-2xl mx-auto mb-8">
-                Use our AI verification assistant — it guides you through the
+                Use our verification assistant — it guides you through the
                 process, collects required information, and carries out
                 verification checks in real time.
               </p>

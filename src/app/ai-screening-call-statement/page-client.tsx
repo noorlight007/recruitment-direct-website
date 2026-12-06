@@ -14,7 +14,7 @@ export default function AIScreeningCallStatementPage() {
       <main className="flex-grow pt-[20px] md:pt-[40px] pb-20 px-6 max-w-4xl mx-auto w-full ascs-container">
         {/* Page Title */}
         <h1 className="text-3xl md:text-5xl font-bold font-heading text-black mb-6 tracking-tight">
-          AI Applicant Screening Call Statement
+          Applicant Screening Call Statement
         </h1>
 
         {/* Company Address Block */}
@@ -57,10 +57,10 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) uses artificial intelligence (&ldquo;AI&rdquo;) to support the initial screening of applicants following the submission of a job application.
+                Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) uses automated decision-support technology to support the initial screening of applicants following the submission of a job application.
               </p>
               <p>
-                The purpose of AI Applicant Screening Calls is to improve response times, enhance applicant engagement and support a more efficient recruitment process.
+                The purpose of Applicant Screening Calls is to improve response times, enhance applicant engagement and support a more efficient recruitment process.
               </p>
             </div>
           </section>
@@ -72,19 +72,19 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                This statement explains how AI-assisted applicant screening calls operate and how information collected during these interactions may be used.
+                This statement explains how technology-assisted applicant screening calls operate and how information collected during these interactions may be used.
               </p>
             </div>
           </section>
 
-          {/* 3. How AI Applicant Screening Calls Work */}
+          {/* 3. How Applicant Screening Calls Work */}
           <section className="ascs-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              3. How AI Applicant Screening Calls Work
+              3. How Applicant Screening Calls Work
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Following an application, applicants may receive an AI-assisted telephone call designed to:
+                Following an application, applicants may receive an technology-assisted telephone call designed to:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -115,7 +115,7 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                During an AI-assisted screening call, information may be collected including:
+                During an technology-assisted screening call, information may be collected including:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -147,13 +147,13 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                AI-assisted screening calls are used to support recruitment activities and improve operational efficiency.
+                technology-assisted screening calls are used to support recruitment activities and improve operational efficiency.
               </p>
               <p>
                 Final recruitment decisions, applicant submissions, placements and employment-related decisions remain subject to human review and approval.
               </p>
               <p>
-                AI technologies do not replace professional judgement or human responsibility.
+                Automated tools do not replace professional judgement or human responsibility.
               </p>
             </div>
           </section>
@@ -165,7 +165,7 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                All AI-assisted recruitment activities operate in conjunction with:
+                All technology-assisted recruitment activities operate in conjunction with:
               </p>
               <ul className="space-y-3 mt-2 pl-2">
                 <li>
@@ -178,17 +178,17 @@ export default function AIScreeningCallStatementPage() {
                   <a href="/data-protection-gdpr-policy" className="text-zinc-900 hover:underline">Data Protection and GDPR Policy</a>.
                 </li>
                 <li>
-                  <a href="/ai-transparency-statement" className="text-zinc-900 hover:underline">AI Transparency Statement</a>.
+                  <a href="/ai-transparency-statement" className="text-zinc-900 hover:underline">Screening Transparency Statement</a>.
                 </li>
                 <li>
                   <a href="/human-review-statement" className="text-zinc-900 hover:underline">Human Review Statement</a>.
                 </li>
                 <li>
-                  <a href="/bias-fairness-statement" className="text-zinc-900 hover:underline">AI Fairness and Bias Statement</a>.
+                  <a href="/bias-fairness-statement" className="text-zinc-900 hover:underline">Screening Fairness and Bias Statement</a>.
                 </li>
               </ul>
               <p className="mt-4">
-                Recruitment Direct UK Limited is committed to ensuring that AI technologies are used lawfully, fairly and responsibly.
+                Recruitment Direct UK Limited is committed to ensuring that Automated tools are used lawfully, fairly and responsibly.
               </p>
             </div>
           </section>
@@ -200,25 +200,25 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Participation in AI-assisted screening calls is optional. Applicants who prefer not to participate can request a manual screening call or a traditional interview with a recruitment consultant.
+                Participation in technology-assisted screening calls is optional. Applicants who prefer not to participate can request a manual screening call or a traditional interview with a recruitment consultant.
               </p>
               <p>
                 This ensures all applicants have equal access to recruitment while maintaining appropriate human oversight.
               </p>
               <p>
-                Applicants may request further information regarding AI-assisted screening processes by contacting Recruitment Direct UK Limited.
+                Applicants may request further information regarding technology-assisted screening processes by contacting Recruitment Direct UK Limited.
               </p>
             </div>
           </section>
 
-          {/* 8. Benefits of AI Applicant Screening Calls */}
+          {/* 8. Benefits of Applicant Screening Calls */}
           <section className="ascs-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              8. Benefits of AI Applicant Screening Calls
+              8. Benefits of Applicant Screening Calls
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                The use of AI-assisted screening calls helps:
+                The use of technology-assisted screening calls helps:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -245,7 +245,7 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited will continue to review and improve AI-assisted recruitment technologies to ensure they remain effective, transparent and compliant with applicable legislation.
+                Recruitment Direct UK Limited will continue to review and improve technology-assisted recruitment technologies to ensure they remain effective, transparent and compliant with applicable legislation.
               </p>
             </div>
           </section>
@@ -257,7 +257,7 @@ export default function AIScreeningCallStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Questions regarding the use of AI screening technologies within Recruitment Direct UK Limited may be directed to:
+                Questions regarding the use of automated tools screening technologies within Recruitment Direct UK Limited may be directed to:
               </p>
               <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 pl-8 text-sm text-gray-800">
                 Email: <a href="mailto:accounts@rd1.co.uk" className="text-zinc-900 hover:underline">accounts@rd1.co.uk</a>
@@ -271,7 +271,7 @@ export default function AIScreeningCallStatementPage() {
               Director Approval
             </h3>
             <p className="text-base text-gray-800 leading-relaxed italic">
-              I confirm that this AI Applicant Screening Call Statement has been reviewed and approved on behalf of Recruitment Direct UK Limited.
+              I confirm that this Applicant Screening Call Statement has been reviewed and approved on behalf of Recruitment Direct UK Limited.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-800 pt-2">
               <div>
