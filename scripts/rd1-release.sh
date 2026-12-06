@@ -3,7 +3,7 @@ set -Eeuo pipefail
 trap 'printf "RD1 stopped before switching the live site (line %s)\n" "$LINENO" >&2' ERR
 app=/var/www/recruitment-direct-website
 service=rd1-website
-target=f032b98fb118028d2019acf12bbe0b0965aa8374
+target=a6cb70caca6633c89d93314587a80ec8e8cd5508
 exec 9>/run/lock/rd1-release.lock
 flock -n 9
 cd "$app"
@@ -50,6 +50,12 @@ mv -T "$stage/.next" .next
 systemctl restart "$service"
 curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/locations/england/middlesbrough -o "$stage/health.html"
 grep -Fq 'For contractors hiring on Teesside' "$stage/health.html"
+curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/job-search -o "$stage/job-search.html"
+grep -Fq 'class="view-job"' "$stage/job-search.html"
+if grep -Eqi 'class="rate-amount">[[:space:]]*Competitive([[:space:]]|<)' "$stage/job-search.html"; then
+  echo 'The job list still shows the Competitive Rate placeholder.'
+  false
+fi
 systemctl is-active --quiet "$service"
 trap - ERR
 printf 'RD1 DEPLOYED %s\n' "$(git rev-parse --short HEAD)"
