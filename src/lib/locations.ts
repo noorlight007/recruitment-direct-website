@@ -47,6 +47,9 @@ export interface LocationData {
   /** Districts and villages in the catchment. 6-10 items. */
   districts?: string[];
 
+  /** Attribution for mapped locality lists. */
+  localitySource?: 'geonames';
+
   /** Real neighbouring towns with accurate distances. 5-8 items. */
   neighbours?: Neighbour[];
 

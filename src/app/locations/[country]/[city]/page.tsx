@@ -149,7 +149,16 @@ export default async function LocationPage({ params }: Params) {
               {loc.districts?.length ? (
                 <>
                   <h3>Areas we cover around {loc.name}</h3>
-                  <p>{loc.districts.join(', ')}.</p>
+                  <ul className="flex flex-wrap gap-x-5 gap-y-1">
+                    {loc.districts.map((district) => <li key={district}>{district}</li>)}
+                  </ul>
+                  {loc.localitySource === 'geonames' && (
+                    <small>
+                      Nearby places selected and edited from{' '}
+                      <a href="https://www.geonames.org/">GeoNames</a>{' '}
+                      (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
+                    </small>
+                  )}
                 </>
               ) : null}
             </section>
