@@ -413,7 +413,7 @@ export default function AIHireNowFormPage() {
       <main className="pt-2 pb-2 px-4 sm:px-6">
         <div className="ai-hire-now-header text-center max-w-2xl mx-auto mb-0">
           <h1 className="ai-hire-now-title text-4xl sm:text-5xl font-bold tracking-tight text-[#262626] mb-1">
-            AI Hire Now
+            Hire Now
           </h1>
           <p className="ai-hire-now-lead text-lg text-[#585858] font-medium leading-relaxed">
             Fast staff ordering for existing clients and quote requests for new clients.
@@ -1111,7 +1111,7 @@ export default function AIHireNowFormPage() {
                   ) : (
                     <>
                       <Sparkles className="w-4 h-4 mr-2" />
-                      AI Hire Now
+                      Hire Now
                     </>
                   )}
                 </button>

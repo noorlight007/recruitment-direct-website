@@ -45,12 +45,12 @@ export default function ConstructionAgencyPage() {
       answer: "We provide construction recruitment services throughout England, Scotland, Wales, Northern Ireland and the Republic of Ireland."
     },
     {
-      question: "How does AI Hire Now work?",
-      answer: "Submit your staffing requirement online 24 hours a day. AI searches our candidate database before one of our recruitment consultants reviews your vacancy and contacts you to discuss your recruitment requirements."
+      question: "How does Hire Now work?",
+      answer: "Submit your staffing requirement online 24 hours a day. automation searches our candidate database before one of our recruitment consultants reviews your vacancy and contacts you to discuss your recruitment requirements."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has supported construction businesses with experienced recruitment consultants, AI-powered candidate search, consultant verified candidates and nationwide recruitment coverage across the UK and Republic of Ireland."
+      answer: "Since 2006, Recruitment Direct UK Ltd has supported construction businesses with experienced recruitment consultants, technology-supported candidate search, consultant verified candidates and nationwide recruitment coverage across the UK and Republic of Ireland."
     }
   ];
 
@@ -89,7 +89,7 @@ export default function ConstructionAgencyPage() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
@@ -188,8 +188,8 @@ export default function ConstructionAgencyPage() {
                   <p className="text-slate-600 text-sm leading-relaxed">We recruit permanent construction professionals across management, engineering, trades, technical and commercial disciplines.</p>
                 </div>
                 <div className="p-5 bg-white border border-slate-100 rounded-xl shadow-sm">
-                  <h3 className="text-black font-bold text-base mb-1.5">AI-Powered Candidate Skill Search</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">AI helps identify suitable candidates 24/7 from our database, while every shortlisted applicant is reviewed by one of our experienced recruitment consultants before being presented to your business.</p>
+                  <h3 className="text-black font-bold text-base mb-1.5">Technology-Assisted Candidate Skill Search</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed">automation helps identify suitable candidates 24/7 from our database, while every shortlisted applicant is reviewed by one of our experienced recruitment consultants before being presented to your business.</p>
                 </div>
               </div>
             </section>
@@ -337,7 +337,7 @@ export default function ConstructionAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                Whether you require a single construction professional or a complete workforce, we combine experienced recruitment consultants with AI-powered candidate search to identify suitable candidates efficiently. Every shortlisted applicant is reviewed by a recruitment consultant before submission, ensuring quality remains at the centre of every recruitment campaign.
+                Whether you require a single construction professional or a complete workforce, we combine experienced recruitment consultants with technology-supported candidate search to identify suitable candidates efficiently. Every shortlisted applicant is reviewed by a recruitment consultant before submission, ensuring quality remains at the centre of every recruitment campaign.
               </p>
             </section>
 
@@ -413,8 +413,8 @@ export default function ConstructionAgencyPage() {
                   <p className="text-slate-600 text-sm leading-relaxed">Every shortlisted applicant is reviewed by one of our recruitment consultants before submission, helping maintain quality throughout the recruitment process.</p>
                 </div>
                 <div>
-                  <h4 className="text-black font-bold text-base mb-1.5">AI-Powered Candidate Search</h4>
-                  <p className="text-slate-600 text-sm leading-relaxed">AI technology helps identify suitable candidates faster from our database, allowing our consultants to respond quickly while retaining human oversight throughout the recruitment process.</p>
+                  <h4 className="text-black font-bold text-base mb-1.5">Technology-Assisted Candidate Search</h4>
+                  <p className="text-slate-600 text-sm leading-relaxed">automation technology helps identify suitable candidates faster from our database, allowing our consultants to respond quickly while retaining human oversight throughout the recruitment process.</p>
                 </div>
                 <div>
                   <h4 className="text-black font-bold text-base mb-1.5">UK & Republic of Ireland Coverage</h4>
@@ -569,13 +569,13 @@ export default function ConstructionAgencyPage() {
               </h2>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-6">
-                Recruitment Direct UK Ltd combines experienced recruitment consultants with AI-powered candidate search to help construction businesses recruit skilled professionals quickly across the UK and Republic of Ireland.
+                Recruitment Direct UK Ltd combines experienced recruitment consultants with technology-supported candidate search to help construction businesses recruit skilled professionals quickly across the UK and Republic of Ireland.
               </p>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
                 {[
-                  { num: "1", desc: "Submit your vacancy using AI Hire Now or contact our recruitment team." },
-                  { num: "2", desc: "AI searches our candidate database to identify suitable construction professionals." },
+                  { num: "1", desc: "Submit your vacancy using Hire Now or contact our recruitment team." },
+                  { num: "2", desc: "automation searches our candidate database to identify suitable construction professionals." },
                   { num: "3", desc: "A recruitment consultant reviews your vacancy, confirms your requirements and refines the search." },
                   { num: "4", desc: "Suitable candidates are screened and every shortlisted applicant is consultant verified before submission." },
                   { num: "5", desc: "Candidate CVs are presented for interview or immediate placement." },
@@ -616,7 +616,7 @@ export default function ConstructionAgencyPage() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
@@ -681,7 +681,7 @@ export default function ConstructionAgencyPage() {
               <HardHat className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. AI screens our database to match qualified construction workers in minutes.
+                Submit staffing requests 24/7. automation screens our database to match qualified construction workers in minutes.
               </p>
               <div className="flex justify-center">
                 <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

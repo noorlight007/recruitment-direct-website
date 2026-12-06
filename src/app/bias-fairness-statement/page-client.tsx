@@ -14,7 +14,7 @@ export default function BiasFairnessStatementPage() {
       <main className="flex-grow pt-[20px] md:pt-[40px] pb-20 px-6 max-w-4xl mx-auto w-full bfs-container">
         {/* Page Title */}
         <h1 className="text-3xl md:text-5xl font-bold font-heading text-black mb-6 tracking-tight">
-          AI Fairness and Bias Statement
+          Screening Fairness and Bias Statement
         </h1>
 
         {/* Company Address Block */}
@@ -57,10 +57,10 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) is committed to the responsible, ethical and fair use of artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies.
+                Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo; or &ldquo;us&rdquo;) is committed to the responsible, ethical and fair use of automated technologies, including machine learning,.
               </p>
               <p>
-                We recognise that AI-assisted systems must operate in a manner that supports fairness, transparency, consistency and accountability throughout recruitment, compliance and business operations.
+                We recognise that technology-assisted systems must operate in a manner that supports fairness, transparency, consistency and accountability throughout recruitment, compliance and business operations.
               </p>
             </div>
           </section>
@@ -72,7 +72,7 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                The purpose of this statement is to outline the principles that govern the use of AI technologies within Recruitment Direct UK Limited and our commitment to reducing the risk of unfair outcomes, bias and discrimination.
+                The purpose of this statement is to outline the principles that govern the use of Automated tools within Recruitment Direct UK Limited and our commitment to reducing the risk of unfair outcomes, bias and discrimination.
               </p>
             </div>
           </section>
@@ -84,7 +84,7 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited is committed to ensuring that AI-assisted technologies are used to:
+                Recruitment Direct UK Limited is committed to ensuring that technology-assisted technologies are used to:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -102,7 +102,7 @@ export default function BiasFairnessStatementPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                AI technologies are used as support tools and do not replace professional judgement or human responsibility.
+                Automated tools are used as support tools and do not replace professional judgement or human responsibility.
               </p>
             </div>
           </section>
@@ -114,10 +114,10 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Appropriate human oversight is maintained throughout AI-assisted recruitment and compliance processes.
+                Appropriate human oversight is maintained throughout technology-assisted recruitment and compliance processes.
               </p>
               <p>
-                AI technologies may assist with:
+                Automated tools may assist with:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -150,11 +150,11 @@ export default function BiasFairnessStatementPage() {
               </p>
               <ul className="space-y-3 mt-2 pl-2">
                 {[
-                  "Monitor AI-assisted processes.",
-                  "Review AI-generated outputs where appropriate.",
+                  "Monitor technology-assisted processes.",
+                  "Review automatically generated outputs where appropriate.",
                   "Identify potential inaccuracies or inconsistencies.",
                   "Maintain accountability for decisions.",
-                  "Continually improve AI-assisted processes."
+                  "Continually improve technology-assisted processes."
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />
@@ -175,10 +175,10 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                The effectiveness of AI-assisted systems depends on the quality of the information processed.
+                The effectiveness of technology-assisted systems depends on the quality of the information processed.
               </p>
               <p>
-                Recruitment Direct UK Limited may utilise AI-assisted technologies to:
+                Recruitment Direct UK Limited may utilise technology-assisted technologies to:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -207,10 +207,10 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited is committed to being transparent regarding the use of AI technologies within recruitment, communication, compliance and business operations.
+                Recruitment Direct UK Limited is committed to being transparent regarding the use of Automated tools within recruitment, communication, compliance and business operations.
               </p>
               <p>
-                Information regarding AI-assisted processing is provided within our:
+                Information regarding technology-assisted processing is provided within our:
               </p>
               <ul className="space-y-3 mt-2 pl-2">
                 <li>
@@ -226,7 +226,7 @@ export default function BiasFairnessStatementPage() {
                   <a href="/data-protection-gdpr-policy" className="text-zinc-900 hover:underline">Data Protection and GDPR Policy</a>.
                 </li>
                 <li>
-                  <a href="/ai-transparency-statement" className="text-zinc-900 hover:underline">AI Transparency Statement</a>.
+                  <a href="/ai-transparency-statement" className="text-zinc-900 hover:underline">Screening Transparency Statement</a>.
                 </li>
                 <li>
                   <a href="/human-review-statement" className="text-zinc-900 hover:underline">Human Review Statement</a>.
@@ -242,10 +242,10 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited will continue to review developments in AI technology, regulatory requirements and industry best practice.
+                Recruitment Direct UK Limited will continue to review developments in automated technology, regulatory requirements and industry best practice.
               </p>
               <p>
-                We are committed to ensuring that AI technologies are deployed responsibly and in a manner that supports fairness, accountability and compliance.
+                We are committed to ensuring that Automated tools are deployed responsibly and in a manner that supports fairness, accountability and compliance.
               </p>
             </div>
           </section>
@@ -257,7 +257,7 @@ export default function BiasFairnessStatementPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Questions regarding the use of AI technologies within Recruitment Direct UK Limited may be directed to:
+                Questions regarding the use of Automated tools within Recruitment Direct UK Limited may be directed to:
               </p>
               <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 pl-8 text-sm text-gray-800">
                 Email: <a href="mailto:accounts@rd1.co.uk" className="text-zinc-900 hover:underline">accounts@rd1.co.uk</a>
@@ -271,7 +271,7 @@ export default function BiasFairnessStatementPage() {
               Director Approval
             </h3>
             <p className="text-base text-gray-800 leading-relaxed italic">
-              I confirm that this AI Fairness and Bias Statement has been reviewed and approved on behalf of Recruitment Direct UK Limited.
+              I confirm that this Screening Fairness and Bias Statement has been reviewed and approved on behalf of Recruitment Direct UK Limited.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-800 pt-2">
               <div>

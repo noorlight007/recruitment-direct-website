@@ -5,7 +5,7 @@ export async function POST(request: Request) {
     const data = await request.json();
 
     // Log the data for now (in a real app, you'd send an email or save to DB)
-    console.log("AI Hire Now Order received:", data);
+    console.log("Hire Now Order received:", data);
 
     return NextResponse.json(
       { message: "Order received successfully." },

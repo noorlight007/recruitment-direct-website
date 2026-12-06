@@ -164,7 +164,7 @@ export default function EnvironmentalCarbonPolicyPage() {
                   "Promoting remote meetings and video conferencing.",
                   "Reducing unnecessary business travel.",
                   "Encouraging electronic documentation and digital signatures.",
-                  "Utilising cloud-based and AI-assisted technologies to reduce paper-based administration.",
+                  "Utilising cloud-based and technology-assisted technologies to reduce paper-based administration.",
                   "Improving operational efficiency through automation and digital workflows.",
                   "Monitoring opportunities to further reduce energy consumption and environmental impact."
                 ].map((item, idx) => (
@@ -184,7 +184,7 @@ export default function EnvironmentalCarbonPolicyPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), automation and digital technologies to improve operational efficiency and reduce environmental impact.
+                Recruitment Direct UK Limited may use automated and digital technologies to improve operational efficiency and reduce environmental impact.
               </p>
               <p>
                 These technologies may assist in:

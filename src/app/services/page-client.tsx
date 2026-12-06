@@ -112,11 +112,11 @@ export default function ServicesPage() {
               Recruitment Services
             </h1>
             <p className="text-xl md:text-2xl text-muted-dark max-w-3xl mx-auto leading-relaxed font-normal">
-              Recruitment Direct UK Ltd provides temporary, contract and permanent recruitment services for employers across the UK.
+              Recruitment Direct UK Ltd supplies temporary, contract and permanent staff to employers across the UK.
             </p>
             <div className="mt-4 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed">
-              Founded in 2006, we support clients with multi-sector recruitment solutions, helping businesses source dependable staff for temporary cover, contract assignments and permanent roles.
-              Our service is built around speed, compliance, clear communication and practical recruitment support for employers that need reliable staff quickly.
+              Since 2006, we have helped employers cover shifts, staff contract assignments and fill permanent roles.
+              We respond quickly, check qualifications and keep employers informed.
             </div>
           </motion.div>
         </div>
@@ -143,12 +143,12 @@ export default function ServicesPage() {
                   Temporary Recruitment
                 </h3>
                 <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                  We supply temporary workers for short-term cover, urgent labour requirements, seasonal demand, project support and ongoing workforce needs.
+                  We supply temporary workers when employers need urgent cover, seasonal staff, project support or ongoing labour.
                   Our consultant team can manage the full process, including vacancy briefing, applicant attraction, screening, availability checks, compliance checks, placement details and ongoing support.
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    Suitable for:
+                    Typical assignments
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -185,12 +185,12 @@ export default function ServicesPage() {
                   Contract Recruitment
                 </h3>
                 <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                  Our contract recruitment service supports employers who require staff for fixed periods, specialist assignments or project-based work.
+                  We supply contract staff on fixed terms, specialist assignments and projects.
                   This gives clients the flexibility to bring in skilled workers when required without committing to a permanent appointment.
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    Suitable for:
+                    Typical assignments
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -227,12 +227,12 @@ export default function ServicesPage() {
                   Permanent Recruitment
                 </h3>
                 <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                  We help clients recruit permanent employees for long-term roles across operational, technical, commercial and support functions.
+                  We help clients fill permanent roles across operations, technical teams, commercial teams and support functions.
                   Our consultants work with clients to understand the vacancy, advertise the role, screen applicants, shortlist suitable people and support the interview and offer process.
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    Suitable for:
+                    Typical assignments
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -257,7 +257,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* AI Hire Now Section */}
+      {/* Hire Now Section */}
       <section className="py-20 bg-gold-light border-y border-gray-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
@@ -267,34 +267,34 @@ export default function ServicesPage() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#f6d77d]/20 border border-[#c89528]/30 mb-6">
               <Zap className="w-4 h-4 text-[#8a6417]" />
-              <span className="text-sm font-bold uppercase tracking-wider text-[#8a6417]">AI Platform</span>
+              <span className="text-sm font-bold uppercase tracking-wider text-[#8a6417]">Hiring Support</span>
             </div>
             
             <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
-              AI Hire Now — 24/7 Staff Orders and Enquiries
+              Hire Now — 24/7 Staff Orders and Enquiries
             </h2>
             
             <div className="space-y-4 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
               <p>
-                AI Hire Now allows employers to submit staffing requirements at any time, day or night.
+                Hire Now allows employers to submit staffing requirements at any time, day or night.
               </p>
               <p>
                 Existing clients can place staff orders 24/7 by submitting the role details online, including the job title, location, start date, shift pattern, pay rate and any required skills, tickets, licences or experience.
               </p>
               <p>
-                New clients can also submit a staffing enquiry through AI Hire Now. Once received, one of our consultants will be in touch to confirm the requirement, pricing, terms and account setup before any recruitment activity or placement is confirmed.
+                New clients can also submit a staffing enquiry through Hire Now. Once received, one of our consultants will be in touch to confirm the requirement, pricing, terms and account setup before any recruitment activity or placement is confirmed.
               </p>
               <p>
-                The key benefit is speed. When an AI Hire Now order or enquiry is submitted, it triggers AI Candidate Skill Search 24/7, helping identify suitable applicants from the database before a consultant reviews the requirement.
+                The key benefit is speed. When an Hire Now order or enquiry is submitted, it triggers Automated Applicant Matching 24/7, helping identify suitable applicants from the database before a consultant reviews the requirement.
               </p>
               <p>
-                This means that by the time the consultant picks up the request, suitable applicants are already being highlighted and prepared for review before submission, advert placement or further screening.
+                When a consultant picks up the request, they can review likely matches before contacting an Applicant, publishing an advert or continuing checks.
               </p>
             </div>
 
             <div className="mt-10">
               <Link href="/ai-hire-now" className="btn-gold">
-                <span>AI Hire Now</span>
+                <span>Hire Now</span>
                 <span>→</span>
               </Link>
             </div>
@@ -302,12 +302,12 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* AI Supported Process & Candidate Skill Search */}
+      {/* Technology-Assisted Process & Candidate Skill Search */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             
-            {/* AI-Supported Recruitment Process */}
+            {/* Technology-Assisted Recruitment Process */}
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -318,16 +318,16 @@ export default function ServicesPage() {
                 <Cpu className="w-6 h-6 text-zinc-900" />
               </div>
               <h3 className="text-2xl font-bold mb-4 font-heading">
-                AI-Supported Recruitment Process
+                Technology-Assisted Recruitment Process
               </h3>
               <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                RDUK uses AI-supported recruitment tools to improve speed, applicant contact and screening.
-                Our process can help contact applicants quickly, ask role-specific screening questions, organise responses and provide consultants with structured information for review.
+                RDUK uses technology-supported recruitment tools to improve speed, applicant contact and screening.
+                Our process can help contact applicants quickly, ask role-specific screening questions, organise responses and present the responses so consultants can review them.
                 This supports faster shortlisting while keeping consultants in control of the final recruitment decision.
               </p>
               <div className="border-t border-gray-200 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Our AI-supported workflow can include:
+                  Our technology-supported workflow can include:
                 </h4>
                 <ul className="space-y-3">
                   {[
@@ -348,7 +348,7 @@ export default function ServicesPage() {
               </div>
             </motion.div>
 
-            {/* AI Candidate Skill Search */}
+            {/* Automated Applicant Matching */}
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -359,16 +359,16 @@ export default function ServicesPage() {
                 <Search className="w-6 h-6 text-emerald-600" />
               </div>
               <h3 className="text-2xl font-bold mb-4 font-heading">
-                AI Candidate Skill Search
+                Automated Applicant Matching
               </h3>
               <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                AI Candidate Skill Search identifies suitable applicants faster by matching skills, experience, location and availability against a client’s staffing requirement.
-                When a staffing order or enquiry is submitted through AI Hire Now, it triggers AI Candidate Skill Search 24/7. The requirement is matched against applicant data so consultants can quickly review potential matches.
+                Automated Applicant Matching identifies suitable applicants faster by matching skills, experience, location and availability against a client’s staffing requirement.
+                When a staffing order or enquiry is submitted through Hire Now, it triggers Automated Applicant Matching 24/7. The requirement is matched against applicant data so consultants can quickly review potential matches.
                 This supports temporary, contract and permanent recruitment by helping the team identify suitable applicants earlier in the process.
               </p>
               <div className="border-t border-gray-200 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  AI Candidate Skill Search helps with:
+                  Automated Applicant Matching helps with:
                 </h4>
                 <ul className="space-y-3">
                   {[
@@ -376,7 +376,7 @@ export default function ServicesPage() {
                     "Searching by skills, tickets, licences or experience",
                     "Checking location and availability",
                     "Supporting urgent staffing requests",
-                    "Preparing suitable applicants for consultant review",
+                    "Preparing Applicant details so consultants can assess each match",
                     "Helping consultants shortlist and submit faster",
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-sm">
@@ -435,7 +435,7 @@ export default function ServicesPage() {
                 ))}
               </ul>
               <p className="text-sm font-semibold text-muted-dark pt-4 border-t border-gray-100">
-                Our aim is to keep the recruitment process simple, accurate and compliant for both clients and applicants.
+                We keep the process clear and accurate while meeting our obligations to clients and Applicants.
               </p>
             </motion.div>
 
@@ -454,7 +454,7 @@ export default function ServicesPage() {
               </h3>
               <p className="text-base text-muted-dark mb-6 leading-relaxed">
                 RDUK can support clients with a digital timesheet option, helping to reduce manual paperwork and improve payroll accuracy.
-                Digital timesheets can make it easier for workers and clients to submit, review and approve hours, while giving the recruitment team a clearer audit trail.
+                Digital timesheets help workers submit hours and clients approve them, with a record our team can check.
               </p>
               <div className="border-t border-gray-100 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
@@ -498,14 +498,14 @@ export default function ServicesPage() {
             </h3>
             
             <p className="text-base text-muted-dark max-w-2xl mx-auto leading-relaxed mb-10">
-              Use AI Hire Now to submit your staffing requirement 24/7.
+              Use Hire Now to submit your staffing requirement 24/7.
               Existing clients can place staff orders online. New clients can submit an enquiry and our consultant team will contact you to confirm prices, terms and next steps.
-              Every AI Hire Now order or enquiry triggers AI Candidate Skill Search 24/7, helping suitable applicants be identified and prepared for consultant review.
+              Every Hire Now order or enquiry triggers Automated Applicant Matching 24/7, so consultants can review suitable Applicants sooner.
             </p>
 
             <div>
               <Link href="/ai-hire-now" className="btn-gold">
-                <span>AI Hire Now</span>
+                <span>Hire Now</span>
                 <span>→</span>
               </Link>
             </div>

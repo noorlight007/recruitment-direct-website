@@ -38,8 +38,8 @@ export function localEmployerContent(loc: LocationData) {
   const editedBrief = LOCAL_BRIEFS[`${loc.country}/${loc.slug}`];
 
   const intro = editedBrief ?? (firstSite && transport
-    ? `If your ${loc.name} assignment is around ${firstSite}${secondSite ? ` or ${secondSite}` : ''}, send us the worksite postcode and shift times. If staff are travelling via ${transport}, tell us where they report for induction.`
-    : `When hiring in ${loc.name}, share the worksite postcode, shift dates and the qualifications needed for the assignment.`);
+    ? `If your ${loc.name} assignment is around ${firstSite}${secondSite ? ` or ${secondSite}` : ''}, send us the worksite postcode and shift times. If staff are travelling via ${transport}, tell us where their induction takes place.`
+    : `When hiring in ${loc.name}, share the worksite postcode, shift dates and the qualifications the assignment needs.`);
 
   const focus = sectors.slice(0, 2).map((sector) => sector.name.toLowerCase()).join(' and ');
   const detail = district && district.toLowerCase() !== loc.name.toLowerCase()
@@ -50,13 +50,13 @@ export function localEmployerContent(loc: LocationData) {
   const questions: Faq[] = [{
     question: `What should I include when booking staff in ${loc.name}?`,
     answer: nextDistrict
-      ? `Give the job title, site postcode, shift hours and numbers needed. If the team will cover more than one site, such as ${district} and ${nextDistrict}, give a reporting point and shift for each.`
-      : `Give the postcode for the ${loc.name} assignment, shift times, start date and qualifications. Let us know if the job is at a single site or involves travel between premises.`,
+      ? `Give the job title, site postcode, shift hours and numbers needed. If the team will cover more than one site, such as ${district} and ${nextDistrict}, give each site’s reporting point and shift times.`
+      : `Give the ${loc.name} worksite postcode, shift times, start date and required qualifications. Let us know if the job is at a single site or involves travel between premises.`,
   }];
 
   if (firstSite && transport) {
     questions.push({
-      question: `How should I brief RD1 for an early or late shift near ${firstSite}?`,
+      question: `What should I tell RD1 about an early or late shift near ${firstSite}?`,
       answer: `Include the gate or building entrance, induction time and practical travel options around ${transport}. Confirm whether anyone needs their own transport before the start date.`,
     });
   }

@@ -18,7 +18,7 @@ export async function POST(request: Request) {
     const isVatValid = vatNumber.length > 0 ? true : false;
     console.log("2. HMRC VAT validation status: Verified", isVatValid);
 
-    // 3. Generate AI supplier verification score:
+    // 3. Generate automation supplier verification score:
     // Green = approved, Amber = manual review, Red = high risk / reject
     let verificationScore = "GREEN";
     if (!data.insurance_provider || !data.public_liability) {
@@ -27,7 +27,7 @@ export async function POST(request: Request) {
     if (!isCompanyActive) {
       verificationScore = "RED";
     }
-    console.log(`3. AI Supplier Verification Score generated: ${verificationScore}`);
+    console.log(`3. automation Supplier Verification Score generated: ${verificationScore}`);
 
     // 4. Create supplier/compliance record in JobAdder
     console.log("4. JobAdder CRM Sync successful.");

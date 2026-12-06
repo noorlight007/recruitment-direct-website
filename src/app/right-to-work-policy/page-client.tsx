@@ -235,20 +235,20 @@ export default function RightToWorkPolicyPage() {
             </div>
           </section>
 
-          {/* Use of AI-Supported Compliance Workflows */}
+          {/* Use of Technology-Assisted Compliance Workflows */}
           <section className="rtw-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              Use of AI-Supported Compliance Workflows
+              Use of Technology-Assisted Compliance Workflows
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Ltd uses AI-supported compliance workflows to help organise right to work information, document status and review points.
+                Recruitment Direct UK Ltd uses technology-assisted compliance workflows to help organise right to work information, document status and review points.
               </p>
               <p>
                 These workflows support speed, consistency and audit visibility, but final review remains consultant-led.
               </p>
               <p>
-                AI does not replace human compliance review. Our consultant and compliance team remain responsible for checking right to work evidence before submission or placement.
+                Automation does not replace human compliance review. Our consultant and compliance team remain responsible for checking right to work evidence before submission or placement.
               </p>
             </div>
           </section>

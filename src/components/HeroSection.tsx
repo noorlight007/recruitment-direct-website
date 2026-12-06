@@ -14,7 +14,7 @@ Dark background + subtle border
 
 ⸻
 
-→ Tertiary buttons (e.g. Watch AI Call)
+→ Tertiary buttons (e.g. Watch Screening Call)
 Transparent / outlined
 
 * subtle glow on hover
@@ -108,7 +108,7 @@ export default function HeroSection() {
             <div className="button-group mb-8">
               <button onClick={() => setIsVideoOpen(true)} className="btn-secondary">
                 <Play className="mr-2 w-4 h-4 fill-current" />
-                Watch AI Call
+                Watch Screening Call
               </button>
             </div>
 
@@ -151,7 +151,7 @@ export default function HeroSection() {
                 border: 0,
                 display: "block",
               }}
-              title="AI Applicant Screening — illustrative example"
+              title="Applicant Screening — illustrative example"
               scrolling="no"
               loading="lazy"
             />
@@ -178,7 +178,7 @@ export default function HeroSection() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800">
           <DialogHeader className="sr-only">
-            <DialogTitle>AI Screening Call Demo</DialogTitle>
+            <DialogTitle>Automated Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

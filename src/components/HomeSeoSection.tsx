@@ -61,7 +61,7 @@ export default function HomeSeoSection() {
         </h2>
         <div className="space-y-4 text-base md:text-lg text-gray-700 leading-relaxed max-w-4xl">
           <p>
-            Recruitment Direct UK Ltd is a Scottish recruitment agency based in Linlithgow, supplying temporary, contract and permanent staff to employers across Scotland and the rest of the UK since 2006. We supply skilled trades and site managers for construction projects, help facilities teams cover shifts and recruit engineering and technical staff for longer assignments.
+            Recruitment Direct UK Ltd is a Scottish recruitment agency based in Linlithgow, supplying temporary, contract and permanent staff to employers across Scotland and the rest of the UK since 2006. We help construction teams hire skilled trades and site managers, arrange shift cover in facilities and place engineering and technical staff on longer assignments.
           </p>
           <p>
             Tell us the role, site location, start date and how many people you need. Our recruitment team will discuss availability, skills and rates. We hold REC Corporate Membership, ISO 9001 and Constructionline Gold.
@@ -103,7 +103,7 @@ export default function HomeSeoSection() {
             </ul>
           </div>
           <div>
-            <h3 className="font-heading text-xl font-bold mb-3">Sectors we recruit for</h3>
+            <h3 className="font-heading text-xl font-bold mb-3">Sectors we cover</h3>
             <ul className="flex flex-wrap gap-2 list-none p-0 m-0">
               {SECTOR_LINKS.map((s) => (
                 <li key={s.href}>

@@ -3,13 +3,13 @@ import PageClient from "./page-client";
 
 export const metadata: Metadata = {
   title: "Data Breach Notification Policy | Recruitment Direct UK",
-  description: "Procedures for detecting, investigating, and reporting personal data breaches in accordance with ICO and UK GDPR guidelines.",
+  description: "How RD1 detects, investigates and reports personal data breaches under ICO guidance and UK GDPR.",
   alternates: {
     canonical: "https://rd1.co.uk/data-breach-policy",
   },
   openGraph: {
     title: "Data Breach Notification Policy | Recruitment Direct UK",
-    description: "Procedures for detecting, investigating, and reporting personal data breaches in accordance with ICO and UK GDPR guidelines.",
+    description: "How RD1 detects, investigates and reports personal data breaches under ICO guidance and UK GDPR.",
     url: "https://rd1.co.uk/data-breach-policy",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Data Breach Notification Policy | Recruitment Direct UK",
-    description: "Procedures for detecting, investigating, and reporting personal data breaches in accordance with ICO and UK GDPR guidelines.",
+    description: "How RD1 detects, investigates and reports personal data breaches under ICO guidance and UK GDPR.",
   },
 };
 

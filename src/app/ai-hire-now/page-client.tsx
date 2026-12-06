@@ -27,7 +27,7 @@ function Hero() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10 text-center">
         <motion.div {...fadeUp} className="max-w-4xl mx-auto">
           <h1 className="font-sans font-semibold tracking-[-0.3px] text-foreground leading-[1.2] mb-3">
-            AI Hire Now
+            Hire Now
           </h1>
 
           <p className="text-xl md:text-2xl text-primary font-semibold mb-6">
@@ -35,7 +35,7 @@ function Hero() {
           </p>
 
           <p className="text-[15px] md:text-base text-foreground/70 leading-7 mb-4 max-w-3xl mx-auto">
-            AI Hire Now is Recruitment Direct UK Ltd’s 24/7 staffing request workflow, integrated with our CRM.
+            Hire Now is Recruitment Direct UK Ltd’s 24/7 staffing request workflow, integrated with our CRM.
           </p>
 
           <p className="text-[15px] md:text-base text-foreground/70 leading-7 mb-4 max-w-3xl mx-auto">
@@ -43,7 +43,7 @@ function Hero() {
           </p>
 
           <p className="text-[15px] md:text-base text-foreground/70 leading-7 mb-8 max-w-3xl mx-auto">
-            Every AI Hire Now submission triggers AI Candidate Skill Search 24/7, helping suitable applicants be identified before consultant review.
+            Every Hire Now submission triggers Automated Applicant Matching 24/7, helping suitable applicants be identified before consultant review.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mx-auto">
@@ -141,7 +141,7 @@ function FinalCTA() {
           transition={{ delay: 0.1 }}
           className="text-[15px] md:text-base text-foreground/70 leading-7 max-w-2xl mx-auto mb-8"
         >
-          Use AI Hire Now to submit your staffing requirement 24/7. Existing clients can order staff online. New clients can request a quote and our consultant team will confirm prices, terms, account setup and next steps.
+          Use Hire Now to submit your staffing requirement 24/7. Existing clients can order staff online. New clients can request a quote and our consultant team will confirm prices, terms, account setup and next steps.
         </motion.p>
 
         <motion.div
@@ -176,22 +176,22 @@ export default function AIHireNowPage() {
       <main>
         <Hero />
 
-        <SectionBlock title="What Happens Inside AI Hire Now">
+        <SectionBlock title="What Happens Inside Hire Now">
           <p className="max-w-3xl mx-auto mb-6 text-center">
-            When a client opens AI Hire Now, they choose the correct route:
+            When a client opens Hire Now, they choose the correct route:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-left max-w-3xl mx-auto">
             <div className="p-6 rounded-xl border border-primary/10 bg-primary/5">
               <h3 className="text-lg font-bold text-white mb-2">Existing Client – Order Now</h3>
               <p className="text-sm text-foreground/70 leading-relaxed">
-                For existing clients who already work with Recruitment Direct UK Ltd and want to place a staff order.
+                Already work with RD1? Order staff online.
                 The order can include the role, location, start date, shift pattern, number of workers required, pay rate, required skills, tickets, licences, experience and any assignment details.
               </p>
             </div>
             <div className="p-6 rounded-xl border border-primary/10 bg-primary/5">
               <h3 className="text-lg font-bold text-white mb-2">New Client – Quote Request</h3>
               <p className="text-sm text-foreground/70 leading-relaxed">
-                For new clients who want to submit a staffing requirement and request prices.
+                New to RD1? Share your staffing brief and request prices.
                 Once received, our consultant team reviews the requirement and contacts the client to confirm prices, terms, account setup and next steps before recruitment activity or placement is confirmed.
               </p>
             </div>
@@ -201,10 +201,10 @@ export default function AIHireNowPage() {
         <SectionBlock title="How the Workflow Works">
           <ProcessFlow
             items={[
-              "AI Hire Now submitted",
+              "Hire Now submitted",
               "Client selects Existing Client – Order Now or New Client – Quote Request",
               "JobAdder workflow is activated",
-              "AI Candidate Skill Search triggers 24/7",
+              "Automated Applicant Matching triggers 24/7",
               "Suitable applicants are identified",
               "Consultant reviews matches and requirement",
               "Applicants are contacted, submitted or an advert is placed",
@@ -213,9 +213,9 @@ export default function AIHireNowPage() {
           />
         </SectionBlock>
 
-        <SectionBlock title="AI Candidate Skill Search">
+        <SectionBlock title="Automated Applicant Matching">
           <p className="max-w-3xl mx-auto">
-            AI Candidate Skill Search matches the staffing requirement against applicant information held within the recruitment workflow.
+            Automated Applicant Matching matches the staffing requirement against applicant information held within the recruitment workflow.
           </p>
           <p className="max-w-3xl mx-auto mt-2 font-medium">
             This can include:
@@ -233,37 +233,37 @@ export default function AIHireNowPage() {
             ]}
           />
           <p className="max-w-3xl mx-auto mt-4">
-            This helps suitable applicants be identified earlier and gives consultants a faster starting point for review.
+            This identifies suitable Applicants earlier so consultants can review matches sooner.
           </p>
         </SectionBlock>
 
         <SectionBlock title="Consultant Verified">
           <p className="max-w-3xl mx-auto">
-            AI Hire Now supports speed, but Recruitment Direct remains consultant-led.
+            Hire Now supports speed, but Recruitment Direct remains consultant-led.
           </p>
           <p className="max-w-3xl mx-auto">
             Our consultants review the staffing requirement, check applicant matches, confirm suitability and decide the next step before applicants are submitted or placements are confirmed.
           </p>
           <p className="max-w-3xl mx-auto">
-            For new clients, our consultants also confirm prices, terms and account setup before recruitment activity proceeds.
+            Our consultants confirm prices, terms and account setup with new clients before work begins.
           </p>
         </SectionBlock>
 
-        <SectionBlock title="Built for Temporary, Contract and Permanent Recruitment">
+        <SectionBlock title="Temporary, Contract and Permanent Staffing">
           <p className="max-w-3xl mx-auto">
-            AI Hire Now supports temporary, contract and permanent staffing requirements.
+            Hire Now supports temporary, contract and permanent staffing requirements.
           </p>
           <p className="max-w-3xl mx-auto">
-            It can be used for urgent cover, shift requirements, project support, ongoing labour supply and permanent vacancy requirements.
+            Use Hire Now to book urgent shift cover, build project teams, arrange ongoing labour supply or fill permanent vacancies.
           </p>
           <p className="max-w-3xl mx-auto">
-            By connecting staffing requests directly into JobAdder and triggering AI Candidate Skill Search, AI Hire Now helps Recruitment Direct respond faster and prepare suitable applicants for consultant review.
+            By connecting staffing requests directly into JobAdder and triggering Automated Applicant Matching, Hire Now helps Recruitment Direct respond faster and prepare suitable Applicants so consultants can review them.
           </p>
         </SectionBlock>
 
         <PremiumSplitSection
-          title="Why AI Hire Now Works"
-          subtitle="AI Hire Now creates a faster and cleaner recruitment workflow by connecting staff requirements directly to applicant matching and consultant review."
+          title="Why Hire Now Works"
+          subtitle="Hire Now creates a faster and cleaner recruitment workflow by connecting staff requirements directly to applicant matching and consultant review."
           items={[
             {
               title: "24/7 staff order capture",
@@ -283,7 +283,7 @@ export default function AIHireNowPage() {
             },
             {
               title: "Consultant-reviewed matches",
-              description: "AI-supported pipelines feed directly to human review to guarantee placement suitability.",
+              description: "Consultants review each match before putting an Applicant forward.",
             },
             {
               title: "Quicker applicant contact",

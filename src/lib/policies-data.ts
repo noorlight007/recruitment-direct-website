@@ -121,22 +121,22 @@ export const policies: PolicyItem[] = [
   },
   {
     slug: "ai-automated-decision-making-policy",
-    title: "AI & Automated Decision-Making Policy",
+    title: "Automated Decision-Making Policy",
     category: "Data Protection & Privacy",
     status: "live",
     summary:
-      "How Recruitment Direct UK Ltd uses AI-assisted tools responsibly in candidate screening, in line with UK GDPR Article 22 and ICO guidance.",
+      "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR Article 22 and ICO guidance.",
     effectiveDate: "4 November 2026",
     href: "/ai-automated-decision-making-policy",
     keywords: ["ai automated decision making", "article 22", "automated processing", "ico guidance", "ai ethics", "human review"],
   },
   {
     slug: "ai-screening-call-statement",
-    title: "AI Screening Call Statement",
+    title: "Automated Screening Call Statement",
     category: "Data Protection & Privacy",
     status: "live",
     summary:
-      "How our AI telephone screening system functions, data collected during candidate calls, call recording transparency, and candidate privacy protections.",
+      "How our automation telephone screening system functions, data collected during candidate calls, call recording transparency, and candidate privacy protections.",
     effectiveDate: "7 September 2026",
     href: "/ai-screening-call-statement",
     keywords: ["ai screening", "voice screener", "telephone screening", "call recording", "transparency", "automated screening"],
@@ -147,7 +147,7 @@ export const policies: PolicyItem[] = [
     category: "Data Protection & Privacy",
     status: "live",
     summary:
-      "How call data, candidate records and platform access are secured for our AI screening and recruitment tools — complements our Cyber Essentials accreditation.",
+      "How call data, candidate records and platform access are secured for our automation screening and recruitment tools — complements our Cyber Essentials accreditation.",
     effectiveDate: "11 June 2026",
     href: "/security",
     keywords: ["cyber essentials", "data security", "encryption", "platform security", "infosec"],
@@ -356,7 +356,7 @@ export const policies: PolicyItem[] = [
     category: "Employment & Workforce Compliance",
     status: "live",
     summary:
-      "The DBS, PVG and background vetting checks Recruitment Direct UK Ltd carries out for roles involving children or vulnerable adults.",
+      "How RD1 uses DBS, PVG and background checks when roles involve children or vulnerable adults.",
     effectiveDate: "7 September 2026",
     href: "/safer-recruitment-vetting-policy",
     keywords: ["vetting", "reference checks", "dbs", "pvg", "safer recruitment", "background checks"],

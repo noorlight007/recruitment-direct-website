@@ -13,7 +13,7 @@ import { api } from '@/services/api';
 // Deliberately short. No field labels, no intro paragraph, no helper text,
 // no phone number. Placeholders do the labelling; screen readers get aria-label.
 //
-// TWO send actions: WhatsApp and Email. AI Hire Now is a SEPARATE journey
+// TWO send actions: WhatsApp and Email. Hire Now is a SEPARATE journey
 // (existing clients ordering, at /ai-hire-now) and is not a button here.
 // ---------------------------------------------------------------------------
 

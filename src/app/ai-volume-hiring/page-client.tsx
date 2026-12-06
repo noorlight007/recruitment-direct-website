@@ -21,10 +21,10 @@ export default function AIVolumeHiringPage() {
       <section className="rd-ai-volume-page pt-32">
         <div className="rd-ai-hero">
           <div className="rd-ai-copy">
-            <p className="rd-kicker">AI VOLUME HIRING</p>
+            <p className="rd-kicker">VOLUME HIRING</p>
             <h1>Automated Screening.<br />Consultant Verified.</h1>
             <p>
-              AI handles applicant calls, screening, uploads and workflows — so consultants can deliver the right people, faster.
+              automation handles applicant calls, screening, uploads and workflows — so consultants can deliver the right people, faster.
             </p>
 
             <div className="rd-actions">
@@ -32,9 +32,9 @@ export default function AIVolumeHiringPage() {
                 onClick={() => setIsVideoOpen(true)}
                 className="rd-btn rd-primary page-btn cursor-pointer"
               >
-                ▶ Watch AI Call Demo
+                ▶ Watch Screening Call Demo
               </a>
-              <a href="/contact" className="rd-btn page-btn">Start AI Journey →</a>
+              <a href="/contact" className="rd-btn page-btn">Start automation Journey →</a>
             </div>
 
             <div className="rd-mini-benefits">
@@ -46,13 +46,13 @@ export default function AIVolumeHiringPage() {
           </div>
 
           <div className="rd-ai-panel">
-            <h3>AI Volume Hiring Workflow</h3>
+            <h3>Volume Hiring Workflow</h3>
 
             <div className="rd-workflow">
               <div><b>Job Posted</b><small>Vacancy goes live</small></div>
               <div><b>Applicant Applies</b><small>Application received</small></div>
-              <div className="active"><b>AI Calls Automatically</b><small>Screening starts</small></div>
-              <div><b>24/7 AI Screening</b><small>Role-based questions</small></div>
+              <div className="active"><b>Screening Calls Automatically</b><small>Screening starts</small></div>
+              <div><b>24/7 Automated Screening</b><small>Role-based questions</small></div>
             </div>
           </div>
         </div>
@@ -70,8 +70,8 @@ export default function AIVolumeHiringPage() {
 
         <div className="rd-feature-grid">
           <div className="rd-card">
-            <h3>AI Screening</h3>
-            <p>Our AI voice assistant calls every applicant within seconds of their application, conducting deep technical and compliance screening.</p>
+            <h3>Automated Screening</h3>
+            <p>Our automation voice assistant calls every applicant within seconds of their application, conducting deep technical and compliance screening.</p>
             <div className="rd-phone-mock">
               "Hi, I'm calling from <span>Recruitment Direct</span> regarding your application..."
             </div>
@@ -93,7 +93,7 @@ export default function AIVolumeHiringPage() {
 
           <div className="rd-card">
             <h3>Human Touch</h3>
-            <p>Every AI-screened applicant is reviewed by our expert consultants before being submitted to you, ensuring the perfect fit.</p>
+            <p>A consultant reviews each Applicant after screening and before putting them forward.</p>
             <a href="/contact" className="rd-small-btn">Learn More</a>
           </div>
         </div>
@@ -127,7 +127,7 @@ export default function AIVolumeHiringPage() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800 lg:left-auto lg:right-10 lg:top-1/2 lg:-translate-y-1/2 lg:translate-x-0 lg:max-w-[45%] lg:h-auto">
           <DialogHeader className="sr-only">
-            <DialogTitle>AI Screening Call Demo</DialogTitle>
+            <DialogTitle>Automated Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

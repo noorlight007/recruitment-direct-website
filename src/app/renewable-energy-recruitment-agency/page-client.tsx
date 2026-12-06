@@ -41,12 +41,12 @@ export default function RenewableEnergyAgencyPage() {
       answer: "We provide renewable energy recruitment services throughout England, Scotland, Wales, Northern Ireland and the Republic of Ireland, supporting projects nationwide."
     },
     {
-      question: "How does AI Hire Now work?",
-      answer: "Submit your staffing requirement online 24 hours a day. AI instantly searches our database to match qualified candidates before one of our recruitment consultants contacts you."
+      question: "How does Hire Now work?",
+      answer: "Submit your staffing requirement online 24 hours a day. automation instantly searches our database to match qualified candidates before one of our recruitment consultants contacts you."
     },
     {
       question: "Why choose Recruitment Direct UK?",
-      answer: "Trusted since 2006, Recruitment Direct UK combines experienced recruitment consultants with AI-powered candidate search technology to help organisations recruit renewable energy professionals quickly and efficiently."
+      answer: "Trusted since 2006, Recruitment Direct UK combines experienced recruitment consultants with technology-supported candidate search technology to help organisations recruit renewable energy professionals quickly and efficiently."
     }
   ];
 
@@ -80,12 +80,12 @@ export default function RenewableEnergyAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you require a single renewable energy specialist or a complete project workforce, Recruitment Direct UK delivers fast, reliable recruitment solutions supported by experienced consultants and AI-powered candidate search technology.
+                Whether you require a single renewable energy specialist or a complete project workforce, Recruitment Direct UK delivers fast, reliable recruitment solutions supported by experienced consultants and technology-supported candidate search technology.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -239,7 +239,7 @@ export default function RenewableEnergyAgencyPage() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -295,7 +295,7 @@ export default function RenewableEnergyAgencyPage() {
               <Zap className="text-[#F7D774] w-10 h-10 mb-4 animate-pulse" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. AI screens our database to match qualified renewable energy technicians in minutes.
+                Submit staffing requests 24/7. automation screens our database to match qualified renewable energy technicians in minutes.
               </p>
               <div className="flex justify-center">
                 <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

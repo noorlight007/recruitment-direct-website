@@ -321,7 +321,7 @@ export default function EliteAISection() {
       `}} />
 
       <section className="elite-new-hero">
-        <div className="elite-new-badge">AI RECRUITMENT PLATFORM</div>
+        <div className="elite-new-badge">SCREENING TECHNOLOGY PLATFORM</div>
 
         <div className="elite-new-hero-grid">
           <div>
@@ -331,7 +331,7 @@ export default function EliteAISection() {
             </h1>
 
             <p>
-              AI handles applicant calls, qualification scoring, WhatsApp document
+              automation handles applicant calls, qualification scoring, WhatsApp document
               uploads and CRM updates — automatically.
             </p>
 
@@ -374,7 +374,7 @@ export default function EliteAISection() {
         </div>
 
         <div className="elite-new-workflow-section">
-          <h2>The AI Call Journey</h2>
+          <h2>The Screening Journey</h2>
           <div className="elite-new-workflow">
             <div className="elite-new-step">
               <div className="elite-new-step-number">01</div>
@@ -391,8 +391,8 @@ export default function EliteAISection() {
             <div className="elite-new-step">
               <div className="elite-new-step-number">03</div>
               <div className="elite-new-step-icon">📞</div>
-              <h3>AI Applicant Call</h3>
-              <p>AI contacts applicants instantly.</p>
+              <h3>automation Applicant Call</h3>
+              <p>automation contacts applicants instantly.</p>
             </div>
             <div className="elite-new-step">
               <div className="elite-new-step-number">04</div>
@@ -423,12 +423,12 @@ export default function EliteAISection() {
 
         <div className="elite-new-cards">
           <div className="elite-new-card">
-            <h3>AI Volume Hiring</h3>
+            <h3>Volume Hiring</h3>
             <p>
-              AI manages high-volume applications, applicant calls, qualification
+              automation manages high-volume applications, applicant calls, qualification
               scoring and CRM automation at scale.
             </p>
-            <a href="/ai-volume-hiring">Start AI Call Journey →</a>
+            <a href="/ai-volume-hiring">Start Screening Journey →</a>
           </div>
           <div className="elite-new-card">
             <h3>Temporary Staff</h3>
@@ -455,7 +455,7 @@ export default function EliteAISection() {
           </div>
           <div className="elite-new-benefit">
             <h4>Improve Quality</h4>
-            <p>Structured AI conversations identify stronger applicants faster.</p>
+            <p>Structured automation conversations identify stronger applicants faster.</p>
           </div>
           <div className="elite-new-benefit">
             <h4>Reduce Costs</h4>
@@ -463,7 +463,7 @@ export default function EliteAISection() {
           </div>
           <div className="elite-new-benefit">
             <h4>Human Control</h4>
-            <p>AI handles automation while consultants make final decisions.</p>
+            <p>automation handles automation while consultants make final decisions.</p>
           </div>
         </div>
 
@@ -478,7 +478,7 @@ export default function EliteAISection() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800 lg:left-auto lg:right-10 lg:top-1/2 lg:-translate-y-1/2 lg:translate-x-0 lg:max-w-[45%] lg:h-auto">
           <DialogHeader className="sr-only">
-            <DialogTitle>AI Screening Call Demo</DialogTitle>
+            <DialogTitle>Automated Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

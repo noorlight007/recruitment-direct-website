@@ -13,10 +13,10 @@ export default function CommercialSectorPageClient() {
         <section className="rd-page">
           <div className="rd-container">
             <div className="rd-hero">
-              <span className="rd-tag">Office Recruitment & AI Call Automation</span>
+              <span className="rd-tag">Office Recruitment & Screening Call Automation</span>
               <h1 className="rd-title">Office and Commercial Recruitment Across the UK</h1>
               <p className="rd-subtitle">
-                Flexible hiring solutions powered by AI call automation and recruitment support.
+                Flexible hiring solutions powered by automation call automation and recruitment support.
               </p>
             </div>
 
@@ -28,14 +28,14 @@ export default function CommercialSectorPageClient() {
                   answering repetitive questions, and booking and managing appointments.
                 </p>
                 <p>
-                  AI Call Automation removes this workload entirely, allowing your team to focus on higher-value activity.
+                  Screening Call Automation removes this workload entirely, allowing your team to focus on higher-value activity.
                 </p>
               </div>
 
               <div className="rd-card">
-                <h2>AI Call & Hiring Automation</h2>
+                <h2>Screening Call & Hiring Automation</h2>
                 <p>
-                  Recruitment Direct provides AI-powered call automation designed to manage high-volume office recruitment and enquiries.
+                  Recruitment Direct provides technology-supported call automation designed to manage high-volume office recruitment and enquiries.
                 </p>
                 <ul className="rd-feature-list">
                   <li>Call every applicant instantly</li>
@@ -53,9 +53,9 @@ export default function CommercialSectorPageClient() {
 
             <div className="rd-grid">
               <div className="rd-card">
-                <h2>AI Call + Automation</h2>
+                <h2>Screening Call + Automation</h2>
                 <p>
-                  Use AI to manage your entire applicant pipeline.
+                  Use automation to manage your entire applicant pipeline.
                 </p>
                 <ul className="rd-feature-list">
                   <li>All applicants are contacted and screened automatically</li>
@@ -73,7 +73,7 @@ export default function CommercialSectorPageClient() {
                   If you do not want to manage applicants internally, Recruitment Direct can provide recruitment support as required.
                 </p>
                 <ul className="rd-feature-list">
-                  <li>AI processes all applicants</li>
+                  <li>automation processes all applicants</li>
                   <li>Recruitment Direct reviews and shortlists candidates when requested</li>
                   <li>CVs and qualified applicants are submitted for interview</li>
                 </ul>
@@ -117,12 +117,12 @@ export default function CommercialSectorPageClient() {
                 We support businesses across Glasgow, Edinburgh, Falkirk, Stirling, Livingston, Cumbernauld, Aberdeen, Dundee, and throughout Scotland and the UK.
               </p>
               <p>
-                Whether you require AI-driven hiring automation or full recruitment support, Recruitment Direct provides scalable and flexible solutions.
+                Whether you require technology-supported hiring automation or full recruitment support, Recruitment Direct provides scalable and flexible solutions.
               </p>
 
               <div className="rd-button-wrap">
                 <a href="/contact" className="btn btn-primary">
-                  Reduce recruitment costs with AI Call Automation and activate recruitment support only when required
+                  Reduce recruitment costs with Screening Call Automation and activate recruitment support only when required
                 </a>
               </div>
             </div>

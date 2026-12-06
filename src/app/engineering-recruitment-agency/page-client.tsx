@@ -89,7 +89,7 @@ export default function EngineeringAgencyPage() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
@@ -416,7 +416,7 @@ export default function EngineeringAgencyPage() {
 
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
                 {[
-                  { num: "01", desc: "Submit your vacancy online using AI Hire Now or contact our recruitment team." },
+                  { num: "01", desc: "Submit your vacancy online using Hire Now or contact our recruitment team." },
                   { num: "02", desc: "We review your vacancy, technical requirements, qualifications, experience and timescales." },
                   { num: "03", desc: "Suitable engineering professionals are identified from our talent network and active recruitment campaigns." },
                   { num: "04", desc: "Candidates are screened and assessed against your recruitment requirements before being shortlisted." },
@@ -443,7 +443,7 @@ export default function EngineeringAgencyPage() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" data-employer-contact="web" className={blueButtonClass}>
                   Request Quote
@@ -505,7 +505,7 @@ export default function EngineeringAgencyPage() {
               <Wrench className="text-[#F7D774] w-10 h-10 mb-4 animate-pulse" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. AI screens our database to match qualified engineering specialists in minutes.
+                Submit staffing requests 24/7. automation screens our database to match qualified engineering specialists in minutes.
               </p>
               <div className="flex justify-center">
                 <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

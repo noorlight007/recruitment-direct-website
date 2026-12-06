@@ -221,7 +221,7 @@ export default async function LocationPage({ params }: Params) {
           <section className="closing-cta">
             <h2>Need Staff in {loc.name}?</h2>
             <p>
-              Share the role, site and start date. We’ll discuss availability and rates for your assignment.
+              Share the role, site and start date. We’ll discuss availability and rates.
             </p>
             <div className="cta-row">
               <Link href={hireHref} data-employer-contact="web" className="btn-primary">Find Staff</Link>

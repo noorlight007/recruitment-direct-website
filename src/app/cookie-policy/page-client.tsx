@@ -159,14 +159,14 @@ export default function CookiePolicyPage() {
             </div>
           </section>
 
-          {/* 4. AI and Automated Technologies */}
+          {/* 4. Technology and Automated Technologies */}
           <section className="cp-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              4. AI and Automated Technologies
+              4. Technology and Automated Technologies
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies in connection with its recruitment services, website functionality and communication systems.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, in connection with its recruitment services, website functionality and communication systems.
               </p>
               <p>
                 Cookies and similar technologies may be used to:
@@ -175,7 +175,7 @@ export default function CookiePolicyPage() {
                 {[
                   "Improve website performance and user experience.",
                   "Analyse visitor interactions with website content.",
-                  "Support AI-assisted communication tools.",
+                  "Support technology-assisted communication tools.",
                   "Improve recruitment service delivery.",
                   "Monitor website usage patterns and engagement.",
                   "Assist in fraud prevention, security and system optimisation."
@@ -190,7 +190,7 @@ export default function CookiePolicyPage() {
                 Any personal data collected through such technologies will be processed in accordance with our Privacy Policy.
               </p>
               <p>
-                AI technologies are used to support business operations and do not replace appropriate human oversight where required.
+                We use automated tools to support business operations and do not replace appropriate human oversight where required.
               </p>
             </div>
           </section>

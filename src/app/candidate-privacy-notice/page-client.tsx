@@ -108,7 +108,7 @@ export default function CandidatePrivacyNoticePage() {
                   "right to work and identification documents",
                   "National Insurance number, payroll and bank details (for workers we pay)",
                   "references and interview notes",
-                  "answers given during AI screening calls",
+                  "answers given during automated screening calls",
                   "documents you send by WhatsApp, SMS upload link or email",
                   "correspondence with us",
                 ]}
@@ -133,12 +133,12 @@ export default function CandidatePrivacyNoticePage() {
             </div>
           </section>
 
-          {/* 5. AI-assisted recruitment */}
+          {/* 5. technology-assisted recruitment */}
           <section className="cpn-section">
-            <h2 className={H2}>5. AI-assisted recruitment</h2>
+            <h2 className={H2}>5. technology-assisted recruitment</h2>
             <div className={BODY}>
               <p>
-                <strong className="font-semibold text-gray-900">AI telephone screening:</strong> after you apply, you may receive an automated AI telephone call. The call asks yes/no questions taken from the job advert, starting with right to work. Calls are not recorded, and your answers are saved to your candidate record. If an answer shows a requirement of the role is not met, a consultant checks the outcome before your application is closed. If we cannot reach you after three attempts within 24 hours, your record is marked &ldquo;AI Call &ndash; No Reply&rdquo; and you remain eligible for future vacancies.
+                <strong className="font-semibold text-gray-900">Automated telephone screening:</strong> after you apply, you may receive an automated screening call. The call asks yes/no questions taken from the job advert, starting with right to work. Calls are not recorded, and your answers are saved to your candidate record. If an answer shows a requirement of the role is not met, a consultant checks the outcome before your application is closed. If we cannot reach you after three attempts within 24 hours, your record is marked &ldquo;Screening Call &ndash; No Reply&rdquo; and you remain eligible for future vacancies.
               </p>
               <p>
                 <strong className="font-semibold text-gray-900">Automated matching:</strong> our applicant tracking system (ATS) matches your skills, qualifications and availability to vacancies. A consultant reviews every candidate before anyone is submitted to a client.
@@ -147,10 +147,10 @@ export default function CandidatePrivacyNoticePage() {
                 <strong className="font-semibold text-gray-900">Document requests:</strong> if you pre-qualify, we will ask you by WhatsApp to reply with photos or files of your ID and qualifications, or send you a secure SMS upload link. If you do not reply, we will email you the upload form. Documents are saved to your candidate record.
               </p>
               <p>
-                <strong className="font-semibold text-gray-900">AI provider:</strong> the AI call and messaging automation are provided by a specialist AI provider acting as our data processor. Your data is not used to train AI models.
+                <strong className="font-semibold text-gray-900">Automated screening provider:</strong> the automated screening call and messaging are provided by a specialist automated screening provider acting as our data processor. Your data is not used to train machine learning models.
               </p>
               <p>
-                <strong className="font-semibold text-gray-900">Your choices:</strong> you can ask for a consultant call instead of the AI call, or for a human review of any screening outcome, by emailing{" "}
+                <strong className="font-semibold text-gray-900">Your choices:</strong> you can request a consultant call in place of automated screening or ask a person to review any screening outcome, by emailing{" "}
                 <a href="mailto:accounts@rd1.co.uk" className={LINK}>
                   accounts@rd1.co.uk
                 </a>{" "}
@@ -163,11 +163,11 @@ export default function CandidatePrivacyNoticePage() {
               <p>
                 A Data Protection Impact Assessment has been completed for these tools. More detail is in our{" "}
                 <Link href="/ai-automated-decision-making-policy" className={LINK}>
-                  AI &amp; Automated Decision-Making Policy
+                  Automated Decision-Making Policy
                 </Link>{" "}
                 and{" "}
                 <Link href="/ai-screening-call-statement" className={LINK}>
-                  AI Screening Call Statement
+                  Automated Screening Call Statement
                 </Link>
                 .
               </p>
@@ -205,7 +205,7 @@ export default function CandidatePrivacyNoticePage() {
               <Bullets
                 items={[
                   "clients, when we put you forward for a role",
-                  "our technology providers, including our ATS and AI provider, acting as data processors",
+                  "our technology providers, including our ATS and Automated screening provider, acting as data processors",
                   "HMRC, regulators and law enforcement where required by law",
                   "professional advisers",
                 ]}

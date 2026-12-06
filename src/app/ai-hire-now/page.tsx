@@ -3,7 +3,7 @@ import PageClient from "./page-client";
 
 export const metadata: Metadata = {
   title: "Hire Staff | Employer Recruitment Enquiries | RD1",
-  description: "Request temporary, contract or permanent staff for your business. Tell Recruitment Direct UK your staffing requirements and connect with our recruitment team.",
+  description: "Request temporary, contract or permanent staff. Share the role, location and start date with RD1 and a consultant will discuss availability.",
   alternates: {
     canonical: "https://rd1.co.uk/ai-hire-now",
   },

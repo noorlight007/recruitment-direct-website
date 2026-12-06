@@ -50,7 +50,7 @@ export const facilitiesManagement: SectorPageData = {
 
   title: 'Facilities Management Recruitment Agency | FM Staff UK',
   metaDescription:
-    'Hire hard and soft FM staff across the UK. Request maintenance engineers, cleaners, caretakers and facilities managers for shift cover or contract mobilisation.',
+    'Hire maintenance engineers, cleaners, caretakers and facilities managers across the UK. Arrange shift cover or mobilise a contract team.',
   h1: 'Facilities Management Recruitment Agency',
 
   intro: [

@@ -91,7 +91,7 @@ export default function PrivacyPolicyPage() {
                   "IP addresses and cookie data",
                   "Communications and correspondence",
                   "Information submitted through online forms",
-                  "Information collected through AI-assisted recruitment and communication systems"
+                  "Information collected through technology-assisted recruitment and communication systems"
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-center gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0" />
@@ -121,7 +121,7 @@ export default function PrivacyPolicyPage() {
                   "Communicate with clients and applicants",
                   "Improve our services",
                   "Meet legal and regulatory obligations",
-                  "Operate AI-assisted recruitment and communication systems",
+                  "Operate technology-assisted recruitment and communication systems",
                   "Analyse recruitment data and workforce trends"
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-center gap-3 text-gray-800">
@@ -133,14 +133,14 @@ export default function PrivacyPolicyPage() {
             </div>
           </section>
 
-          {/* 4. AI and Automated Processing */}
+          {/* 4. Technology and Automated Processing */}
           <section className="pp-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              4. AI and Automated Processing
+              4. Technology and Automated Processing
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support recruitment, compliance, communication and business operations.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support recruitment, compliance, communication and business operations.
               </p>
               <p>
                 These technologies may be used to:
@@ -161,7 +161,7 @@ export default function PrivacyPolicyPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                AI technologies are used to support recruitment activities and operational efficiency. Final recruitment decisions remain subject to appropriate human review and oversight.
+                We use automated tools to support recruitment activities and operational efficiency. Final recruitment decisions remain subject to appropriate human review and oversight.
               </p>
               <p>
                 Where automated processing is used, Recruitment Direct UK Limited will take reasonable steps to ensure accuracy, fairness, transparency and compliance with applicable data protection legislation.

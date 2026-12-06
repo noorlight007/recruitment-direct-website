@@ -7,24 +7,24 @@ import Link from "next/link";
 const DPIA_APPROVAL_DATE = "4 November 2026";
 
 export const metadata: Metadata = {
-  title: "AI & Automated Decision-Making Policy | RDUK",
+  title: "Automated Decision-Making Policy | RDUK",
   description:
-    "How Recruitment Direct UK Ltd uses AI-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on AI in recruitment.",
+    "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
   alternates: {
     canonical: "https://rd1.co.uk/ai-automated-decision-making-policy",
   },
   openGraph: {
-    title: "AI & Automated Decision-Making Policy | RDUK",
+    title: "Automated Decision-Making Policy | RDUK",
     description:
-      "How Recruitment Direct UK Ltd uses AI-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on AI in recruitment.",
+      "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
     url: "https://rd1.co.uk/ai-automated-decision-making-policy",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & Automated Decision-Making Policy | RDUK",
-    description: "How Recruitment Direct UK Ltd uses AI-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on AI in recruitment.",
+    title: "Automated Decision-Making Policy | RDUK",
+    description: "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
   },
 };
 
@@ -48,7 +48,7 @@ function Bullets({ items }: { items: ReactNode[] }) {
 export default function AIAutomatedDecisionMakingPolicyPage() {
   return (
     <PolicyDocument
-      title="AI & Automated Decision-Making Policy"
+      title="Automated Decision-Making Policy"
       version="1.1"
       effectiveDate="4 November 2026"
       reviewDate="November 2027"
@@ -58,44 +58,44 @@ export default function AIAutomatedDecisionMakingPolicyPage() {
         <h2 className={H2}>1. Purpose</h2>
         <div className={BODY}>
           <p>
-            This policy explains how Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) uses artificial intelligence (AI) and automated tools in recruitment, and the safeguards in place for candidates. It is written in line with UK GDPR, the Data Protection Act 2018, the Equality Act 2010 and ICO guidance.
+            This policy explains how Recruitment Direct UK Limited (&ldquo;RDUK&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) uses automated decision-support technology and automated tools in recruitment, and the safeguards in place for candidates. It is written in line with UK GDPR, the Data Protection Act 2018, the Equality Act 2010 and ICO guidance.
           </p>
         </div>
       </section>
 
-      {/* 2. How we use AI */}
+      {/* 2. How we use automated tools */}
       <section className="policy-section">
-        <h2 className={H2}>2. How we use AI</h2>
+        <h2 className={H2}>2. How we use automated tools</h2>
         <div className={BODY}>
           <p>
-            We use AI-assisted tools to support early-stage recruitment alongside our consultants&apos; judgement. These tools are used for:
+            We use technology-assisted tools to support early-stage recruitment alongside our consultants&apos; judgement. These tools are used for:
           </p>
           <Bullets
             items={[
-              "AI telephone screening calls with applicants",
+              "Automated telephone screening calls with applicants",
               "automated matching of candidates to vacancies in our applicant tracking system (ATS)",
               "WhatsApp, SMS and email messages requesting documents from pre-qualified applicants",
               "updating candidate records in our ATS",
             ]}
           />
           <p className="mt-4">
-            AI output informs, but does not replace, a consultant&apos;s judgement.
+            Automated output informs, but does not replace, a consultant&apos;s judgement.
           </p>
         </div>
       </section>
 
-      {/* 3. AI telephone screening call */}
+      {/* 3. Automated telephone screening call */}
       <section className="policy-section">
-        <h2 className={H2}>3. AI telephone screening call</h2>
+        <h2 className={H2}>3. Automated telephone screening call</h2>
         <div className={BODY}>
           <p>
-            After applying, an applicant may receive an automated AI telephone call. The call asks yes/no questions taken from the job advert, starting with right to work. Calls are not recorded and answers are saved to the candidate&apos;s ATS record.
+            After applying, an applicant may receive an automated screening call. The call asks yes/no questions taken from the job advert, starting with right to work. Calls are not recorded and answers are saved to the candidate&apos;s ATS record.
           </p>
           <p>
             If an applicant answers &ldquo;no&rdquo; to a requirement of the role, the call ends and the outcome is marked Unsuccessful. A consultant checks every Unsuccessful outcome before the application is closed.
           </p>
           <p>
-            Applicants who do not answer after three call attempts within 24 hours are marked &ldquo;AI Call &ndash; No Reply&rdquo;. This records that the applicant was not contacted, not that they were unsuccessful, and they remain eligible for future vacancies.
+            Applicants who do not answer after three call attempts within 24 hours are marked &ldquo;Screening Call &ndash; No Reply&rdquo;. This records that the applicant was not contacted, not that they were unsuccessful, and they remain eligible for future vacancies.
           </p>
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function AIAutomatedDecisionMakingPolicyPage() {
         <h2 className={H2}>5. No solely automated decisions</h2>
         <div className={BODY}>
           <p>
-            No candidate is rejected from, or offered, a role on the basis of AI output alone. Every Unsuccessful screening outcome is checked by a consultant, and every candidate is reviewed by a consultant before submission to a client. Decisions with legal or similarly significant effects are made by a person.
+            No candidate is rejected from, or offered, a role on the basis of Automated output alone. Every Unsuccessful screening outcome is checked by a consultant, and every candidate is reviewed by a consultant before submission to a client. Decisions with legal or similarly significant effects are made by a person.
           </p>
         </div>
       </section>
@@ -128,17 +128,17 @@ export default function AIAutomatedDecisionMakingPolicyPage() {
         <h2 className={H2}>6. Data Protection Impact Assessment</h2>
         <div className={BODY}>
           <p>
-            RDUK has completed a Data Protection Impact Assessment (DPIA) covering the AI telephone screening call, automated matching in our ATS and WhatsApp/SMS document requests. It records the personal data processed, the lawful basis, the risks to candidates and the controls applied. It was approved by the Directors on {DPIA_APPROVAL_DATE} and is reviewed annually and before any change to these tools. A copy is available to clients and public sector buyers on request.
+            RDUK has completed a Data Protection Impact Assessment (DPIA) covering the Automated telephone screening call, automated matching in our ATS and WhatsApp/SMS document requests. It records the personal data processed, the lawful basis, the risks to candidates and the controls applied. It was approved by the Directors on {DPIA_APPROVAL_DATE} and is reviewed annually and before any change to these tools. A copy is available to clients and public sector buyers on request.
           </p>
         </div>
       </section>
 
-      {/* 7. AI provider and data */}
+      {/* 7. Automated screening provider and data */}
       <section className="policy-section">
-        <h2 className={H2}>7. AI provider and data</h2>
+        <h2 className={H2}>7. Automated screening provider and data</h2>
         <div className={BODY}>
           <p>
-            The AI telephone screening call and messaging automation are provided by a specialist AI provider, acting as RDUK&apos;s data processor under a Data Processing Agreement. RDUK remains the data controller.
+            The Automated telephone screening call and messaging automation are provided by a specialist automated screening provider, acting as RDUK&apos;s data processor under a Data Processing Agreement. RDUK remains the data controller.
           </p>
           <Bullets
             items={[
@@ -155,12 +155,12 @@ export default function AIAutomatedDecisionMakingPolicyPage() {
                 <strong className="font-semibold text-gray-900">Protection:</strong> data is encrypted in transit and at rest, with role-based access, restricted administrative privileges, monitoring and audit logs. Any breach is notified to RDUK without undue delay.
               </>,
               <>
-                <strong className="font-semibold text-gray-900">AI training:</strong> candidate information, call responses and uploaded documents are not used to train or fine-tune AI models.
+                <strong className="font-semibold text-gray-900">Model training:</strong> candidate information, call responses and uploaded documents are not used to train or fine-tune machine learning models.
               </>,
             ]}
           />
           <p className="mt-4">
-            AI-processed personal data is governed by RDUK&apos;s{" "}
+            Personal data processed through automated tools is governed by RDUK&apos;s{" "}
             <Link href="/privacy-policy" className={LINK}>
               Privacy Policy
             </Link>
@@ -182,7 +182,7 @@ export default function AIAutomatedDecisionMakingPolicyPage() {
         <h2 className={H2}>8. Fairness</h2>
         <div className={BODY}>
           <p>
-            AI tools apply the same questions and criteria to every candidate for a role. We monitor outcomes for bias against protected characteristics under the Equality Act 2010, and will adjust or stop using any tool found to produce discriminatory outcomes.
+            Automated tools apply the same questions and criteria to every candidate for a role. We monitor outcomes for bias against protected characteristics under the Equality Act 2010, and will adjust or stop using any tool found to produce discriminatory outcomes.
           </p>
         </div>
       </section>
@@ -192,13 +192,13 @@ export default function AIAutomatedDecisionMakingPolicyPage() {
         <h2 className={H2}>9. Transparency and candidate rights</h2>
         <div className={BODY}>
           <p>
-            Candidates are told when AI forms part of screening, what it is used for and how to request a review. Candidates may:
+            Applicants are told when automated tools are used in screening, how they are used and how to request a review. Applicants may:
           </p>
           <Bullets
             items={[
-              "ask for a consultant call instead of the AI call",
+              "request a consultant call in place of automated screening",
               "ask for a human review of any screening outcome",
-              "ask what role AI played in their application",
+              "ask how automated tools were used in their application",
               "object to automated processing",
             ]}
           />
@@ -221,7 +221,7 @@ export default function AIAutomatedDecisionMakingPolicyPage() {
         <h2 className={H2}>10. Responsibility and review</h2>
         <div className={BODY}>
           <p>
-            The Directors approve AI tools before use, monitor them for fairness and accuracy, and review this policy annually or when tools or guidance change.
+            The Directors approve Automated tools before use, monitor them for fairness and accuracy, and review this policy annually or when tools or guidance change.
           </p>
         </div>
       </section>

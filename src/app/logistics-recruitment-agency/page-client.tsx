@@ -46,12 +46,12 @@ export default function LogisticsSectorPageClient() {
       answer: "Yes. We provide permanent recruitment solutions for civil engineering firms, housebuilders, and logistics operators, sourcing qualified drivers for permanent roles."
     },
     {
-      question: "How does AI Hire Now work?",
-      answer: "Submit your driver requirements online 24/7. AI searches our database before a dedicated recruitment consultant reviews the vacancy details and contacts you to discuss candidate matches."
+      question: "How does Hire Now work?",
+      answer: "Submit your driver requirements online 24/7. automation searches our database before a dedicated recruitment consultant reviews the vacancy details and contacts you to discuss candidate matches."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has delivered reliable, compliant staffing. We combine AI-driven search with comprehensive human verification to supply skilled, verified drivers when you need them."
+      answer: "Since 2006, Recruitment Direct UK Ltd has delivered reliable, compliant staffing. We combine technology-supported search with comprehensive human verification to supply skilled, verified drivers when you need them."
     }
   ];
 
@@ -85,12 +85,12 @@ export default function LogisticsSectorPageClient() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you require temporary cover for site work or permanent team members, we combine logistics recruitment expertise with AI-powered database searches to identify suitable candidates quickly, with every shortlisted applicant reviewed and human verified by a Recruitment Direct consultant before submission.
+                Whether you require temporary cover for site work or permanent team members, we combine logistics recruitment expertise with technology-supported database searches to identify suitable candidates quickly, with every shortlisted applicant reviewed and human verified by a Recruitment Direct consultant before submission.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -129,7 +129,7 @@ export default function LogisticsSectorPageClient() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                We understand that compliance and speed are critical in logistics. Our AI recruitment technology monitors candidate availability 24/7, enabling our experienced consultants to present verified, compliant drivers to cover shift vacancies quickly.
+                We understand that compliance and speed are critical in logistics. Our automation recruitment technology monitors candidate availability 24/7, enabling our experienced consultants to present verified, compliant drivers to cover shift vacancies quickly.
               </p>
             </section>
 
@@ -172,7 +172,7 @@ export default function LogisticsSectorPageClient() {
               </h2>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-6">
-                We design our services around the requirements of modern construction and logistics projects. We combine rigorous human checks with AI database search to ensure site standards are consistently maintained.
+                We design our services around the requirements of modern construction and logistics projects. We combine rigorous human checks with automation database search to ensure site standards are consistently maintained.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -189,8 +189,8 @@ export default function LogisticsSectorPageClient() {
                   <p className="text-slate-600 text-sm leading-relaxed">Connecting contractors with qualified permanent drivers, from tipper operators to logistics and transport management professionals.</p>
                 </div>
                 <div className="p-5 bg-white border border-slate-100 rounded-xl shadow-sm">
-                  <h3 className="text-black font-bold text-base mb-1.5">AI-Powered Sourcing</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">AI screens availability and matches candidate qualifications to site requirements, before a consultant reviews and verifies each selection.</p>
+                  <h3 className="text-black font-bold text-base mb-1.5">Technology-Assisted Sourcing</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed">automation screens availability and matches candidate qualifications to site requirements, before a consultant reviews and verifies each selection.</p>
                 </div>
               </div>
             </section>
@@ -292,7 +292,7 @@ export default function LogisticsSectorPageClient() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -357,7 +357,7 @@ export default function LogisticsSectorPageClient() {
               <Truck className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Drivers?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. AI screens our database to match qualified construction drivers in minutes.
+                Submit staffing requests 24/7. automation screens our database to match qualified construction drivers in minutes.
               </p>
               <div className="flex justify-center">
                 <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

@@ -98,11 +98,11 @@ export default function SectorPage({ data }: { data: SectorPageData }) {
                 through the 24/7 request form.
               </li>
               <li>
-                <strong>AI candidate search</strong> — matched against our database
+                <strong>automation candidate search</strong> — matched against our database
                 by role, tickets, location and availability.
               </li>
               <li>
-                <strong>AI applicant call</strong> — candidates screened on right to
+                <strong>automation applicant call</strong> — candidates screened on right to
                 work, qualifications and availability, day or night.
               </li>
               <li>

@@ -110,7 +110,7 @@ export default function FloatingElements() {
     const ONE_HOUR = 60 * 60 * 1000;
 
     let loadedMessages: ChatMessage[] = [
-      { role: "assistant", content: "Hi, I’m Steve, AI assistant for Recruitment Direct. How can I help you get staff today, or are you searching for a job?" }
+      { role: "assistant", content: "Hi, I’m Steve, RD1’s virtual assistant. Do you need staff or want to view live jobs?" }
     ];
 
     if (sessionStartStr && cachedMessagesStr) {
@@ -148,7 +148,7 @@ export default function FloatingElements() {
           localStorage.removeItem("rduk_chat_messages");
           localStorage.removeItem("rduk_chat_session_start");
           setMessages([
-            { role: "assistant", content: "Hi, I’m Steve, AI assistant for Recruitment Direct. How can I help you get staff today, or are you searching for a job?" }
+            { role: "assistant", content: "Hi, I’m Steve, RD1’s virtual assistant. Do you need staff or want to view live jobs?" }
           ]);
         } else {
           try {
@@ -229,7 +229,7 @@ export default function FloatingElements() {
 
   return (
     <>
-      {/* AI Steve Chatbot */}
+      {/* Steve Chatbot */}
       <div className="fixed bottom-24 right-6 z-50">
         <AnimatePresence>
           {chatOpen && (
@@ -242,7 +242,7 @@ export default function FloatingElements() {
             >
               <div className="bg-navy p-4 flex items-center justify-between">
                 <div>
-                  <h4 className="font-heading font-semibold text-navy-foreground text-sm">AI Steve</h4>
+                  <h4 className="font-heading font-semibold text-navy-foreground text-sm">Steve</h4>
                   <p className="text-navy-foreground/60 text-xs">Recruitment Specialist</p>
                 </div>
                 <button onClick={() => setChatOpen(false)} className="text-navy-foreground/60 hover:text-navy-foreground">
@@ -275,10 +275,10 @@ export default function FloatingElements() {
                             Find Staff (Get a Quote)
                           </button>
                           <button
-                            onClick={() => handleSendMessage("How does AI Hire Now work?")}
+                            onClick={() => handleSendMessage("How does Hire Now work?")}
                             className="text-left text-xs bg-white border border-primary/20 hover:border-primary hover:bg-primary/5 text-primary py-1.5 px-3 rounded-lg transition-all shadow-sm cursor-pointer w-[90%]"
                           >
-                            AI Hire Now (Order 24/7)
+                            Hire Now (Order 24/7)
                           </button>
                           <button
                             onClick={() => handleSendMessage("Search Jobs")}

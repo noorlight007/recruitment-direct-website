@@ -23,13 +23,13 @@ const fadeUp = {
 
 const aiFeatures = [
   {
-    title: "AI Hire Now Orders",
+    title: "Hire Now Orders",
     description: "Submit volume staffing needs instantly. Our automated sourcing engine maps candidate requirements and kickstarts outreach in seconds.",
     link: "/ai-hire-now",
     icon: Cpu,
   },
   {
-    title: "Ask AI Steve Widget",
+    title: "Ask Steve Widget",
     description: "An interactive, intelligent chat assistant built on our proprietary database to answer candidate questions and screen applications in real time.",
     link: "#",
     icon: Bot,
@@ -39,13 +39,13 @@ const aiFeatures = [
 
 const statements = [
   {
-    title: "AI Transparency Statement",
+    title: "Screening Transparency Statement",
     description: "Learn about our framework parameters, data security policies, and how we handle automated communication.",
     link: "/ai-transparency-statement",
   },
   {
     title: "Human-in-the-Loop Policy",
-    description: "Every AI-screened candidate is verified by a human recruitment consultant before submission to clients.",
+    description: "A consultant personally checks each Applicant before putting them forward.",
     link: "/human-review-statement",
   },
   {
@@ -78,7 +78,7 @@ export default function AIRecruitmentPageClient() {
           >
             <Sparkles className="w-4 h-4 text-[#D4AF37]" />
             <span className="text-sm font-semibold text-primary">
-              AI-Powered Sourcing &amp; Screening
+              Technology-Assisted Sourcing &amp; Screening
             </span>
           </motion.div>
 
@@ -87,7 +87,7 @@ export default function AIRecruitmentPageClient() {
             transition={{ delay: 0.05 }}
             className="font-sans font-heading font-semibold text-foreground tracking-[-0.3px] text-white leading-[1.2] mb-6"
           >
-            24/7 AI Recruitment Technology
+            24/7 Screening Technology Technology
           </motion.h1>
 
           <motion.p
@@ -95,7 +95,7 @@ export default function AIRecruitmentPageClient() {
             transition={{ delay: 0.1 }}
             className="text-white/60 text-lg md:text-xl max-w-2xl mx-auto mb-8"
           >
-            Integrating conversational AI assistants, automated voice screeners, and machine learning models to accelerate UK workforce supply.
+            Integrating conversational automation assistants, automated voice screeners, and machine learning models to accelerate UK workforce supply.
           </motion.p>
         </div>
       </section>
@@ -128,7 +128,7 @@ export default function AIRecruitmentPageClient() {
                     onClick={triggerAiSteve}
                     className="inline-flex items-center text-sm font-semibold text-[#D4AF37] hover:text-white transition-colors cursor-pointer text-left"
                   >
-                    Open AI Steve Chat &rarr;
+                    Open Steve Chat &rarr;
                   </button>
                 ) : (
                   <Link
@@ -150,7 +150,7 @@ export default function AIRecruitmentPageClient() {
           <motion.div {...fadeUp} className="text-center mb-12">
             <h2 className="text-3xl font-bold text-white mb-4">Ethics &amp; Policy Compliance</h2>
             <p className="text-white/60 max-w-2xl mx-auto">
-              Our AI implementations align with global ethical standards, GDPR principles, and robust security protocols.
+              Our automation implementations align with global ethical standards, GDPR principles, and robust security protocols.
             </p>
           </motion.div>
 

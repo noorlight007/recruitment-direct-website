@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import SectorsPageClient from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Specialist Recruitment for UK Employers | RD1",
+  title: "Specialist Staffing Across the UK | RD1",
   description:
-    "Find specialist recruitment for construction trades, engineering, facilities management, healthcare, education, technology and other UK employers.",
+    "Hire skilled trades, engineers, facilities teams, healthcare staff, educators and technology specialists across the UK.",
   alternates: {
     canonical: "https://rd1.co.uk/sectors",
   },
   openGraph: {
-    title: "Specialist Recruitment for UK Employers | RD1",
+    title: "Specialist Staffing Across the UK | RD1",
     description:
-      "Find specialist recruitment for construction trades, engineering, facilities management, healthcare, education, technology and other UK employers.",
+      "Hire skilled trades, engineers, facilities teams, healthcare staff, educators and technology specialists across the UK.",
     url: "https://rd1.co.uk/sectors",
     siteName: "Recruitment Direct UK",
     type: "website",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Specialist Recruitment for UK Employers | RD1",
+    title: "Specialist Staffing Across the UK | RD1",
     description:
-      "Find specialist recruitment for construction trades, engineering, facilities management, healthcare, education, technology and other UK employers.",
+      "Hire skilled trades, engineers, facilities teams, healthcare staff, educators and technology specialists across the UK.",
     images: ["https://rd1.co.uk/images/og-image.png"],
   },
 };

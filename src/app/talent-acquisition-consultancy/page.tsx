@@ -7,7 +7,7 @@ import FloatingElements from "@/components/FloatingElements";
 export const metadata: Metadata = {
   title: "Talent Acquisition Consultancy UK | Recruitment Direct UK",
   description:
-    "Flexible talent acquisition consultancy from Recruitment Direct UK. Hourly, half day and full day engagements for sourcing, screening and benchmarking.",
+    "Flexible talent acquisition consultancy from Recruitment Direct UK. Book hourly, half-day or full-day support with sourcing, screening and benchmarking.",
   alternates: {
     canonical: "https://rd1.co.uk/talent-acquisition-consultancy",
   },
@@ -485,7 +485,7 @@ export default function TalentAcquisitionConsultancyPage() {
             </Link>{" "}
             &middot;{" "}
             <Link href="/ai-recruitment" className="text-[#121212] hover:text-[#c89528]">
-              AI Recruitment
+              Screening Technology
             </Link>{" "}
             &middot;{" "}
             <Link href="/sectors" className="text-[#121212] hover:text-[#c89528]">

@@ -3,8 +3,8 @@ import Index from "./page-client";
 import HomeSeoSection, { HOME_FAQS } from "@/components/HomeSeoSection";
 
 export const metadata: Metadata = {
-  title: "Recruitment & Staffing Agency Scotland & UK | RD1",
-  description: "Hire temporary, contract and permanent staff across Scotland and the UK. Recruitment, talent acquisition, labour hire and skilled trades staffing since 2006.",
+  title: "UK Staffing Agency | Temporary, Contract & Permanent | RD1",
+  description: "Established in 2006, RD1 supplies temporary staff, skilled trades and permanent hires across the UK. Our consultants check each Applicant.",
   robots: {
     index: true,
     follow: true,
@@ -13,8 +13,8 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk",
   },
   openGraph: {
-    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
-    description: "Hire temporary, contract and permanent staff across Scotland and the UK. Recruitment, talent acquisition, labour hire and skilled trades staffing since 2006.",
+    title: "UK Staffing Agency | Temporary, Contract & Permanent | RD1",
+    description: "Established in 2006, RD1 supplies temporary staff, skilled trades and permanent hires across the UK. Our consultants check each Applicant.",
     url: "https://rd1.co.uk/",
     siteName: "Recruitment Direct UK",
     type: "website",
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
-    description: "Hire temporary, contract and permanent staff across Scotland and the UK. Recruitment, talent acquisition, labour hire and skilled trades staffing since 2006.",
+    title: "UK Staffing Agency | Temporary, Contract & Permanent | RD1",
+    description: "Established in 2006, RD1 supplies temporary staff, skilled trades and permanent hires across the UK. Our consultants check each Applicant.",
     images: ["https://rd1.co.uk/images/og-image.png"],
   },
 };

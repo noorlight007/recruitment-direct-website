@@ -3,7 +3,7 @@ import PageClient from "./page-client";
 
 export const metadata: Metadata = {
   title: "Submit Staff Enquiry | RDUK",
-  description: "Submit a general recruitment enquiry to request staff for your company.",
+  description: "Tell RD1 which roles your company needs to fill.",
   alternates: {
     canonical: "https://rd1.co.uk/place-enquiry",
   },

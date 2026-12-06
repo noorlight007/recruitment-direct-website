@@ -235,9 +235,9 @@ export default function AboutPage() {
           <ListBlock items={reasons} />
         </Section>
 
-        <Section title="AI-Supported Recruitment">
+        <Section title="Technology-Assisted Recruitment">
           <p>
-            Recruitment Direct applies AI-supported processes within its recruitment
+            Recruitment Direct applies technology-supported processes within its recruitment
             workflow to improve efficiency and enhance delivery.
           </p>
           <ListBlock items={aiSupport} />

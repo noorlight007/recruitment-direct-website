@@ -93,7 +93,7 @@ export default function AWRPolicyPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                RDUK uses AI-supported AWR compliance workflows to help organise relevant assignment and worker information for consultant and compliance review.
+                RDUK uses technology-assisted AWR compliance workflows to help organise relevant assignment and worker information for consultant and compliance review.
               </p>
             </div>
           </section>
@@ -142,7 +142,7 @@ export default function AWRPolicyPage() {
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                AI-supported workflows help organise AWR information, but final review remains consultant-led.
+                technology-assisted workflows help organise AWR information, but final review remains consultant-led.
               </p>
               <p>
                 Our consultant and compliance team review assignment details, worker records and client information before making decisions or updates linked to AWR.

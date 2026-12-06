@@ -3,7 +3,7 @@ import EducationAgencyPage from "./page-client";
 
 export const metadata: Metadata = {
   title: "Education Recruitment Agency UK | Supply Staff | RD1",
-  description: "Recruit supply teachers, classroom assistants and learning-support staff. Discuss short-term cover and permanent appointments for your education setting.",
+  description: "Recruit supply teachers, classroom assistants and learning-support staff. Ask about short-term cover and permanent hires in education.",
   alternates: { canonical: "https://rd1.co.uk/education-recruitment-agency" },
   robots: {
     index: true,
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title: "Education Recruitment Agency UK | Supply Staff | RD1",
-    description: "Recruit supply teachers, classroom assistants and learning-support staff. Discuss short-term cover and permanent appointments for your education setting.",
+    description: "Recruit supply teachers, classroom assistants and learning-support staff. Ask about short-term cover and permanent hires in education.",
     url: "https://rd1.co.uk/education-recruitment-agency",
     images: [
       {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Education Recruitment Agency UK | Supply Staff | RD1",
-    description: "Recruit supply teachers, classroom assistants and learning-support staff. Discuss short-term cover and permanent appointments for your education setting.",
+    description: "Recruit supply teachers, classroom assistants and learning-support staff. Ask about short-term cover and permanent hires in education.",
     images: ["https://rd1.co.uk/images/Educations.png"],
   },
 };

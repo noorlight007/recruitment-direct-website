@@ -21,7 +21,7 @@ const PAGE_URL = `${SITE_URL}/policies-and-compliance`;
 export const metadata: Metadata = {
   title: "Policies & Compliance | Recruitment Direct UK",
   description:
-    "All Recruitment Direct UK's policies, accreditations and compliance statements in one place — built for procurement and framework due diligence.",
+    "Review RD1 policies, accreditations and compliance statements during procurement and framework checks.",
   alternates: {
     canonical: PAGE_URL,
   },

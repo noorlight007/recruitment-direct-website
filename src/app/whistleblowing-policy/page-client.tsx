@@ -251,17 +251,17 @@ export default function WhistleblowingPolicyPage() {
             </div>
           </section>
 
-          {/* 10. Technology and AI-Assisted Operations */}
+          {/* 10. Technology and Technology-Assisted Operations */}
           <section className="wp-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              10. Technology and AI-Assisted Operations
+              10. Technology and Technology-Assisted Operations
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support recruitment, communication, compliance and administrative processes.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support recruitment, communication, compliance and administrative processes.
               </p>
               <p>
-                Concerns relating to the misuse of technology, automated systems, AI-assisted recruitment processes, data handling or compliance matters may be reported under this policy.
+                Concerns relating to the misuse of technology, automated systems, technology-assisted recruitment processes, data handling or compliance matters may be reported under this policy.
               </p>
               <p>
                 All reports will be reviewed appropriately and subject to human oversight.

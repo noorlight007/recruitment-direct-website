@@ -46,12 +46,12 @@ export default function ITTechSectorPageClient() {
       answer: "Yes. We provide permanent recruitment solutions for businesses, sourcing qualified IT professionals for permanent development, operations, and management roles."
     },
     {
-      question: "How does AI Hire Now work?",
-      answer: "Submit your IT staffing requirements online 24/7. AI searches our database before a dedicated recruitment consultant reviews the vacancy details and contacts you to discuss candidate matches."
+      question: "How does Hire Now work?",
+      answer: "Submit your IT staffing requirements online 24/7. automation searches our database before a dedicated recruitment consultant reviews the vacancy details and contacts you to discuss candidate matches."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has delivered reliable, compliant staffing. We combine AI-driven search with comprehensive human verification to supply skilled, verified IT staff when you need them."
+      answer: "Since 2006, Recruitment Direct UK Ltd has delivered reliable, compliant staffing. We combine technology-supported search with comprehensive human verification to supply skilled, verified IT staff when you need them."
     }
   ];
 
@@ -85,12 +85,12 @@ export default function ITTechSectorPageClient() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you require contract cover for specific digital projects or permanent team members, we combine technical recruitment expertise with AI-powered database searches to identify suitable staff quickly, with every shortlisted candidate reviewed and human verified by our consultants.
+                Whether you require contract cover for specific digital projects or permanent team members, we combine technical recruitment expertise with technology-supported database searches to identify suitable staff quickly, with every shortlisted candidate reviewed and human verified by our consultants.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -129,7 +129,7 @@ export default function ITTechSectorPageClient() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                We understand that speed and technical accuracy are critical in IT. Our AI recruitment technology monitors candidate availability 24/7, enabling our experienced consultants to present verified, compliant professionals to meet project requirements quickly.
+                We understand that speed and technical accuracy are critical in IT. Our automation recruitment technology monitors candidate availability 24/7, enabling our experienced consultants to present verified, compliant professionals to meet project requirements quickly.
               </p>
             </section>
 
@@ -172,7 +172,7 @@ export default function ITTechSectorPageClient() {
               </h2>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-6">
-                We design our services around the requirements of modern technology teams. We combine technical vetting with AI database search to ensure project delivery standards are consistently maintained.
+                We design our services around the requirements of modern technology teams. We combine technical vetting with automation database search to ensure project delivery standards are consistently maintained.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -189,8 +189,8 @@ export default function ITTechSectorPageClient() {
                   <p className="text-slate-600 text-sm leading-relaxed">Connecting technology groups with qualified permanent professionals, from helpdesk engineers to IT project and program managers.</p>
                 </div>
                 <div className="p-5 bg-white border border-slate-100 rounded-xl shadow-sm">
-                  <h3 className="text-black font-bold text-base mb-1.5">AI-Powered Sourcing</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">AI screens availability and matches candidate qualifications to role requirements, before a consultant reviews and verifies each selection.</p>
+                  <h3 className="text-black font-bold text-base mb-1.5">Technology-Assisted Sourcing</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed">automation screens availability and matches candidate qualifications to role requirements, before a consultant reviews and verifies each selection.</p>
                 </div>
               </div>
             </section>
@@ -292,7 +292,7 @@ export default function ITTechSectorPageClient() {
 
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link href="/ai-hire-now" className={goldButtonClass}>
-                  AI Hire Now <ArrowRight className="w-5 h-5" />
+                  Hire Now <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link href="/ai-hire-now-form?type=quote" className={blueButtonClass}>
                   Request Quote
@@ -357,7 +357,7 @@ export default function ITTechSectorPageClient() {
               <Cpu className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Tech Staff?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. AI screens our database to match qualified IT and software professionals in minutes.
+                Submit staffing requests 24/7. automation screens our database to match qualified IT and software professionals in minutes.
               </p>
               <div className="flex justify-center">
                 <Link href="/ai-hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

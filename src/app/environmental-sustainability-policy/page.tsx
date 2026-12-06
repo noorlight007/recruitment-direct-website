@@ -53,7 +53,7 @@ export default function EnvironmentalSustainabilityPolicyPage() {
             {[
               "Encouraging home working to reduce commuting-related emissions: RD1 staff work from the office on average 40% of working time, with the remaining 60% home-based.",
               "Operating a largely paperless recruitment process (digital applications, e-signed terms, cloud-based candidate and client records) to reduce paper and print consumption.",
-              "Minimising unnecessary business travel by using video interviewing and remote screening — including AI-assisted candidate screening — where appropriate, reducing travel-related emissions for both RD1 staff and candidates.",
+              "Minimising unnecessary business travel by using video interviewing and remote screening — including technology-assisted candidate screening — where appropriate, reducing travel-related emissions for both RD1 staff and candidates.",
               "Encouraging suppliers and partners to demonstrate reasonable environmental practice where relevant to a contract.",
               "Complying with all applicable environmental legislation relevant to our office operations, including waste and WEEE (electronic equipment) disposal requirements.",
             ].map((item, idx) => (

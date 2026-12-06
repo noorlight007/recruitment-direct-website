@@ -30,11 +30,11 @@ const openSans = Open_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://rd1.co.uk"),
-  title: "Recruitment & Staffing Agency Scotland & UK | RD1",
-  description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
+  title: "UK Staffing Agency | Temporary, Contract & Permanent | RD1",
+  description: "Hire temporary, contract and permanent staff across the UK. Speak to RD1 about skilled trades, labour hire and specialist teams.",
   openGraph: {
-    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
-    description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
+    title: "UK Staffing Agency | Temporary, Contract & Permanent | RD1",
+    description: "Hire temporary, contract and permanent staff across the UK. Speak to RD1 about skilled trades, labour hire and specialist teams.",
     type: "website",
     images: [
       {
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Recruitment & Staffing Agency Scotland & UK | RD1",
-    description: "Recruitment, talent acquisition and staffing for UK employers. Hire temporary, contract and permanent staff, including skilled trades and labour hire.",
+    title: "UK Staffing Agency | Temporary, Contract & Permanent | RD1",
+    description: "Hire temporary, contract and permanent staff across the UK. Speak to RD1 about skilled trades, labour hire and specialist teams.",
     images: ["https://rd1.co.uk/images/og-image.png"],
   },
 };

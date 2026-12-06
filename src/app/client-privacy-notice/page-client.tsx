@@ -115,7 +115,7 @@ export default function ClientPrivacyNoticePage() {
                   "Communications and correspondence.",
                   "Meeting notes.",
                   "Information submitted through websites, forms and enquiries.",
-                  "Information collected through AI-assisted communication and business systems."
+                  "Information collected through technology-assisted communication and business systems."
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />
@@ -156,14 +156,14 @@ export default function ClientPrivacyNoticePage() {
             </div>
           </section>
 
-          {/* 5. AI-Assisted Business Operations */}
+          {/* 5. Technology-Assisted Business Operations */}
           <section className="clpn-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              5. AI-Assisted Business Operations
+              5. Technology-Assisted Business Operations
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support communication, administration, compliance and client relationship management activities.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support communication, administration, compliance and client relationship management activities.
               </p>
               <p>
                 These technologies may assist with:
@@ -187,7 +187,7 @@ export default function ClientPrivacyNoticePage() {
                 ))}
               </ul>
               <p className="mt-4">
-                AI technologies are used to support business operations and do not replace appropriate human oversight.
+                We use automated tools to support business operations and do not replace appropriate human oversight.
               </p>
               <p>
                 Business decisions, commercial decisions and contractual decisions remain subject to human review and approval.
@@ -271,7 +271,7 @@ export default function ClientPrivacyNoticePage() {
                 Personal information will only be retained for as long as necessary to fulfil contractual, legal, regulatory and business requirements.
               </p>
               <p>
-                RDUK may utilise AI-assisted compliance systems to support record maintenance, retention monitoring and GDPR compliance activities.
+                RDUK may utilise technology-assisted compliance systems to support record maintenance, retention monitoring and GDPR compliance activities.
               </p>
               <p>
                 Information will be securely deleted, destroyed or anonymised when no longer required.

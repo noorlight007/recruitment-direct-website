@@ -3,13 +3,13 @@ import PageClient from "./page-client";
 
 export const metadata: Metadata = {
   title: "Client Privacy Notice | Recruitment Direct UK",
-  description: "Privacy notice for clients and prospective commercial partners detailing business data protection and GDPR compliance.",
+  description: "How Recruitment Direct UK protects the data of clients and prospective commercial partners under UK GDPR.",
   alternates: {
     canonical: "https://rd1.co.uk/client-privacy-notice",
   },
   openGraph: {
     title: "Client Privacy Notice | Recruitment Direct UK",
-    description: "Privacy notice for clients and prospective commercial partners detailing business data protection and GDPR compliance.",
+    description: "How Recruitment Direct UK protects the data of clients and prospective commercial partners under UK GDPR.",
     url: "https://rd1.co.uk/client-privacy-notice",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Client Privacy Notice | Recruitment Direct UK",
-    description: "Privacy notice for clients and prospective commercial partners detailing business data protection and GDPR compliance.",
+    description: "How Recruitment Direct UK protects the data of clients and prospective commercial partners under UK GDPR.",
   },
 };
 

@@ -81,7 +81,7 @@ export default function DataProtectionGdprPolicyPage() {
                   "Promote responsible handling of personal data.",
                   "Establish clear responsibilities regarding data protection.",
                   "Reduce the risk of data breaches and unauthorised disclosure.",
-                  "Support the lawful use of AI-assisted technologies within recruitment and compliance operations."
+                  "Support the lawful use of technology-assisted technologies within recruitment and compliance operations."
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0 mt-2.5" />
@@ -172,7 +172,7 @@ export default function DataProtectionGdprPolicyPage() {
                   "Communications and correspondence.",
                   "Website usage information.",
                   "Compliance documentation.",
-                  "Information collected through AI-assisted recruitment and communication systems."
+                  "Information collected through technology-assisted recruitment and communication systems."
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-center gap-3 text-gray-800">
                     <span className="w-1.5 h-1.5 bg-zinc-900 rounded-full flex-shrink-0" />
@@ -183,14 +183,14 @@ export default function DataProtectionGdprPolicyPage() {
             </div>
           </section>
 
-          {/* 6. AI-Assisted Compliance and Operations */}
+          {/* 6. Technology-Assisted Compliance and Operations */}
           <section className="gdpr-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              6. AI-Assisted Compliance and Operations
+              6. Technology-Assisted Compliance and Operations
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support recruitment, communication, compliance, administration and data management activities.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support recruitment, communication, compliance, administration and data management activities.
               </p>
               <p>
                 These technologies may assist with:
@@ -216,13 +216,13 @@ export default function DataProtectionGdprPolicyPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                RDUK may utilise AI-assisted GDPR compliance technologies to improve the accuracy, quality and maintenance of recruitment database records.
+                RDUK may utilise technology-assisted GDPR compliance technologies to improve the accuracy, quality and maintenance of recruitment database records.
               </p>
               <p>
-                AI technologies are used to support business operations and regulatory compliance and do not replace human responsibility, accountability or legal obligations.
+                We use automated tools to support business operations and regulatory compliance and do not replace human responsibility, accountability or legal obligations.
               </p>
               <p>
-                All AI-assisted activities remain subject to appropriate human oversight, review and compliance controls. Final recruitment, compliance and business decisions remain subject to human review where appropriate.
+                All technology-assisted activities remain subject to appropriate human oversight, review and compliance controls. Final recruitment, compliance and business decisions remain subject to human review where appropriate.
               </p>
             </div>
           </section>
@@ -312,7 +312,7 @@ export default function DataProtectionGdprPolicyPage() {
                 Personal data will be retained only for as long as necessary to fulfil recruitment, employment, legal, regulatory and business requirements.
               </p>
               <p>
-                RDUK may utilise automated and AI-assisted systems to support the monitoring of retention periods and identify records due for review or deletion.
+                RDUK may utilise automated and technology-assisted systems to support the monitoring of retention periods and identify records due for review or deletion.
               </p>
               <p>
                 Data will be securely deleted, destroyed or anonymised when no longer required.

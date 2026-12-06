@@ -383,20 +383,20 @@ export default function SafeguardingPolicyPage() {
             </div>
           </section>
 
-          {/* AI-Supported Compliance Workflows */}
+          {/* Technology-Assisted Compliance Workflows */}
           <section className="safeguarding-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              AI-Supported Compliance Workflows
+              Technology-Assisted Compliance Workflows
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Ltd uses AI-supported compliance workflows to help organise recruitment records, document status, screening information and review points.
+                Recruitment Direct UK Ltd uses technology-assisted compliance workflows to help organise recruitment records, document status, screening information and review points.
               </p>
               <p>
                 These workflows support speed, consistency and audit visibility.
               </p>
               <p>
-                AI does not replace human judgement in safeguarding matters. Safeguarding concerns, suitability checks and placement decisions remain subject to consultant and compliance team review.
+                Automation does not replace human judgement in safeguarding matters. Safeguarding concerns, suitability checks and placement decisions remain subject to consultant and compliance team review.
               </p>
             </div>
           </section>

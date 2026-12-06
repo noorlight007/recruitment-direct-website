@@ -3,7 +3,7 @@ import PageClient from "./page-client";
 
 export const metadata: Metadata = {
   title: "Contract Recruitment Agency UK | Hire Contractors | RD1",
-  description: "Hire contract trades, engineers and facilities specialists for projects, shutdowns and fixed-term assignments across the UK. Discuss rates and availability.",
+  description: "Hire contract trades, engineers and facilities specialists across the UK. Discuss project staffing, shutdown cover, rates and availability.",
   alternates: {
     canonical: "https://rd1.co.uk/contract-staff",
   },

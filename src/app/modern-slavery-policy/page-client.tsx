@@ -193,17 +193,17 @@ export default function ModernSlaveryPolicyPage() {
             </div>
           </section>
 
-          {/* 7. AI-Assisted Recruitment Processes */}
+          {/* 7. Technology-Assisted Recruitment Processes */}
           <section className="ms-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              7. AI-Assisted Recruitment Processes
+              7. Technology-Assisted Recruitment Processes
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>
-                Recruitment Direct UK Limited may use artificial intelligence (&ldquo;AI&rdquo;), machine learning and automated technologies to support recruitment, communication, compliance and administrative processes.
+                Recruitment Direct UK Limited may use automated technologies, including machine learning, to support recruitment, communication, compliance and administrative processes.
               </p>
               <p>
-                AI technologies may assist with:
+                Automated tools may assist with:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2 pl-2">
                 {[
@@ -219,7 +219,7 @@ export default function ModernSlaveryPolicyPage() {
                 ))}
               </ul>
               <p className="mt-4">
-                AI systems are used to support recruitment activities and operational efficiency and do not replace appropriate human oversight.
+                Automated systems are used to support recruitment activities and operational efficiency and do not replace appropriate human oversight.
               </p>
               <p>
                 RDUK remains committed to ensuring that technology is used responsibly and does not contribute to unfair treatment, exploitation or unlawful employment practices.
