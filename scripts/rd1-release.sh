@@ -3,7 +3,7 @@ set -Eeuo pipefail
 trap 'printf "RD1 stopped before switching the live site (line %s)\n" "$LINENO" >&2' ERR
 app=/var/www/recruitment-direct-website
 service=rd1-website
-target=cdeacace02a52b1a36b334888d65e9a5175bd271
+target=47a603c4ac52539268ab04adb1fa833a47718e73
 exec 9>/run/lock/rd1-release.lock
 flock -n 9
 cd "$app"
@@ -59,6 +59,14 @@ if grep -Eqi 'class="rate-amount">[[:space:]]*Competitive([[:space:]]|<)' "$stag
 fi
 curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/ -o "$stage/home.html"
 grep -Fq 'UK staffing you can rely on' "$stage/home.html"
+curl --retry 8 --retry-connrefused --retry-delay 2 -fsS -H 'Host: rd1.co.uk' http://127.0.0.1:3000/ai-recruitment -o "$stage/ai-recruitment.html"
+grep -Fq 'See how RD1 uses automated screening calls' "$stage/ai-recruitment.html"
+if grep -Eqi '\b(call[ -]?pilot|swoftwave|swiftwave)\b' "$stage/ai-recruitment.html"; then
+  echo 'The AI screening page still contains the old brand.'
+  false
+fi
+test ! -e public/images/callpilot-logo.png
+test ! -e public/assets/callpilot_logo.png
 systemctl is-active --quiet "$service"
 trap - ERR
 printf 'RD1 DEPLOYED %s\n' "$(git rev-parse --short HEAD)"
