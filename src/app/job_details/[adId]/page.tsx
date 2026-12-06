@@ -108,7 +108,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const pay = getJobAdPayRate(job);
   const type = getJobAdWorkType(job);
   const rateMatch = job.title?.match(/£\s*\d+(?:\.\d+)?\s*(?:ph|p\/h|per hour|\/\s*h)/i);
-  const payPart = pay && pay !== "Competitive Rate" ? `, ${pay}` : rateMatch ? `, ${rateMatch[0]}` : "";
+  const payPart = pay ? `, ${pay}` : rateMatch ? `, ${rateMatch[0]}` : "";
 
   const pageTitle = `${title} Job in ${location} | Recruitment Direct UK`;
   const description = clip(

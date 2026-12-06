@@ -10,6 +10,7 @@ import FloatingElements from "@/components/FloatingElements";
 import { api } from "@/services/api";
 import {
   type JobDetails,
+  formatJobAdArea,
   getJobAdLocation,
   getJobAdSalary,
   formatJobType,
@@ -150,6 +151,10 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
     fetchJobDetails();
   }, [numericAdId]);
 
+  const pay = parsePayRate(job ? getJobAdPayRate(job) : "");
+  const offeredRate = job ? getJobAdSalary(job) : "";
+  const area = job ? formatJobAdArea(job.workplaceAddress?.city || getJobAdLocation(job)) : "";
+
   return (
     <div className="min-h-screen bg-white relative flex flex-col justify-between overflow-x-hidden">
       <FloatingElements />
@@ -189,10 +194,12 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
                 <div className="card-header-top">
                   <div className="job-main">
                     <h1>{getJobAdCleanTitle(job)}</h1>
-                    <p className="job-location">
-                      <MapPin className="location-icon" />
-                      {getJobAdLocation(job)}
-                    </p>
+                    {area && (
+                      <p className="job-location">
+                        <MapPin className="location-icon" />
+                        {area}
+                      </p>
+                    )}
                     
                     {(job.job_type || job.category || job.industry) && (
                       <div className="job-tags">
@@ -213,15 +220,14 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
                     <span className="posted-time">{getPostedTimeAgo(job.postAt)}</span>
                   </div>
 
-                  <div className="job-side">
-                    <div className="rate-container">
-                      {/* <span className="rate-label">Rate</span> */}
-                      <strong className="rate-amount">{parsePayRate(getJobAdPayRate(job)).amount}</strong>
-                      {parsePayRate(getJobAdPayRate(job)).frequency && (
-                        <span className="rate-frequency">{parsePayRate(getJobAdPayRate(job)).frequency}</span>
-                      )}
+                  {pay.amount && (
+                    <div className="job-side">
+                      <div className="rate-container">
+                        <strong className="rate-amount">{pay.amount}</strong>
+                        {pay.frequency && <span className="rate-frequency">{pay.frequency}</span>}
+                      </div>
                     </div>
-                  </div>
+                  )}
                 </div>
 
                 <div className="card-header-bottom">
@@ -287,14 +293,18 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
                   <div className="job-card sidebar-card">
                     <h3>Job Details</h3>
                     <div className="sidebar-details-list">
-                      <div className="detail-item">
-                        <span className="detail-label">Base Location</span>
-                        <strong className="detail-value">{getJobAdLocation(job)}</strong>
-                      </div>
-                      <div className="detail-item">
-                        <span className="detail-label">Offered Rate</span>
-                        <strong className="detail-value">{getJobAdSalary(job)}</strong>
-                      </div>
+                      {area && (
+                        <div className="detail-item">
+                          <span className="detail-label">Base Location</span>
+                          <strong className="detail-value">{area}</strong>
+                        </div>
+                      )}
+                      {offeredRate && (
+                        <div className="detail-item">
+                          <span className="detail-label">Offered Rate</span>
+                          <strong className="detail-value">{offeredRate}</strong>
+                        </div>
+                      )}
                       <div className="detail-item">
                         <span className="detail-label">Employment Type</span>
                         <strong className="detail-value">{getJobAdWorkType(job) || "Temporary"}</strong>

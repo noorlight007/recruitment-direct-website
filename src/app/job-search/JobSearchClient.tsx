@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
 import { api } from "@/services/api";
+import { formatJobAdArea, getJobAdPayRate, parsePayRate } from "@/lib/jobAd";
 import { Loader2, MapPin, ChevronRight, Search } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 
@@ -93,14 +94,6 @@ export default function JobSearchClient({ initialSearchTerm = "" }: JobSearchCli
     return job.location && isNaN(Number(job.location)) ? job.location : "Scotland / UK";
   };
 
-  const getJobAdPayRate = (job: Job): string => {
-    if (job.title && job.title.includes("|")) {
-      const parts = job.title.split("|").map(p => p.trim());
-      if (parts.length >= 2) return parts[1];
-    }
-    return "Competitive Rate";
-  };
-
   const getJobAdCleanTitle = (job: Job): string => {
     if (job.title && job.title.includes("|")) {
       return job.title.split("|")[0].trim();
@@ -122,29 +115,6 @@ export default function JobSearchClient({ initialSearchTerm = "" }: JobSearchCli
 
   const getJobIndustry = (job: Job): string => {
     return job.industry || "";
-  };
-
-  const parsePayRate = (payRate: string): { amount: string; frequency: string } => {
-    const clean = payRate.trim();
-    if (clean.toLowerCase() === "competitive rate") {
-      return { amount: "Competitive", frequency: "Rate" };
-    }
-    
-    const match = clean.match(/^£\s*(\d+(?:\.\d+)?)\s*(?:ph|per hour|h)?/i);
-    if (match) {
-      let val = match[1];
-      if (!val.includes(".")) {
-        val = val + ".00";
-      } else {
-        const decimals = val.split(".")[1];
-        if (decimals.length === 1) {
-          val = val + "0";
-        }
-      }
-      return { amount: `£${val}`, frequency: "per hour" };
-    }
-    
-    return { amount: clean, frequency: "" };
   };
 
   const getPostedTimeAgo = (dateStr: string): string => {
@@ -232,48 +202,55 @@ export default function JobSearchClient({ initialSearchTerm = "" }: JobSearchCli
               </div>
             ) : (
               <div className="jobs-list" id="jobsList">
-                {filteredJobs.map((job) => (
-                  <article 
-                    key={job.adId}
-                    className="job-card" 
-                    data-search={`${getJobAdCleanTitle(job)} ${getJobAdLocation(job)} ${getJobType(job)} ${getJobCategory(job)} ${getJobIndustry(job)}`.toLowerCase()}
-                  >
-                    <div className="job-main">
-                      <h2>{getJobAdCleanTitle(job)}</h2>
-                      <p className="job-location">
-                        <MapPin className="location-icon" />
-                        {getJobAdLocation(job)}
-                      </p>
-                      
-                      {(getJobType(job) || getJobCategory(job) || getJobIndustry(job)) && (
-                        <div className="job-tags">
-                          {getJobType(job) && (
-                            <span className="job-tag job-tag-type">{getJobType(job)}</span>
-                          )}
-                          {getJobCategory(job) && (
-                            <span className="job-tag job-tag-category">{getJobCategory(job)}</span>
-                          )}
-                          {getJobIndustry(job) && (
-                            <span className="job-tag job-tag-industry">{getJobIndustry(job)}</span>
-                          )}
-                        </div>
-                      )}
+                {filteredJobs.map((job) => {
+                  const pay = parsePayRate(getJobAdPayRate(job));
+                  const area = formatJobAdArea(getJobAdLocation(job));
 
-                      <span>{getPostedTimeAgo(job.postAt)}</span>
-                    </div>
-                    <div className="job-side">
-                      <div className="rate-container">
-                        <strong className="rate-amount">{parsePayRate(getJobAdPayRate(job)).amount}</strong>
-                        {parsePayRate(getJobAdPayRate(job)).frequency && (
-                          <span className="rate-frequency">{parsePayRate(getJobAdPayRate(job)).frequency}</span>
+                  return (
+                    <article
+                      key={job.adId}
+                      className="job-card"
+                      data-search={`${getJobAdCleanTitle(job)} ${getJobAdLocation(job)} ${getJobType(job)} ${getJobCategory(job)} ${getJobIndustry(job)}`.toLowerCase()}
+                    >
+                      <div className="job-main">
+                        <h2>{getJobAdCleanTitle(job)}</h2>
+                        {area && (
+                          <p className="job-location">
+                            <MapPin className="location-icon" />
+                            {area}
+                          </p>
                         )}
+
+                        {(getJobType(job) || getJobCategory(job) || getJobIndustry(job)) && (
+                          <div className="job-tags">
+                            {getJobType(job) && (
+                              <span className="job-tag job-tag-type">{getJobType(job)}</span>
+                            )}
+                            {getJobCategory(job) && (
+                              <span className="job-tag job-tag-category">{getJobCategory(job)}</span>
+                            )}
+                            {getJobIndustry(job) && (
+                              <span className="job-tag job-tag-industry">{getJobIndustry(job)}</span>
+                            )}
+                          </div>
+                        )}
+
+                        <span>{getPostedTimeAgo(job.postAt)}</span>
                       </div>
-                      <Link href={`/job_details/${encodeURIComponent(job.slug || String(job.adId))}`} className="view-job">
-                        View Job <ChevronRight className="button-arrow" />
-                      </Link>
-                    </div>
-                  </article>
-                ))}
+                      <div className="job-side">
+                        {pay.amount && (
+                          <div className="rate-container">
+                            <strong className="rate-amount">{pay.amount}</strong>
+                            {pay.frequency && <span className="rate-frequency">{pay.frequency}</span>}
+                          </div>
+                        )}
+                        <Link href={`/job_details/${encodeURIComponent(job.slug || String(job.adId))}`} className="view-job">
+                          View Job <ChevronRight className="button-arrow" />
+                        </Link>
+                      </div>
+                    </article>
+                  );
+                })}
 
                 {filteredJobs.length === 0 && (
                   <div className="rounded-xl border border-gray-200 bg-white p-8 text-xl font-bold shadow-md text-[#1a1a1a]">

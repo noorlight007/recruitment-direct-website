@@ -178,6 +178,16 @@ export const getJobAdLocation = (item: JobDetails): string => {
   return "Scotland / UK";
 };
 
+// The feed can prefix an area with a country, such as "England-Hertfordshire".
+export const formatJobAdArea = (location: string): string => {
+  const country = /^(England|Scotland|Wales|Northern Ireland|Republic of Ireland|Ireland|United Kingdom|Great Britain|UK|GB)$/i;
+  const parts = location.trim().split(/\s*[,/|–—]\s*/);
+  const area = parts
+    .map((part) => part.replace(/^(England|Scotland|Wales|Northern Ireland|Republic of Ireland|Ireland|United Kingdom|Great Britain|UK|GB)\s*-\s*/i, "").trim())
+    .filter((part) => part && !country.test(part));
+  return area.join(", ");
+};
+
 // Helper to dynamically extract salary from title or bullet points
 export const getJobAdSalary = (item: JobDetails): string => {
   if (item.title && item.title.includes("|")) {
@@ -197,7 +207,7 @@ export const getJobAdSalary = (item: JobDetails): string => {
     }
   }
 
-  return "Competitive Rate";
+  return "";
 };
 
 // Helper to format job type (e.g. Temp -> Temporary, Perm -> Permanent)
@@ -239,19 +249,13 @@ export const getJobAdCleanTitle = (item: JobDetails): string => {
 };
 
 // Rate extractor & parser functions to mirror job list styling
-export const getJobAdPayRate = (item: JobDetails): string => {
-  if (item.title && item.title.includes("|")) {
-    const parts = item.title.split("|").map(p => p.trim());
-    if (parts.length >= 2) return parts[1];
-  }
-  return "Competitive Rate";
+export const getJobAdPayRate = (item: Pick<JobDetails, "title">): string => {
+  const rate = item.title?.split("|")[1]?.trim() ?? "";
+  return /^competitive(?:\s+rate)?$/i.test(rate) ? "" : rate;
 };
 
 export const parsePayRate = (payRate: string): { amount: string; frequency: string } => {
   const clean = payRate.trim();
-  if (clean.toLowerCase() === "competitive rate") {
-    return { amount: "Competitive", frequency: "Rate" };
-  }
 
   const match = clean.match(/^£\s*(\d+(?:\.\d+)?)\s*(?:ph|per hour|h)?/i);
   if (match) {
