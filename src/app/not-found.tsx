@@ -19,7 +19,7 @@ export default function NotFound() {
         <main className="not-found max-w-3xl mx-auto px-4 text-center">
           <span className="not-found-badge">404 Error</span>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-4 mb-4">
-            We couldn&apos;t find that page
+            We Couldn&apos;t Find That Page
           </h1>
           <p className="text-base sm:text-lg text-[#d6d6d6] mb-8">
             The page may have moved. Here&apos;s where most people are heading:
@@ -54,7 +54,7 @@ export default function NotFound() {
           </ul>
 
           <p className="not-found-phone text-sm sm:text-base text-white/70">
-            Need staff now? Call <a href="tel:01324613198" className="text-[#D4AF37] font-semibold hover:underline">01324 613198</a> or{' '}
+            Need staff now? Call <a href="tel:01324613198" className="text-[#0A7CFF] font-semibold hover:underline">01324 613198</a> or{' '}
             <a href="https://wa.me/447590882626" target="_blank" rel="noopener noreferrer" className="text-[#25D366] font-semibold hover:underline">message us on WhatsApp</a>.
           </p>
         </main>

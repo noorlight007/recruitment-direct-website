@@ -1,11 +1,11 @@
 /* Find Staff — RD1 palette.
-   White panel, navy #1e1e1e, gold #d3a94a.
+   White panel, navy #1e1e1e, gold #0A7CFF.
    No field labels: placeholders carry the labelling, aria-label carries it
    for screen readers. */
 
 .fs {
   --fs-navy: #1e1e1e;
-  --fs-gold: #d3a94a;
+  --fs-gold: #0A7CFF;
   --fs-line: #dedede;
   --fs-muted: #666666;
   --fs-wa: #25d366;

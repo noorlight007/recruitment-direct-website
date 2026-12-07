@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/framework-and-tender-compliance",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Framework & Tender Compliance | Recruitment Direct UK",
     description:
       "Review RD1 policies, certificates and statements during procurement, framework and tender evaluations.",

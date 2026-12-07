@@ -305,7 +305,7 @@ const flagshipCities: CityPageData[] = [
     introduction: [
       "Recruitment Direct UK provides temporary, contract and permanent recruitment services to employers throughout Edinburgh, the Lothians and surrounding areas.",
       "Established in 2006, we support organisations ranging from growing local businesses to major national employers. Our experienced recruitment consultants source, screen and supply suitable personnel across every core RDUK recruitment sector.",
-      "Whether you require one permanent employee, urgent temporary cover or a complete contract workforce, Recruitment Direct UK provides a responsive, compliant and technology-supported recruitment service.",
+      "Whether you require one permanent employee, urgent temporary cover or a complete contract workforce, Recruitment Direct UK provides a responsive, compliant and professional recruitment service.",
     ],
     localMarket: [
       "Edinburgh has a diverse employment market covering financial and professional services, tourism, hospitality, education, healthcare, technology, construction, engineering and facilities management.",

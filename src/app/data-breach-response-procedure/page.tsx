@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/data-breach-response-procedure",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Data Breach Response Procedure | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd identifies, contains and reports personal data breaches in line with UK GDPR.",

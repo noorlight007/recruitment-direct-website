@@ -376,7 +376,7 @@ export default function FindStaffForm({
 
           {/* STEP 1 */}
           <div className="space-y-3">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">1</span>
               Search a role
             </div>
@@ -433,7 +433,7 @@ export default function FindStaffForm({
               {/* <p className="text-[11px] text-slate-400 mt-1">Picking a role here sets the sector automatically.</p> */}
             </div>
 
-            <div className="flex items-center gap-3 text-xs font-mono font-bold text-slate-400 uppercase py-1">
+            <div className="flex items-center gap-3 text-xs font-mono font-bold text-slate-600 uppercase py-1">
               <span className="flex-grow h-px bg-slate-200" />
               or browse by sector
               <span className="flex-grow h-px bg-slate-200" />
@@ -548,7 +548,7 @@ export default function FindStaffForm({
 
           {/* STEP 2 */}
           <div className="space-y-3" ref={locRef}>
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">2</span>
               Where
             </div>
@@ -604,7 +604,7 @@ export default function FindStaffForm({
 
           {/* STEP 3 */}
           <div className="space-y-3">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">3</span>
               How many
             </div>
@@ -631,7 +631,7 @@ export default function FindStaffForm({
 
           {/* STEP 4 */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">4</span>
               Job Requirements
             </div>
@@ -722,7 +722,7 @@ export default function FindStaffForm({
                   className="w-full min-h-[38px] px-3 py-1.5 flex flex-wrap items-center justify-between text-left bg-white border border-slate-300 rounded-lg focus:border-slate-800 outline-none cursor-pointer gap-1.5 transition-all shadow-sm hover:border-slate-400"
                 >
                   {selectedDays.length === 0 ? (
-                    <span className="text-slate-400 text-sm">Select Working Days</span>
+                    <span className="text-slate-600 text-sm">Select Working Days</span>
                   ) : (
                     <div className="flex flex-wrap gap-1">
                       {selectedDays.map((day) => (
@@ -835,7 +835,7 @@ export default function FindStaffForm({
 
           {/* STEP 5 */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">5</span>
               Your details
             </div>
@@ -888,7 +888,7 @@ export default function FindStaffForm({
               </div>
               <div>
                 <label className="block text-xs font-bold text-slate-700 mb-1">
-                  Website <span className="text-slate-400 font-normal">(optional)</span>
+                  Website <span className="text-slate-600 font-normal">(optional)</span>
                 </label>
                 <input
                   type="text"
@@ -905,7 +905,7 @@ export default function FindStaffForm({
 
           {/* STEP 6 */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">6</span>
               Send it
             </div>
@@ -943,12 +943,12 @@ export default function FindStaffForm({
                 className="flex flex-col items-center justify-center gap-0.5 py-2 px-4 rounded-xl border border-[#1e1e1e] bg-[#1e1e1e] hover:bg-[#303030] text-white font-bold text-sm transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 <span className="flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-[#d3a94a] flex-shrink-0" />
+                  <Sparkles className="w-4 h-4 text-[#0A7CFF] flex-shrink-0" />
                   {isSubmitting ? "Creating..." : "Hire Now"}
                 </span>
               </button>
             </div>
-            <p className="text-center text-[11px] text-slate-400">
+            <p className="text-center text-[11px] text-slate-600">
               Fill in all fields with valid information (including first & last name, email, and phone) to enable sending.
             </p>
           </div>

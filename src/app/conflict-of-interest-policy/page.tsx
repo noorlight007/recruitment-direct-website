@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/conflict-of-interest-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Conflict of Interest Policy | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd identifies, declares and manages conflicts of interest in recruitment and commercial decisions.",

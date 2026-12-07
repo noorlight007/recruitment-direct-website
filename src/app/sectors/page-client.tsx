@@ -106,7 +106,7 @@ export default function SectorsPageClient() {
             {...fadeUp}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6"
           >
-            <Sparkles className="w-4 h-4 text-[#D4AF37]" />
+            <Sparkles className="w-4 h-4 text-[#0A7CFF]" />
             <span className="text-sm font-semibold text-primary">
               Industry-Specific Recruitment Solutions
             </span>
@@ -133,7 +133,7 @@ export default function SectorsPageClient() {
       {/* Directory Grid */}
       <section className="py-12 md:py-16 bg-background">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <div className="flex flex-wrap justify-center gap-6 sm:gap-8">
             {sectorsList.map((sector, i) => (
               <motion.div
                 key={sector.slug}
@@ -141,13 +141,13 @@ export default function SectorsPageClient() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.05, duration: 0.45 }}
-                className="card-hover p-6 sm:p-8 flex flex-col justify-between rounded-2xl border border-white/10 bg-white/5 h-full"
+                className="card-hover p-6 sm:p-8 flex flex-col justify-between rounded-2xl border border-white/10 bg-white/5 w-full md:w-[calc(50%-16px)] lg:w-[calc(33.333%-21.4px)]"
               >
                 <div>
                   <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
                     <sector.icon className="w-6 h-6 text-primary" />
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-3">{sector.name}</h3>
+                  <h3 className="no-override text-xl font-bold text-white mb-3">{sector.name}</h3>
                   <p className="text-white/60 text-sm leading-relaxed mb-6">
                     {sector.description}
                   </p>
@@ -156,7 +156,7 @@ export default function SectorsPageClient() {
                 {getSectorHref(sector.slug) ? (
                   <Link
                     href={getSectorHref(sector.slug)!}
-                    className="inline-flex items-center text-sm font-semibold text-[#D4AF37] hover:text-white transition-colors"
+                    className="inline-flex items-center text-sm font-semibold text-[#0A7CFF] hover:text-white transition-colors"
                   >
                     View Sector Services &rarr;
                   </Link>
@@ -180,17 +180,17 @@ export default function SectorsPageClient() {
           >
             <div className="relative">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
-                Need specialist staff?
+                Need Specialist Staff?
               </h2>
               <p className="text-white/70 text-base md:text-lg max-w-2xl mx-auto mb-8">
-                Connect with our dedicated recruitment consultants to secure qualified personnel today.
+                Speak to one of our consultants about the role, the site and when you need people to start.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/contact" className="btn-ai-cta px-8 py-3 rounded-xl font-bold text-center">
                   Contact Us
                 </Link>
                 <Link href="/locations" className="bg-white/10 text-white hover:bg-white/20 transition-all px-8 py-3 rounded-xl font-bold text-center border border-white/10">
-                  Find Local Branch
+                  View Locations
                 </Link>
               </div>
             </div>

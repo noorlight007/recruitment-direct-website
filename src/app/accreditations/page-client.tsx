@@ -42,12 +42,12 @@ export default function AccreditationsPage() {
 
         .accreditations-page-content .btn-gold {
           color: #161616 !important;
-          background: linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%) !important;
-          border: 2px solid #f7d98a !important;
+          background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+          border: 2px solid #3EB489 !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.7),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.35),
-            0 8px 18px rgba(184, 134, 11, 0.25) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.35),
+            0 8px 18px rgba(10, 124, 255, 0.25) !important;
           transition: all 0.25s ease !important;
           font-weight: 800 !important;
           font-size: 16px !important;
@@ -73,8 +73,8 @@ export default function AccreditationsPage() {
           filter: brightness(1.15) !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.8),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.4),
-            0 10px 22px rgba(184, 134, 11, 0.38) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.4),
+            0 10px 22px rgba(10, 124, 255, 0.38) !important;
           transform: translateY(-2px) !important;
         }
 
@@ -117,8 +117,8 @@ export default function AccreditationsPage() {
         }
 
         .accreditations-page-content .bg-gold-light {
-          background: linear-gradient(135deg, rgba(246, 215, 125, 0.08) 0%, rgba(200, 149, 40, 0.04) 100%);
-          border: 1px solid rgba(200, 149, 40, 0.15);
+          background: linear-gradient(135deg, rgba(62, 180, 137, 0.08) 0%, rgba(10, 124, 255, 0.04) 100%);
+          border: 1px solid rgba(10, 124, 255, 0.15);
         }
 
         .accreditations-page-content .bg-gray-soft {
@@ -180,7 +180,7 @@ export default function AccreditationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  They help demonstrate our commitment to:
+                  They Help Demonstrate Our Commitment To:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -347,7 +347,7 @@ export default function AccreditationsPage() {
                   <div className="flex items-center gap-4 mb-6">
                     <div className="w-14 h-14 rounded-xl bg-gray-50 flex items-center justify-center p-2 flex-shrink-0">
                       <img
-                        src="/rec_logo_new.png"
+                        src="/assets/compliance/rec-member.png"
                         alt="REC Membership"
                         className="max-h-full max-w-full object-contain text-black"
                       />
@@ -409,7 +409,7 @@ export default function AccreditationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  For clients, this means:
+                  For Clients, This Means:
                 </h3>
                 <ul className="space-y-3">
                   {[

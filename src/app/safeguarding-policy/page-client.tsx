@@ -383,10 +383,10 @@ export default function SafeguardingPolicyPage() {
             </div>
           </section>
 
-          {/* Technology-Assisted Compliance Workflows */}
+          {/* Technology in Compliance Workflows */}
           <section className="safeguarding-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              Technology-Assisted Compliance Workflows
+              Technology in Compliance Workflows
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

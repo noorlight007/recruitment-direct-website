@@ -391,7 +391,7 @@ export default function EliteAISection() {
             <div className="elite-new-step">
               <div className="elite-new-step-number">03</div>
               <div className="elite-new-step-icon">📞</div>
-              <h3>automation Applicant Call</h3>
+              <h3>Automation Applicant Call</h3>
               <p>automation contacts applicants instantly.</p>
             </div>
             <div className="elite-new-step">
@@ -478,7 +478,7 @@ export default function EliteAISection() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800 lg:left-auto lg:right-10 lg:top-1/2 lg:-translate-y-1/2 lg:translate-x-0 lg:max-w-[45%] lg:h-auto">
           <DialogHeader className="sr-only">
-            <DialogTitle>Automated Screening Call Demo</DialogTitle>
+            <DialogTitle>Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

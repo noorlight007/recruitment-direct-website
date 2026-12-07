@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/equality-diversity-inclusion-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Equality, Diversity and Inclusion Policy | RDUK",
     description:
       "Equality, Diversity and Inclusion Policy promoting fair treatment, non-discrimination, and equal opportunity in recruitment.",

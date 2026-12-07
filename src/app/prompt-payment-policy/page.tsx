@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/prompt-payment-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Prompt Payment Policy | Recruitment Direct UK",
     description:
       "Recruitment Direct UK Ltd's commitment to paying suppliers, contractors and placed workers promptly and transparently.",

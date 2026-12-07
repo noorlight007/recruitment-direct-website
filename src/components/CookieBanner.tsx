@@ -67,7 +67,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   return (
     <div id="rd1-cookie-banner" className="rd1-cookie-banner">
       <div className="rd1-cookie-content">
-        <h3>We use cookies</h3>
+        <h3>We Use Cookies</h3>
         <p>
           Recruitment Direct UK Ltd uses cookies to keep this website working properly,
           improve your browsing experience, analyse website traffic, and support our

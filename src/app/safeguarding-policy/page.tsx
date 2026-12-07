@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/safeguarding-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Safeguarding Policy | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd safeguards children and vulnerable adults when placing workers into regulated roles.",

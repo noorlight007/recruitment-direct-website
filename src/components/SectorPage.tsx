@@ -3,6 +3,7 @@ import type { SectorPageData } from '@/data/sectorPages';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingElements from '@/components/FloatingElements';
+import { titleCase } from '@/lib/titleCase';
 
 const PHONE = '01324 613198';
 const SITE = 'https://rd1.co.uk';
@@ -59,7 +60,7 @@ export default function SectorPage({ data }: { data: SectorPageData }) {
             <div className="role-groups">
               {data.roleGroups.map((g) => (
                 <div key={g.heading} className="role-group">
-                  <h3>{g.heading}</h3>
+                  <h3>{titleCase(g.heading)}</h3>
                   <ul>
                     {g.roles.map((r) => <li key={r}>{r}</li>)}
                   </ul>
@@ -74,7 +75,7 @@ export default function SectorPage({ data }: { data: SectorPageData }) {
             <div className="served-grid">
               {data.served.map((s) => (
                 <div key={s.title} className="served-card">
-                  <h3>{s.title}</h3>
+                  <h3>{titleCase(s.title)}</h3>
                   <p>{s.body}</p>
                 </div>
               ))}
@@ -94,27 +95,27 @@ export default function SectorPage({ data }: { data: SectorPageData }) {
             <h2 id="process-heading">How We Supply {data.name} Staff</h2>
             <ol className="process-list">
               <li>
-                <strong>Requirement received</strong> — by phone, WhatsApp, email or
-                through the 24/7 request form.
+                <strong>Requirement received</strong>: by phone, WhatsApp, email or
+                through our online request form, at any time.
               </li>
               <li>
-                <strong>automation candidate search</strong> — matched against our database
-                by role, tickets, location and availability.
+                <strong>Candidate search</strong>: we search our database by role,
+                tickets, location and availability.
               </li>
               <li>
-                <strong>automation applicant call</strong> — candidates screened on right to
-                work, qualifications and availability, day or night.
+                <strong>Applicant screening</strong>: candidates are contacted and
+                checked for right to work, qualifications and availability.
               </li>
               <li>
-                <strong>Consultant review</strong> — a person checks every shortlist
-                before it reaches you.
+                <strong>Consultant review</strong>: your consultant checks every
+                shortlist before it reaches you.
               </li>
               <li>
-                <strong>Compliance checks</strong> — cards, tickets, references and
+                <strong>Compliance checks</strong>: cards, tickets, references and
                 background checks confirmed.
               </li>
               <li>
-                <strong>Submitted to client</strong> — with everything verified.
+                <strong>Submitted to you</strong>: with all checks completed.
               </li>
             </ol>
           </section>
@@ -124,7 +125,7 @@ export default function SectorPage({ data }: { data: SectorPageData }) {
             <h2 id="faq-heading">{data.name} Recruitment FAQs</h2>
             {data.faqs.map((f) => (
               <details key={f.question}>
-                <summary><h3>{f.question}</h3></summary>
+                <summary><h3>{titleCase(f.question)}</h3></summary>
                 <p>{f.answer}</p>
               </details>
             ))}

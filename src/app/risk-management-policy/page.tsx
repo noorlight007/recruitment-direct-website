@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/risk-management-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Risk Management Policy | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd identifies, assesses and manages the risks to its recruitment business and the clients and workers it serves.",

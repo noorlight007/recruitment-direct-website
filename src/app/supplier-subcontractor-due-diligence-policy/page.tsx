@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/supplier-subcontractor-due-diligence-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Supplier & Subcontractor Due-Diligence Policy | RDUK",
     description:
       "How Recruitment Direct UK Ltd carries out due diligence on suppliers and any associate agencies used to fulfil a client contract.",

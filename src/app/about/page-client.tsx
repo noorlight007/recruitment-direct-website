@@ -62,10 +62,10 @@ const reasons = [
 ];
 
 const aiSupport = [
-  "Applicant contact",
-  "Structured response capture",
-  "Reducing repetitive manual tasks",
-  "Improving communication speed",
+  "Prompt applicant contact",
+  "Clear records of every applicant",
+  "Less paperwork for clients",
+  "Faster communication",
 ];
 
 function Section({
@@ -152,7 +152,7 @@ function CTA() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.14),transparent_50%)]" />
           <div className="relative">
             <h2 className="font-sans font-heading font-semibold text-white tracking-[-0.3px] leading-[1.2] mb-3">
-              Need staff quickly?
+              Need Staff Quickly?
             </h2>
             <p className="text-primary-foreground/90 text-lg max-w-2xl mx-auto mb-8">
               Speak to Recruitment Direct to secure reliable staff without delay.
@@ -235,10 +235,10 @@ export default function AboutPage() {
           <ListBlock items={reasons} />
         </Section>
 
-        <Section title="Technology-Assisted Recruitment">
+        <Section title="Modern, Efficient Systems">
           <p>
-            Recruitment Direct applies technology-supported processes within its recruitment
-            workflow to improve efficiency and enhance delivery.
+            Our systems help us respond quickly and keep clients informed, while every
+            decision about who is put forward is made by a consultant.
           </p>
           <ListBlock items={aiSupport} />
         </Section>

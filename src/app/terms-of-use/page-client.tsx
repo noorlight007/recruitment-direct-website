@@ -92,10 +92,10 @@ export default function TermsOfUsePage() {
             </div>
           </section>
 
-          {/* 4. Technology-Assisted Services */}
+          {/* 4. Technology-Supported Services */}
           <section className="terms-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              4. Technology-Assisted Services
+              4. Technology-Supported Services
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

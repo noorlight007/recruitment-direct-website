@@ -3,13 +3,13 @@ import ClientsPageClient from "./page-client";
 
 export const metadata: Metadata = {
   title: "UK Employer Staffing Services | RD1",
-  description: "Hire temporary, contract and permanent staff across the UK. Get help sourcing tradespeople, site managers, engineers and other specialists from Recruitment Direct UK.",
+  description: "Hire temporary, contract and permanent staff across the UK. Tradespeople, site managers, engineers and other specialists from Recruitment Direct UK.",
   alternates: {
     canonical: "https://rd1.co.uk/clients",
   },
   openGraph: {
     title: "UK Employer Staffing Services | RD1",
-    description: "Hire temporary, contract and permanent staff across the UK. Get help sourcing tradespeople, site managers, engineers and other specialists from Recruitment Direct UK.",
+    description: "Hire temporary, contract and permanent staff across the UK. Tradespeople, site managers, engineers and other specialists from Recruitment Direct UK.",
     url: "https://rd1.co.uk/clients",
     type: "website",
     images: [

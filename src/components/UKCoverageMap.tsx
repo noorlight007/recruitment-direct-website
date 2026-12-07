@@ -61,9 +61,9 @@ const offices: OfficeLocation[] = [
     labelPos: "right",
   },
   {
-    name: "Edinburgh (HO)",
-    coords: [-3.1883, 55.9533],
-    url: "/locations/scotland/edinburgh",
+    name: "Linlithgow (HO)",
+    coords: [-3.6010, 55.9760],
+    url: "/contact",
     labelPos: "right",
   },
   {
@@ -194,9 +194,9 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
     const networkRouteNames = [
       { start: "Inverness", end: "Aberdeen" },
       { start: "Inverness", end: "Glasgow" },
-      { start: "Aberdeen", end: "Edinburgh" },
-      { start: "Glasgow", end: "Edinburgh" },
-      { start: "Edinburgh", end: "Newcastle" },
+      { start: "Aberdeen", end: "Linlithgow" },
+      { start: "Glasgow", end: "Linlithgow" },
+      { start: "Linlithgow", end: "Newcastle" },
       { start: "Newcastle", end: "Leeds" },
       { start: "Leeds", end: "Manchester" },
       { start: "Manchester", end: "Birmingham" },
@@ -260,6 +260,11 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
           "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_Black_Marble/default/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpg"
         ],
         tileSize: 256,
+        // GIBS only publishes this layer up to zoom 8 ("Level8"). Without maxzoom, Mapbox
+        // requests z9+ tiles that don't exist and the night-lights layer shows broken/blank tiles.
+        // With maxzoom set, Mapbox reuses (overzooms) the z8 tiles instead.
+        minzoom: 0,
+        maxzoom: 8,
         attribution: "NASA GIBS"
       });
 
@@ -736,7 +741,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
           }
 
           .rd-city-node__outer {
-            fill: rgba(212, 175, 55, 0.35);
+            fill: rgba(10, 124, 255, 0.35);
             filter: blur(6px); /* 12px blur diameter */
           }
 
@@ -798,14 +803,14 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
             width: 180px;
             height: 1px;
             margin: 0 auto;
-            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+            background: linear-gradient(90deg, transparent, #0A7CFF, transparent);
           }
 
           .nationwide-heading {
             display: block;
             font-size: 11px;
             font-weight: 600;
-            color: #D4AF37;
+            color: #0A7CFF;
             letter-spacing: 0.40em;
             text-transform: uppercase;
             margin: 18px 0 10px;
@@ -888,7 +893,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
             transition: font-size 0.25s ease, left 0.25s ease, right 0.25s ease;
           }
 
-          /* Edinburgh shows "(Head Office)" where space allows, collapsing to just the city
+          /* Linlithgow shows "(Head Office)" where space allows, collapsing to just the city
              name on narrow mobile widths to avoid overlap */
           .city-label-suffix {
             display: inline;
@@ -1051,9 +1056,9 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
       <svg className="absolute hidden" width="0" height="0">
         <defs>
           <linearGradient id="metallic-gold-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stopColor="#FFF2BF" stopOpacity="1" />
-            <stop offset="50%" stopColor="#D4AF37" stopOpacity="1" />
-            <stop offset="100%" stopColor="#8E6A16" stopOpacity="1" />
+            <stop offset="0%" stopColor="#E8F7F0" stopOpacity="1" />
+            <stop offset="50%" stopColor="#0A7CFF" stopOpacity="1" />
+            <stop offset="100%" stopColor="#0B63CE" stopOpacity="1" />
           </linearGradient>
         </defs>
       </svg>
@@ -1095,9 +1100,9 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
                 
                 {/* Premium Floating Tooltip on Hover */}
                 <div className="absolute bottom-[calc(100%+8px)] left-1/2 -translate-x-1/2 bg-[#060606] text-white text-[12px] font-semibold py-1.5 px-3 rounded-lg border border-white/10 shadow-2xl opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap text-center">
-                  {office.name.includes("Edinburgh") ? (
+                  {office.name.includes("(HO)") ? (
                     <>
-                      Edinburgh
+                      Linlithgow
                       <span className="block text-[10px] font-normal text-white/70 mt-0.5">(Head Office)</span>
                     </>
                   ) : (
@@ -1117,7 +1122,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
                   }}
                 >
                   {office.name.replace(" (HO)", "").replace(" (Head Office)", "")}
-                  {office.name.includes("Edinburgh") && (
+                  {office.name.includes("(HO)") && (
                     <span className="city-label-suffix"> (Head Office)</span>
                   )}
                 </span>
@@ -1141,7 +1146,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
                 0345 067 8022
               </a>
               {/* <div className="mt-4 mb-4">
-                <Link href="/locations/scotland/falkirk" className="text-[#D4AF37] hover:underline font-bold text-sm tracking-wider uppercase">
+                <Link href="/locations/scotland/falkirk" className="text-[#0A7CFF] hover:underline font-bold text-sm tracking-wider uppercase">
                   Recruitment Agency Falkirk
                 </Link>
               </div> */}

@@ -126,7 +126,7 @@ export default function TemporaryStaffPage() {
 
           <Section title="Sectors We Support">
             <h3 className="text-lg font-semibold text-foreground mb-3">
-              Core sectors
+              Core Sectors
             </h3>
             <ul className="grid sm:grid-cols-2 gap-3 mb-6">
               {coreSectors.map((sector) => (
@@ -138,7 +138,7 @@ export default function TemporaryStaffPage() {
             </ul>
 
             <h3 className="text-lg font-semibold text-foreground mb-3">
-              Additional sectors we support
+              Additional Sectors We Support
             </h3>
             <ul className="grid sm:grid-cols-2 gap-3">
               {additionalSectors.map((sector) => (

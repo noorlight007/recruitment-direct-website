@@ -48,7 +48,7 @@ export default function PolicyPageLayout({
 
           <h1 className="text-3xl font-bold text-slate-900">{title}</h1>
           {effectiveDate && (
-            <p className="mt-2 text-sm text-slate-400">Effective {effectiveDate}</p>
+            <p className="mt-2 text-sm text-slate-600">Effective {effectiveDate}</p>
           )}
 
           <div className="prose prose-slate mt-8 max-w-none prose-headings:font-semibold prose-a:text-zinc-800">

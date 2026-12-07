@@ -43,12 +43,12 @@ export default function OurProcessPage() {
 
         .our-process-page-content .btn-gold {
           color: #161616 !important;
-          background: linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%) !important;
-          border: 2px solid #f7d98a !important;
+          background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+          border: 2px solid #3EB489 !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.7),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.35),
-            0 8px 18px rgba(184, 134, 11, 0.25) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.35),
+            0 8px 18px rgba(10, 124, 255, 0.25) !important;
           transition: all 0.25s ease !important;
           font-weight: 800 !important;
           font-size: 16px !important;
@@ -74,8 +74,8 @@ export default function OurProcessPage() {
           filter: brightness(1.15) !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.8),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.4),
-            0 10px 22px rgba(184, 134, 11, 0.38) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.4),
+            0 10px 22px rgba(10, 124, 255, 0.38) !important;
           transform: translateY(-2px) !important;
         }
 
@@ -118,8 +118,8 @@ export default function OurProcessPage() {
         }
 
         .our-process-page-content .bg-gold-light {
-          background: linear-gradient(135deg, rgba(246, 215, 125, 0.08) 0%, rgba(200, 149, 40, 0.04) 100%);
-          border: 1px solid rgba(200, 149, 40, 0.15);
+          background: linear-gradient(135deg, rgba(62, 180, 137, 0.08) 0%, rgba(10, 124, 255, 0.04) 100%);
+          border: 1px solid rgba(10, 124, 255, 0.15);
         }
 
         .our-process-page-content .bg-gray-soft {
@@ -130,9 +130,9 @@ export default function OurProcessPage() {
         .our-process-page-content .step-num {
           font-family: var(--font-poppins), sans-serif;
           font-weight: 800;
-          color: #8a6417 !important;
-          background-color: rgba(200, 149, 40, 0.1);
-          border: 1px solid rgba(200, 149, 40, 0.2);
+          color: #0B63CE !important;
+          background-color: rgba(10, 124, 255, 0.1);
+          border: 1px solid rgba(10, 124, 255, 0.2);
         }
       `}</style>
 
@@ -154,7 +154,7 @@ export default function OurProcessPage() {
                 Recruitment Direct UK Ltd has built a recruitment process designed around speed, compliance and clear communication.
               </p>
               <div className="mt-4 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed">
-                Our process supports new clients, existing clients and applicants, using experienced consultants alongside technology-supported recruitment technology to improve response times, reduce administration and help suitable applicants move through the process faster.
+                Whether you are a new client, an existing client or an applicant, an experienced consultant looks after you from the first call to the end of the assignment.
               </div>
             </motion.div>
           </div>
@@ -175,16 +175,16 @@ export default function OurProcessPage() {
             <div className="space-y-12 relative before:absolute before:left-6 before:top-4 before:bottom-4 before:w-0.5 before:bg-gray-100">
               {[
                 {
-                  title: "1. New Client Places a Staff Order or Enquiry",
-                  desc: "New clients can use Hire Now to place a staff order or submit a staffing enquiry 24/7. The client tells us what staff they need, where the role is based, when they need cover to start, the shift pattern, pay rate, required skills, tickets, licences, experience and any site-specific requirements. This allows the process to begin immediately, even if the client has not worked with Recruitment Direct UK Ltd before."
+                  title: "1. You Send Us Your Requirement",
+                  desc: "Call us or use Hire Now at any time to tell us what staff you need, where and when they are needed, the shift pattern, pay rate and any tickets, licences or experience required."
                 },
                 {
-                  title: "2. Automated Applicant Matching Is Triggered 24/7",
-                  desc: "When the staff order or enquiry is submitted, it triggers Automated Applicant Matching 24/7. The requirement is matched against applicant data straight away, helping identify suitable applicants before a consultant reviews the request."
+                  title: "2. We Search Our Applicant Database",
+                  desc: "We check our database for people with the right skills, experience and availability near your site, so we have suitable applicants in mind before we call you."
                 },
                 {
                   title: "3. Consultant Reviews the Requirement",
-                  desc: "A consultant reviews the staff order or enquiry, checks the role details and reviews any applicant matches identified through Automated Applicant Matching. This gives the consultant a faster starting point when speaking with the new client."
+                  desc: "Your consultant reviews the role details and the applicants identified, so they can talk you through realistic options from the first conversation."
                 },
                 {
                   title: "4. Consultant Confirms Prices, Terms and Next Steps",
@@ -196,7 +196,7 @@ export default function OurProcessPage() {
                 },
                 {
                   title: "6. Recruitment Activity Proceeds",
-                  desc: "Once prices, terms and account setup are confirmed, the consultant proceeds with recruitment activity. This includes reviewing applicants already highlighted by Automated Applicant Matching, contacting suitable applicants, placing adverts where required, completing compliance checks and preparing applicants for submission."
+                  desc: "Once prices, terms and account setup are confirmed, the consultant proceeds with recruitment activity. This includes contacting suitable applicants, advertising where required, completing compliance checks and preparing applicants for submission."
                 },
                 {
                   title: "7. Submission or Placement",
@@ -238,20 +238,20 @@ export default function OurProcessPage() {
             <div className="space-y-12 relative before:absolute before:left-6 before:top-4 before:bottom-4 before:w-0.5 before:bg-gray-200">
               {[
                 {
-                  title: "1. Existing Client Places a Staff Order 24/7",
-                  desc: "Existing clients use Hire Now to order staff 24/7. The client submits the staffing requirement online, including role details, location, start date, shift pattern, pay rate, required skills, tickets, licences, experience and any assignment information."
+                  title: "1. You Place a Staff Order",
+                  desc: "Existing clients can place an order online through Hire Now at any time, with the role, location, start date, shift pattern, pay rate and any tickets, licences or experience required."
                 },
                 {
-                  title: "2. Automated Applicant Matching Is Triggered 24/7",
-                  desc: "When the staff order is submitted, it triggers Automated Applicant Matching 24/7. The requirement is matched against applicant data immediately, helping identify suitable applicants before the consultant reviews the order."
+                  title: "2. We Search Our Applicant Database",
+                  desc: "We check our database straight away for people with the right skills, experience and availability for your order."
                 },
                 {
                   title: "3. Consultant Reviews the Order",
-                  desc: "The consultant reviews the order, checks the client requirement and reviews the applicant matches identified by Automated Applicant Matching. This helps the consultant respond faster and prioritise suitable applicants."
+                  desc: "Your consultant reviews the order and the applicants identified, and prioritises the strongest matches."
                 },
                 {
                   title: "4. Applicant Contact and Screening",
-                  desc: "Suitable applicants are contacted quickly using technology-supported communication and consultant-led screening. This includes availability checks, role-specific questions, WhatsApp or SMS communication and document upload requests where required."
+                  desc: "We contact suitable applicants by phone, WhatsApp or SMS to confirm availability, ask role-specific questions and request any documents needed."
                 },
                 {
                   title: "5. Compliance and Documentation",
@@ -259,7 +259,7 @@ export default function OurProcessPage() {
                 },
                 {
                   title: "6. Submission, Advert Placement or Further Search",
-                  desc: "If suitable applicants are available, the consultant submits them to the client for review. If more applicants are required, RDUK places an advert, continues database searching and uses technology-supported applicant contact to speed up the process."
+                  desc: "If suitable applicants are available, the consultant submits them to the client for review. If more applicants are needed, we advertise the role and keep searching until the requirement is filled."
                 },
                 {
                   title: "7. Placement Confirmation",
@@ -309,16 +309,16 @@ export default function OurProcessPage() {
                   desc: "Applicants apply for available roles through our job adverts, website, job boards or direct communication with Recruitment Direct UK Ltd. Once an application is received, our team begins reviewing suitability for the role."
                 },
                 {
-                  title: "2. Technology-Assisted Applicant Contact",
-                  desc: "Applicants are contacted quickly using our technology-supported recruitment process. This speeds up response times and supports screening outside normal office hours."
+                  title: "2. We Contact You",
+                  desc: "We aim to contact applicants quickly, including outside normal office hours, to discuss the role and next steps."
                 },
                 {
                   title: "3. Role-Specific Screening",
                   desc: "Applicants are asked role-specific questions linked to the vacancy. This includes experience, skills, tickets, licences, availability, location, transport, shift preference and any other key requirements for the role."
                 },
                 {
-                  title: "4. Traffic-Light Screening Result",
-                  desc: "Screening responses are organised into a traffic-light result to help consultants review applications faster. Green applicants move forward for consultant review, while amber or red results require further checking or do not match the role requirements."
+                  title: "4. Screening Outcome",
+                  desc: "If your answers match the role, you move forward to consultant review. If something needs checking, we will ask you for more information. If the role is not a match, we will tell you and keep your details for future vacancies."
                 },
                 {
                   title: "5. Secure Document Upload",
@@ -326,7 +326,7 @@ export default function OurProcessPage() {
                 },
                 {
                   title: "6. Consultant Review",
-                  desc: "Our consultants review the applicant’s information before any submission or placement. automation supports the process, but the final review remains with the consultant team."
+                  desc: "A consultant reviews your information personally before you are put forward for any role."
                 },
                 {
                   title: "7. Client Submission or Placement",
@@ -357,7 +357,7 @@ export default function OurProcessPage() {
           </div>
         </section>
 
-        {/* Technology-Assisted, Consultant-Led Recruitment Section */}
+        {/* Consultant-Led Recruitment Section */}
         <section className="py-20 bg-gold-light border-y border-gray-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
@@ -365,24 +365,21 @@ export default function OurProcessPage() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
             >
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#f6d77d]/20 border border-[#c89528]/30 mb-6">
-                <Zap className="w-4 h-4 text-[#8a6417]" />
-                <span className="text-sm font-bold uppercase tracking-wider text-[#8a6417]">Technology-Assisted & Consultant Led</span>
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#3EB489]/20 border border-[#0A7CFF]/30 mb-6">
+                <Zap className="w-4 h-4 text-[#0B63CE]" />
+                <span className="text-sm font-bold uppercase tracking-wider text-[#555555]">Consultant Led</span>
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
-                Technology-Assisted, Consultant-Led Recruitment
+                People First, Every Step of the Way
               </h2>
               
               <div className="space-y-6 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
                 <p>
-                  Our process uses automation to improve speed, organisation and communication, but our consultants remain at the centre of recruitment decisions.
+                  Good systems help us respond quickly, but every decision about who is put forward is made by an experienced consultant.
                 </p>
                 <p>
-                  Every Hire Now staff order or enquiry triggers Automated Applicant Matching 24/7, helping suitable applicants be identified earlier and prepared for consultant review.
-                </p>
-                <p>
-                  automation supports faster matching, communication, screening and document collection, while our consultant team checks suitability, compliance and client requirements before submission or placement.
+                  Your consultant checks suitability, compliance and your site requirements before any applicant is submitted or placed.
                 </p>
               </div>
             </motion.div>
@@ -406,7 +403,7 @@ export default function OurProcessPage() {
                   New clients can use Hire Now to place a staff order or submit a staffing enquiry 24/7. Our consultant team will contact you to confirm prices, terms, account setup and next steps before recruitment activity or placement is confirmed.
                 </p>
                 <p>
-                  Existing clients can use Hire Now to order staff 24/7, triggering Automated Applicant Matching immediately so suitable applicants are identified and prepared for consultant review.
+                  Existing clients can use Hire Now to order staff at any time, and we will start searching straight away.
                 </p>
                 <p>
                   Applicants can apply for live vacancies and complete the screening and document process when contacted by our team.

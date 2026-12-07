@@ -171,10 +171,10 @@ export default function CyberSecurityITPolicyPage() {
             </div>
           </section>
 
-          {/* 6. Technology-Assisted Technology */}
+          {/* 6. Use of Technology */}
           <section className="csip-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              6. Technology-Assisted Technology
+              6. Use of Technology
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

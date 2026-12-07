@@ -183,10 +183,10 @@ export default function DataProtectionGdprPolicyPage() {
             </div>
           </section>
 
-          {/* 6. Technology-Assisted Compliance and Operations */}
+          {/* 6. Technology in Compliance and Operations */}
           <section className="gdpr-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              6. Technology-Assisted Compliance and Operations
+              6. Technology in Compliance and Operations
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

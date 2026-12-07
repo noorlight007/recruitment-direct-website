@@ -400,7 +400,7 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
         }
 
         .rduk-job-detail-page .back-link:hover {
-          color: #E5B93C !important;
+          color: #0A7CFF !important;
         }
 
         /* Unified Card styles matching job-card on search page */
@@ -537,13 +537,13 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
         }
 
         .rduk-job-detail-page .apply-now-btn {
-          background: linear-gradient(135deg, #F7D774 0%, #E5B93C 50%, #C99A1F 100%) !important;
+          background: linear-gradient(135deg, #3EB489 0%, #0A7CFF 50%, #0A7CFF 100%) !important;
           color: #111111 !important;
           text-decoration: none !important;
           font-weight: 800 !important;
           border-radius: 7px !important;
           padding: 13px 28px !important;
-          border: 1px solid #B8860B !important;
+          border: 1px solid #0A7CFF !important;
           white-space: nowrap !important;
           display: inline-flex !important;
           align-items: center !important;
@@ -554,7 +554,7 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
         }
 
         .rduk-job-detail-page .apply-now-btn:hover {
-          background: linear-gradient(135deg, #FFE08A 0%, #F4C542 50%, #D4A017 100%) !important;
+          background: linear-gradient(135deg, #3EB489 0%, #0A7CFF 50%, #0A7CFF 100%) !important;
           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
         }
 
@@ -749,7 +749,7 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
         }
 
         .rduk-job-detail-page .contact-link:hover {
-          color: #E5B93C !important;
+          color: #0A7CFF !important;
           text-decoration: underline !important;
         }
 
@@ -762,7 +762,7 @@ export default function JobDetailsClient({ initialJob = null }: { initialJob?: J
         }
 
         .rduk-job-detail-page .contact-link:hover .contact-icon {
-          color: #E5B93C !important;
+          color: #0A7CFF !important;
         }
 
         /* Mobile constraints and overrides */

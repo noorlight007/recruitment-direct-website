@@ -235,10 +235,10 @@ export default function RightToWorkPolicyPage() {
             </div>
           </section>
 
-          {/* Use of Technology-Assisted Compliance Workflows */}
+          {/* Use of Technology in Compliance Workflows */}
           <section className="rtw-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              Use of Technology-Assisted Compliance Workflows
+              Use of Technology in Compliance Workflows
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

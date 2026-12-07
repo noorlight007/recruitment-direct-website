@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/cookie-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Cookie Policy | Recruitment Direct UK",
     description: "Information on how Recruitment Direct UK uses cookies and tracking technologies to improve your website experience.",
     url: "https://rd1.co.uk/cookie-policy",

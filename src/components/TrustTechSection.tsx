@@ -129,7 +129,7 @@ export default function TrustTechSection() {
           <div className="logo-track">
             {/* Double the logos for infinite scroll effect */}
             {[...logos, ...logos].map((logo, idx) => (
-              <img key={idx} src={logo.src} alt={logo.alt} />
+              <img key={idx} src={logo.src} alt={logo.alt} loading="lazy" decoding="async" />
             ))}
           </div>
         </div>

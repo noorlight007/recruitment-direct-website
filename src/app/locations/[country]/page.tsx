@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
 import EmployerEnquiryLinks from "@/components/EmployerEnquiryLinks";
+import { titleCase } from "@/lib/titleCase";
 
 type CountryPageProps = {
   params: Promise<{
@@ -278,7 +279,7 @@ export default async function CountryLocationsPage({
                   <Link href="/locations" className="hover:text-white transition-colors">Locations</Link>
                 </li>
                 <span className="separator text-white/40">/</span>
-                <li className="current text-[#D4AF37] font-semibold capitalize">{countryName}</li>
+                <li className="current text-[#c9ced6] font-semibold capitalize">{countryName}</li>
               </ol>
             </nav>
 
@@ -292,16 +293,16 @@ export default async function CountryLocationsPage({
 
             {hubs.length > 0 && (
               <div className="mb-8 sm:mb-12">
-                <h2 className="text-xl sm:text-2xl font-bold text-[#D4AF37] mb-4 sm:mb-6">Major Recruitment Hubs</h2>
-                <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+                <h2 className="text-xl sm:text-2xl font-bold text-white mb-4 sm:mb-6">Major Recruitment Hubs</h2>
+                <div className={`grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 ${hubs.length % 3 === 0 ? "lg:grid-cols-3" : hubs.length % 4 === 0 ? "lg:grid-cols-4" : "lg:grid-cols-2"}`}>
                   {hubs.map((hub) => (
                     <Link
                       key={hub.slug}
                       href={hub.path}
-                      className="p-4 sm:p-6 bg-white/5 border border-white/10 rounded-xl hover:border-[#D4AF37]/50 hover:bg-white/10 transition-all block"
+                      className="p-4 sm:p-6 bg-white/5 border border-white/10 rounded-xl hover:border-[#0A7CFF]/50 hover:bg-white/10 transition-all flex flex-col justify-center h-full"
                     >
-                      <h3 className="text-sm sm:text-lg font-bold text-white mb-1 sm:mb-2">Recruitment Agency in {hub.city}</h3>
-                      <p className="text-[10px] sm:text-xs text-white/60">View local roles and services</p>
+                      <h3 className="no-override text-base sm:text-lg font-bold text-white mb-1 sm:mb-2">{hub.city}</h3>
+                      <p className="text-xs sm:text-sm text-white/60">Recruitment agency in {hub.city} &rarr;</p>
                     </Link>
                   ))}
                 </div>
@@ -316,7 +317,7 @@ export default async function CountryLocationsPage({
                     <Link
                       key={spoke.slug}
                       href={spoke.path}
-                      className="p-2.5 sm:p-3 bg-white/5 border border-white/10 rounded-lg hover:text-[#D4AF37] hover:border-[#D4AF37]/30 transition-all text-xs sm:text-sm block text-center sm:text-left"
+                      className="p-2.5 sm:p-3 bg-white/5 border border-white/10 rounded-lg hover:text-[#0A7CFF] hover:border-[#0A7CFF]/30 transition-all text-xs sm:text-sm block text-center sm:text-left"
                     >
                       {spoke.city}
                     </Link>
@@ -330,7 +331,7 @@ export default async function CountryLocationsPage({
               <div className="space-y-5">
                 {faqs.map((f) => (
                   <div key={f.question}>
-                    <h3 className="text-base sm:text-lg font-semibold text-white">{f.question}</h3>
+                    <h3 className="text-base sm:text-lg font-semibold text-white">{titleCase(f.question)}</h3>
                     <p className="text-white/70 leading-relaxed mt-1">{f.answer}</p>
                   </div>
                 ))}

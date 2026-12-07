@@ -3,6 +3,7 @@ import { Inter, Poppins, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/providers";
 import ButtonEffects from "@/components/ButtonEffects";
+import ScrollReveal from "@/components/ScrollReveal";
 import CookieBanner from "@/components/CookieBanner";
 import SiteBreadcrumbSchema from "@/components/SiteBreadcrumbSchema";
 
@@ -59,16 +60,24 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Logo drive-in plays on the first page of a visit only */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "try{if(sessionStorage.getItem('rd-logo')){document.documentElement.classList.add('rd-logo-seen')}else{sessionStorage.setItem('rd-logo','1')}}catch(e){}",
+          }}
+        />
       </head>
       <body
         className={`${inter.variable} ${poppins.variable} ${openSans.variable} antialiased`}
       >
+        <div className="rd-scroll-progress" aria-hidden="true" />
         <SiteBreadcrumbSchema />
         <Providers>
           {children}
           <ButtonEffects />
+          <ScrollReveal />
           <CookieBanner />
         </Providers>
       </body>

@@ -147,7 +147,7 @@ export const policies: PolicyItem[] = [
     category: "Data Protection & Privacy",
     status: "live",
     summary:
-      "How call data, candidate records and platform access are secured for our automation screening and recruitment tools — complements our Cyber Essentials accreditation.",
+      "How call data, candidate records and platform access are secured for our screening and recruitment systems — complements our Cyber Essentials accreditation.",
     effectiveDate: "11 June 2026",
     href: "/security",
     keywords: ["cyber essentials", "data security", "encryption", "platform security", "infosec"],

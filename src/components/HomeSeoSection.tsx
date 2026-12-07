@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/titleCase";
 import Link from "next/link";
 import EmployerEnquiryLinks from "./EmployerEnquiryLinks";
 
@@ -73,7 +74,7 @@ export default function HomeSeoSection() {
         </div>
         <div className="grid md:grid-cols-2 gap-10 mt-10">
           <div>
-            <h3 className="font-heading text-xl font-bold mb-3">Recruitment across Scotland and the UK</h3>
+            <h3 className="font-heading text-xl font-bold mb-3">Recruitment Across Scotland and the UK</h3>
             <ul className="flex flex-wrap gap-2 list-none p-0 m-0">
               {SCOTTISH_HUBS.map((c) => (
                 <li key={c.slug}>
@@ -103,7 +104,7 @@ export default function HomeSeoSection() {
             </ul>
           </div>
           <div>
-            <h3 className="font-heading text-xl font-bold mb-3">Sectors we cover</h3>
+            <h3 className="font-heading text-xl font-bold mb-3">Sectors We Cover</h3>
             <ul className="flex flex-wrap gap-2 list-none p-0 m-0">
               {SECTOR_LINKS.map((s) => (
                 <li key={s.href}>
@@ -120,11 +121,11 @@ export default function HomeSeoSection() {
         </div>
 
         <div className="mt-12">
-          <h3 className="font-heading text-xl md:text-2xl font-bold mb-4">Frequently asked questions</h3>
+          <h3 className="font-heading text-xl md:text-2xl font-bold mb-4">Frequently Asked Questions</h3>
           <div className="space-y-5 max-w-4xl">
             {HOME_FAQS.map((f) => (
               <div key={f.question}>
-                <h4 className="font-semibold text-lg">{f.question}</h4>
+                <h4 className="font-semibold text-lg">{titleCase(f.question)}</h4>
                 <p className="text-gray-700 leading-relaxed mt-1">{f.answer}</p>
               </div>
             ))}

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { escapeHtml } from '@/lib/mailer';
 
 // ---------------------------------------------------------------------------
 // Find Staff enquiry endpoint.
@@ -105,22 +106,27 @@ export async function POST(request: Request) {
     .filter(Boolean)
     .join('\n');
 
+  // Escape everything the visitor typed before it goes into the HTML email.
+  const h = Object.fromEntries(
+    Object.entries(enquiry).map(([k, v]) => [k, escapeHtml(v)]),
+  ) as typeof enquiry;
+
   const html = `
     <h2 style="font-family:system-ui,sans-serif;color:#1e1e1e;margin:0 0 16px">
       New staffing enquiry
     </h2>
     <table style="font-family:system-ui,sans-serif;font-size:15px;border-collapse:collapse">
-      ${row('Sector', enquiry.sector)}
-      ${row('Position', enquiry.position)}
-      ${row('Location', enquiry.location)}
-      ${row('How many', enquiry.quantity)}
-      ${row('When', enquiry.urgency)}
+      ${row('Sector', h.sector)}
+      ${row('Position', h.position)}
+      ${row('Location', h.location)}
+      ${row('How many', h.quantity)}
+      ${row('When', h.urgency)}
       <tr><td colspan="2" style="padding:10px 0"><hr style="border:0;border-top:1px solid #dedede"></td></tr>
-      ${row('Name', enquiry.name)}
-      ${row('Company', enquiry.company)}
-      ${enquiry.website ? row('Website', enquiry.website) : ''}
-      ${enquiry.phone ? row('Phone', `<a href="tel:${enquiry.phone}">${enquiry.phone}</a>`) : ''}
-      ${enquiry.email ? row('Email', `<a href="mailto:${enquiry.email}">${enquiry.email}</a>`) : ''}
+      ${row('Name', h.name)}
+      ${row('Company', h.company)}
+      ${h.website ? row('Website', h.website) : ''}
+      ${h.phone ? row('Phone', `<a href="tel:${h.phone}">${h.phone}</a>`) : ''}
+      ${h.email ? row('Email', `<a href="mailto:${h.email}">${h.email}</a>`) : ''}
     </table>
   `;
 

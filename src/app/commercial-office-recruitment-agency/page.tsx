@@ -1,21 +1,9 @@
 import type { Metadata } from "next";
-import CommercialSectorPageClient from "./page-client";
+import SectorPage from "@/components/SectorPage";
+import { commercialOffice } from "@/data/sectorPages";
 
 const DESCRIPTION =
-  "Recruitment Direct UK supplies temporary, contract and permanent office administrators, receptionists, customer service, accounts and payroll staff across the UK.";
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  serviceType: "Commercial and office recruitment",
-  provider: {
-    "@type": "EmploymentAgency",
-    name: "Recruitment Direct UK Ltd",
-    url: "https://rd1.co.uk",
-  },
-  areaServed: "GB",
-  url: "https://rd1.co.uk/commercial-office-recruitment-agency",
-};
+  "Temporary, contract and permanent office administrators, receptionists, customer service, accounts and payroll staff across the UK from Recruitment Direct UK.";
 
 export const metadata: Metadata = {
   title: "Commercial & Office Recruitment Agency | RDUK",
@@ -49,10 +37,5 @@ export const metadata: Metadata = {
 };
 
 export default function CommercialSectorPage() {
-  return (
-    <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <CommercialSectorPageClient />
-    </>
-  );
+  return <SectorPage data={commercialOffice} />;
 }

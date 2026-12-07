@@ -35,15 +35,15 @@ function Hero() {
           </p>
 
           <p className="text-[15px] md:text-base text-foreground/70 leading-7 mb-4 max-w-3xl mx-auto">
-            Hire Now is Recruitment Direct UK Ltd’s 24/7 staffing request workflow, integrated with our CRM.
+            Hire Now is our online staffing request service, available 24 hours a day.
           </p>
 
           <p className="text-[15px] md:text-base text-foreground/70 leading-7 mb-4 max-w-3xl mx-auto">
-            It gives existing clients a faster way to order staff online at any time, while allowing new clients to submit staffing requirements and request a quote through the same process.
+            Existing clients can order staff online at any time, and new clients can send us a requirement and request a quote in the same place.
           </p>
 
           <p className="text-[15px] md:text-base text-foreground/70 leading-7 mb-8 max-w-3xl mx-auto">
-            Every Hire Now submission triggers Automated Applicant Matching 24/7, helping suitable applicants be identified before consultant review.
+            As soon as a request arrives, we start searching for suitable applicants so your consultant is ready to help.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mx-auto">
@@ -51,7 +51,7 @@ function Hero() {
               href="/hire-now-form?type=order"
               className="btn-ai-cta"
             >
-              Order staff (existing clients)
+              Order Staff (Existing Clients)
             </a>
 
             <a
@@ -59,7 +59,7 @@ function Hero() {
               data-employer-contact="web"
               className="btn-ai-cta"
             >
-              Request a staffing quote
+              Request a Staffing Quote
             </a>
           </div>
         </motion.div>
@@ -153,14 +153,14 @@ function FinalCTA() {
             href="/hire-now-form?type=order"
             className="btn-ai-cta"
           >
-            Order staff (existing clients)
+            Order Staff (Existing Clients)
           </a>
           <a
             href="/hire-now-form?type=quote"
             data-employer-contact="web"
             className="btn-ai-cta"
           >
-            Request a staffing quote
+            Request a Staffing Quote
           </a>
         </motion.div>
       </div>
@@ -184,15 +184,13 @@ export default function AIHireNowPage() {
             <div className="p-6 rounded-xl border border-primary/10 bg-primary/5">
               <h3 className="text-lg font-bold text-white mb-2">Existing Client – Order Now</h3>
               <p className="text-sm text-foreground/70 leading-relaxed">
-                Already work with RD1? Order staff online.
-                The order can include the role, location, start date, shift pattern, number of workers required, pay rate, required skills, tickets, licences, experience and any assignment details.
+                Already work with us? Order staff online with the role, location, start date, shift pattern, number of workers, pay rate and any tickets, licences or experience required.
               </p>
             </div>
             <div className="p-6 rounded-xl border border-primary/10 bg-primary/5">
               <h3 className="text-lg font-bold text-white mb-2">New Client – Quote Request</h3>
               <p className="text-sm text-foreground/70 leading-relaxed">
-                New to RD1? Share your staffing brief and request prices.
-                Once received, our consultant team reviews the requirement and contacts the client to confirm prices, terms, account setup and next steps before recruitment activity or placement is confirmed.
+                New to Recruitment Direct? Send us your staffing brief and we will call you to confirm rates, terms and account set-up before any work begins.
               </p>
             </div>
           </div>
@@ -201,24 +199,23 @@ export default function AIHireNowPage() {
         <SectionBlock title="How the Workflow Works">
           <ProcessFlow
             items={[
-              "Hire Now submitted",
-              "Client selects Existing Client – Order Now or New Client – Quote Request",
-              "JobAdder workflow is activated",
-              "Automated Applicant Matching triggers 24/7",
-              "Suitable applicants are identified",
-              "Consultant reviews matches and requirement",
-              "Applicants are contacted, submitted or an advert is placed",
-              "Placement is confirmed",
+              "You submit an order or quote request",
+              "Your requirement is logged with our team",
+              "We search our applicant database",
+              "Your consultant reviews the requirement",
+              "Suitable applicants are contacted and checked",
+              "Applicants are put forward or the role is advertised",
+              "The placement is confirmed with you",
             ]}
           />
         </SectionBlock>
 
-        <SectionBlock title="Automated Applicant Matching">
+        <SectionBlock title="Applicant Matching">
           <p className="max-w-3xl mx-auto">
-            Automated Applicant Matching matches the staffing requirement against applicant information held within the recruitment workflow.
+            We compare your requirement against the applicants on our database.
           </p>
           <p className="max-w-3xl mx-auto mt-2 font-medium">
-            This can include:
+            We look at:
           </p>
           <ListBlock
             items={[
@@ -233,16 +230,16 @@ export default function AIHireNowPage() {
             ]}
           />
           <p className="max-w-3xl mx-auto mt-4">
-            This identifies suitable Applicants earlier so consultants can review matches sooner.
+            This means your consultant has suitable people in mind from the start.
           </p>
         </SectionBlock>
 
         <SectionBlock title="Consultant Verified">
           <p className="max-w-3xl mx-auto">
-            Hire Now supports speed, but Recruitment Direct remains consultant-led.
+            Hire Now makes ordering quicker, but every placement is still handled by a consultant.
           </p>
           <p className="max-w-3xl mx-auto">
-            Our consultants review the staffing requirement, check applicant matches, confirm suitability and decide the next step before applicants are submitted or placements are confirmed.
+            Your consultant reviews the requirement, checks each applicant and decides who is put forward.
           </p>
           <p className="max-w-3xl mx-auto">
             Our consultants confirm prices, terms and account setup with new clients before work begins.
@@ -257,45 +254,45 @@ export default function AIHireNowPage() {
             Use Hire Now to book urgent shift cover, build project teams, arrange ongoing labour supply or fill permanent vacancies.
           </p>
           <p className="max-w-3xl mx-auto">
-            By connecting staffing requests directly into JobAdder and triggering Automated Applicant Matching, Hire Now helps Recruitment Direct respond faster and prepare suitable Applicants so consultants can review them.
+            Because your request reaches our team straight away, we can respond faster and have suitable applicants ready sooner.
           </p>
         </SectionBlock>
 
         <PremiumSplitSection
           title="Why Hire Now Works"
-          subtitle="Hire Now creates a faster and cleaner recruitment workflow by connecting staff requirements directly to applicant matching and consultant review."
+          subtitle="A quicker, clearer way to get the staff you need."
           items={[
             {
-              title: "24/7 staff order capture",
-              description: "Capture requirements around the clock, allowing teams to react outside of standard office hours.",
+              title: "Order at Any Time",
+              description: "Send us a requirement day or night, including weekends and outside office hours.",
             },
             {
-              title: "New client quote requests",
-              description: "Unified entry point allows prospects to request quick rate sheets and pricing structures.",
+              title: "Quotes for New Clients",
+              description: "New clients can request rates for a role in a few minutes.",
             },
             {
-              title: "Faster applicant identification",
-              description: "Automation parses and matches attributes instantly to build initial shortlists.",
+              title: "Faster Shortlists",
+              description: "We start searching for suitable applicants as soon as your request arrives.",
             },
             {
-              title: "Better role information capture",
-              description: "Structured workflows ensure all essential skills, licences, and start details are gathered upfront.",
+              title: "Clear Role Details",
+              description: "The form asks for the skills, licences and start details we need, so nothing is missed.",
             },
             {
-              title: "Consultant-reviewed matches",
-              description: "Consultants review each match before putting an Applicant forward.",
+              title: "Consultant Checked",
+              description: "A consultant reviews every applicant before they are put forward.",
             },
             {
-              title: "Quicker applicant contact",
-              description: "Immediate matching triggers notification channels to engage matching talent faster.",
+              title: "Quicker Applicant Contact",
+              description: "Suitable applicants are contacted promptly to confirm availability.",
             },
             {
-              title: "Faster advert placement where required",
-              description: "Integrated channels push unmatched vacancies to key search channels dynamically.",
+              title: "Advertising When Needed",
+              description: "If we need more applicants, we advertise the role without delay.",
             },
             {
-              title: "Clearer workflow from requirement to review",
-              description: "Centralized tracking provides absolute transparency from intake to final sign-off.",
+              title: "Kept Up to Date",
+              description: "Your consultant keeps you informed from the first request to the placement.",
             },
           ]}
         />

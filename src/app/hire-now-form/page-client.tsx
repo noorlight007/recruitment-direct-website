@@ -1385,7 +1385,7 @@ export default function AIHireNowFormPage() {
         }
 
         .placeholder-text {
-          color: #a6a6a6;
+          color: #6b6b6b;
         }
 
         .selected-value {

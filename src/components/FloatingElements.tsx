@@ -245,7 +245,7 @@ export default function FloatingElements() {
                   <h4 className="font-heading font-semibold text-navy-foreground text-sm">Steve</h4>
                   <p className="text-navy-foreground/60 text-xs">Recruitment Specialist</p>
                 </div>
-                <button onClick={() => setChatOpen(false)} className="text-navy-foreground/60 hover:text-navy-foreground">
+                <button onClick={() => setChatOpen(false)} aria-label="Close chat" className="text-navy-foreground/60 hover:text-navy-foreground">
                   <X className="w-5 h-5" />
                 </button>
               </div>
@@ -325,6 +325,7 @@ export default function FloatingElements() {
                 <button
                   onClick={() => handleSendMessage()}
                   disabled={isTyping}
+                  aria-label="Send message"
                   className="btn-metallic p-2 rounded-lg btn-icon"
                 >
                   <Send className="w-4 h-4" />
@@ -336,6 +337,8 @@ export default function FloatingElements() {
 
         <button
           onClick={() => setChatOpen(!chatOpen)}
+          aria-label={chatOpen ? "Close chat" : "Open chat"}
+          aria-expanded={chatOpen}
           className="w-6 h-6 rounded-full bg-navy flex items-center justify-center shadow-lg hover:scale-110 transition-transform rd-floating-trigger"
           style={{ animation: "pulse-glow 3s ease-in-out infinite" }}
         >

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/working-time-regulations-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Working Time Regulations Compliance Policy | RDUK",
     description:
       "How RD1 applies the Working Time Regulations 1998 to placed workers, including maximum hours, rest breaks and annual leave.",

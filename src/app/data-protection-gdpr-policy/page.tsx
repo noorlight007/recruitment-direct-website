@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/data-protection-gdpr-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Data Protection & GDPR Policy | Recruitment Direct UK",
     description: "Comprehensive data protection policy establishing UK GDPR compliance, data subject rights, and security measures.",
     url: "https://rd1.co.uk/data-protection-gdpr-policy",

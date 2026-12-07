@@ -4,13 +4,12 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import {
   Zap,
-  Bot,
+  ClipboardCheck,
   Layers,
   MapPin,
   ShieldCheck,
   Repeat,
   ArrowRight,
-  Sparkles,
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -19,48 +18,47 @@ import FloatingElements from "@/components/FloatingElements";
 const reasons = [
   {
     icon: Zap,
-    title: "Fast Response and Candidate Delivery",
+    title: "Fast Response",
     description:
-      "We respond immediately to staffing requirements, sourcing and submitting suitable candidates quickly to minimise disruption and keep operations running.",
+      "We act on staffing requests the same day and keep you updated, so shifts are covered and work keeps moving.",
   },
   {
-    icon: Bot,
-    title: "Technology-Assisted Screening and Automation",
+    icon: ClipboardCheck,
+    title: "Thorough Screening",
     description:
-      "We use technology-supported call technology and automation to contact applicants quickly, gather key information and streamline the recruitment process. This reduces admin time and speeds up candidate delivery.",
-    highlight: true,
+      "Every applicant is checked by a consultant for right to work, experience, tickets and references before we put them forward.",
   },
   {
     icon: Layers,
-    title: "Multi-Sector Recruitment Capability",
+    title: "Multi-Sector Expertise",
     description:
-      "We support organisations across construction, engineering, IT, healthcare, education and facilities management, providing access to a broad and adaptable workforce.",
+      "We recruit for construction, engineering, facilities management, healthcare, education, hospitality, IT and office roles.",
   },
   {
     icon: MapPin,
     title: "Scotland and UK Coverage",
     description:
-      "We operate across Scotland and the wider UK, with strong coverage across the Central Belt including Glasgow and Edinburgh, while supporting regional and national requirements.",
+      "From our head office in Linlithgow we cover the Central Belt, the rest of Scotland and sites across the UK.",
   },
   {
     icon: ShieldCheck,
-    title: "Reliable and Pre-Qualified Candidates",
+    title: "Reliable People",
     description:
-      "We focus on supplying candidates who are experienced, dependable and aligned to role requirements, improving performance and reducing hiring risk.",
+      "We supply experienced, dependable staff who match the role, which reduces turnover and the risk of a poor hire.",
   },
   {
     icon: Repeat,
-    title: "Temporary, Contract and Permanent Solutions",
+    title: "Temporary, Contract and Permanent",
     description:
-      "We provide temporary staffing, contract recruitment and permanent recruitment services, allowing organisations to scale their workforce based on operational needs.",
+      "Short-term cover, project contracts or permanent appointments, all handled by the same experienced team.",
   },
 ];
 
 const stats = [
-  { value: "24/7", label: "Technology-Assisted Response" },
+  { value: "2006", label: "Established" },
   { value: "9+", label: "Sectors Covered" },
   { value: "UK", label: "Wide Coverage" },
-  { value: "100%", label: "Pre-Qualified" },
+  { value: "REC", label: "Corporate Member" },
 ];
 
 export default function WhyChooseUsPage() {
@@ -93,8 +91,8 @@ export default function WhyChooseUsPage() {
             transition={{ delay: 0.1 }}
             className="subtitle text-foreground/70 max-w-3xl mx-auto"
           >
-            Faster hiring with automation. Verified by recruitment experts. Trusted
-            across Scotland and the UK.
+            Experienced consultants, thorough checks and dependable staff for
+            employers across Scotland and the UK since 2006.
           </motion.p>
 
           <motion.div
@@ -106,8 +104,8 @@ export default function WhyChooseUsPage() {
             {/* <a href="/contact" className="btn-ai-cta">
               Request Staff
             </a> */}
-            <Link href="/hire-now" className="btn-ai-cta">
-              Try Hire Now
+            <Link href="/find-staff" className="btn-ai-cta">
+              Request Staff
             </Link>
           </motion.div>
         </div>
@@ -144,11 +142,11 @@ export default function WhyChooseUsPage() {
             className="text-center mb-12"
           >
             <h2 className="font-sans font-semibold tracking-[-0.3px] text-white leading-[1.2] mb-6">
-              Built for speed, scale & reliability
+              Six Reasons to Work With Us
             </h2>
             <p className="subtitle text-foreground/70 max-w-2xl mx-auto">
-              Six reasons clients choose Recruitment Direct over traditional
-              agencies.
+              Why employers across Scotland and the UK return to Recruitment
+              Direct for their staffing.
             </p>
           </motion.div>
 
@@ -164,22 +162,9 @@ export default function WhyChooseUsPage() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: i * 0.07 }}
                   whileHover={{ y: -6 }}
-                  className={`relative group p-7 rounded-2xl border transition-all duration-300 ${
-                    reason.highlight
-                      ? "border-primary/40 bg-gradient-to-br from-primary/10 to-primary/5"
-                      : "border-primary/10 bg-background"
-                  }`}
-                  style={{
-                    boxShadow: reason.highlight
-                      ? "0 10px 40px hsla(217, 90%, 46%, 0.18)"
-                      : "0 2px 12px hsla(217, 90%, 46%, 0.06)",
-                  }}
+                  className="relative group p-7 rounded-2xl border transition-all duration-300 border-primary/10 bg-background h-full flex flex-col"
+                  style={{ boxShadow: "0 2px 12px hsla(217, 90%, 46%, 0.06)" }}
                 >
-                  {reason.highlight && (
-                    <div className="absolute -top-3 left-7 px-3 py-1 rounded-full bg-white text-primary-foreground text-xs font-base flex items-center gap-1">
-                      <Sparkles className="w-3 h-3" /> automation Edge
-                    </div>
-                  )}
 
                   <div
                     className="w-14 h-14 rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"
@@ -191,7 +176,7 @@ export default function WhyChooseUsPage() {
                     <Icon className="w-7 h-7 text-primary-foreground" />
                   </div>
 
-                  <h3 className="font-sans font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
+                  <h3 className="no-override font-sans font-semibold text-foreground text-xl leading-snug mb-3 group-hover:text-primary transition-colors">
                     {reason.title}
                   </h3>
 
@@ -220,18 +205,18 @@ export default function WhyChooseUsPage() {
             <div className="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-primary/20 blur-3xl pointer-events-none" />
             <div className="relative">
               <h2 className="font-sans font-semibold tracking-[-0.3px] text-white leading-[1.2] mb-6">
-                Ready to hire smarter, faster?
+                Ready to Discuss Your Staffing?
               </h2>
               <p className="text-foreground/70 mb-7 max-w-2xl mx-auto">
                 Speak to our team about your staffing requirements — temporary,
                 contract or permanent — across Scotland and the UK.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mx-auto">
-                <a href="/#contact" className="btn-ai-cta">
+                <a href="/find-staff" className="btn-ai-cta">
                   Request Staff
                 </a>
-                <a href="/#contact" className="btn-ai-cta">
-                  Book a Call
+                <a href="tel:+441324613198" data-employer-contact="phone" className="btn-ai-cta">
+                  Call 01324 613198
                 </a>
               </div>
             </div>

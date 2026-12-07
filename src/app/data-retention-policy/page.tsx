@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/data-retention-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Data Retention & Deletion Policy | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd retains, protects and deletes candidate, client and worker data in line with UK GDPR and the Data Protection Act 2018.",

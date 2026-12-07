@@ -186,7 +186,7 @@ export default function PermanentStaffPage() {
             <p>
               We also provide{" "}
               <Link
-                href="/temporary-staff-recruitment"
+                href="/temporary-staff"
                 className="text-primary hover:underline font-medium"
               >
                 temporary staffing services

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/screening-call-statement",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Applicant Screening Call Statement | RDUK",
     description: "Information statement explaining how technology-assisted applicant screening calls operate at Recruitment Direct UK.",
     url: "https://rd1.co.uk/screening-call-statement",

@@ -41,7 +41,7 @@ export function buildLocationFaqs(loc: LocationData): Faq[] {
     {
       question: `How quickly can you supply temporary staff in ${loc.name}?`,
       answer:
-        `We operate 24/7 with technology-supported applicant screening, so sourcing for ` +
+        `We take requests at any time, so sourcing for ` +
         `${loc.name} vacancies starts as soon as requirements are confirmed. ` +
         `Candidates local to ${loc.name} can often start within 24 hours.`,
     },

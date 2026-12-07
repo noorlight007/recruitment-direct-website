@@ -46,12 +46,12 @@ export default function SecurityPage() {
 
         .security-page-content .btn-gold {
           color: #161616 !important;
-          background: linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%) !important;
-          border: 2px solid #f7d98a !important;
+          background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+          border: 2px solid #3EB489 !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.7),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.35),
-            0 8px 18px rgba(184, 134, 11, 0.25) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.35),
+            0 8px 18px rgba(10, 124, 255, 0.25) !important;
           transition: all 0.25s ease !important;
           font-weight: 800 !important;
           font-size: 16px !important;
@@ -77,8 +77,8 @@ export default function SecurityPage() {
           filter: brightness(1.15) !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.8),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.4),
-            0 10px 22px rgba(184, 134, 11, 0.38) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.4),
+            0 10px 22px rgba(10, 124, 255, 0.38) !important;
           transform: translateY(-2px) !important;
         }
 
@@ -121,8 +121,8 @@ export default function SecurityPage() {
         }
 
         .security-page-content .bg-gold-light {
-          background: linear-gradient(135deg, rgba(246, 215, 125, 0.08) 0%, rgba(200, 149, 40, 0.04) 100%);
-          border: 1px solid rgba(200, 149, 40, 0.15);
+          background: linear-gradient(135deg, rgba(62, 180, 137, 0.08) 0%, rgba(10, 124, 255, 0.04) 100%);
+          border: 1px solid rgba(10, 124, 255, 0.15);
         }
 
         .security-page-content .bg-gray-soft {
@@ -184,7 +184,7 @@ export default function SecurityPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Security is built into the process by supporting:
+                  Security Is Built into the Process by Supporting:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -218,7 +218,7 @@ export default function SecurityPage() {
                 className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  This can include:
+                  This Can Include:
                 </h3>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
                   {[
@@ -274,8 +274,8 @@ export default function SecurityPage() {
                 viewport={{ once: true }}
                 className="bg-gray-soft p-8 rounded-2xl"
               >
-                <div className="w-12 h-12 rounded-xl bg-[#c89528]/10 flex items-center justify-center mb-6">
-                  <ShieldCheck className="w-6 h-6 text-[#8a6417]" />
+                <div className="w-12 h-12 rounded-xl bg-[#0A7CFF]/10 flex items-center justify-center mb-6">
+                  <ShieldCheck className="w-6 h-6 text-[#0B63CE]" />
                 </div>
                 <h3 className="text-2xl font-bold mb-4 font-heading">
                   GDPR-Aware Recruitment Process
@@ -286,7 +286,7 @@ export default function SecurityPage() {
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    GDPR-related workflow support includes:
+                    GDPR-Related Workflow Support Includes:
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -316,8 +316,8 @@ export default function SecurityPage() {
                 viewport={{ once: true }}
                 className="bg-gray-soft p-8 rounded-2xl"
               >
-                <div className="w-12 h-12 rounded-xl bg-[#c89528]/10 flex items-center justify-center mb-6">
-                  <Scale className="w-6 h-6 text-[#8a6417]" />
+                <div className="w-12 h-12 rounded-xl bg-[#0A7CFF]/10 flex items-center justify-center mb-6">
+                  <Scale className="w-6 h-6 text-[#0B63CE]" />
                 </div>
                 <h3 className="text-2xl font-bold mb-4 font-heading">
                   Automated AWR Compliance Support
@@ -328,7 +328,7 @@ export default function SecurityPage() {
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    AWR workflow support can include:
+                    AWR Workflow Support Can Include:
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -375,7 +375,7 @@ export default function SecurityPage() {
                   This supports faster document processing while keeping consultant and compliance review in place.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark">
-                  Automated document checking support can help with:
+                  Automated Document Checking Support Can Help With:
                 </h4>
                 <ul className="space-y-2 text-sm font-medium">
                   <li className="flex items-center gap-2">• Document status visibility & missing prompts</li>
@@ -404,7 +404,7 @@ export default function SecurityPage() {
                   CRM integration helps ensure information is stored, updated and reviewed in one place rather than spread across disconnected messages or manual records.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark">
-                  CRM-based workflows support:
+                  CRM-Based Workflows Support:
                 </h4>
                 <ul className="space-y-2 text-sm font-medium">
                   <li className="flex items-center gap-2">• Applicant record & staffing order updates</li>
@@ -422,7 +422,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
-        {/* Consultant-Led, Technology-Assisted */}
+        {/* Consultant-Led Recruitment */}
         <section className="py-20 bg-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -432,16 +432,16 @@ export default function SecurityPage() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
               >
-                <div className="w-12 h-12 rounded-xl bg-[#c89528]/10 flex items-center justify-center mb-6">
-                  <UserCheck className="w-6 h-6 text-[#8a6417]" />
+                <div className="w-12 h-12 rounded-xl bg-[#0A7CFF]/10 flex items-center justify-center mb-6">
+                  <UserCheck className="w-6 h-6 text-[#0B63CE]" />
                 </div>
                 <h2 className="text-3xl font-bold font-heading mb-4 text-[#121212]">
-                  Consultant-Led, Technology-Assisted
+                  Consultant-Led Recruitment
                 </h2>
                 <p className="text-base text-muted-dark leading-relaxed">
                   Automated tools are used to improve speed, organisation and consistency across recruitment workflows.
                   It supports applicant matching, communication, screening, document collection, compliance organisation and CRM updates.
-                  However, Automation does not replace consultant judgement.
+                  However, automation does not replace consultant judgement.
                 </p>
               </motion.div>
 
@@ -452,7 +452,7 @@ export default function SecurityPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Our consultants remain responsible for:
+                  Our Consultants Remain Responsible For:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -484,9 +484,9 @@ export default function SecurityPage() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
             >
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#f6d77d]/20 border border-[#c89528]/30 mb-6">
-                <Cpu className="w-4 h-4 text-[#8a6417]" />
-                <span className="text-sm font-bold uppercase tracking-wider text-[#8a6417]">Ethics & Control</span>
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#3EB489]/20 border border-[#0A7CFF]/30 mb-6">
+                <Cpu className="w-4 h-4 text-[#0B63CE]" />
+                <span className="text-sm font-bold uppercase tracking-wider text-[#555555]">Ethics & Control</span>
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
@@ -498,7 +498,7 @@ export default function SecurityPage() {
                   RDUK uses technology-assisted tools to improve recruitment efficiency, but the process remains controlled and human-reviewed.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark text-center">
-                  Our approach to responsible automation includes:
+                  Our Approach to Responsible Automation Includes:
                 </h4>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto text-left">
                   {[
@@ -511,7 +511,7 @@ export default function SecurityPage() {
                     "Supporting applicants and clients with faster communication",
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-sm font-medium">
-                      <CheckCircle className="w-4 h-4 text-[#8a6417] mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-[#0B63CE] mt-0.5 flex-shrink-0" />
                       <span>{item}</span>
                     </li>
                   ))}

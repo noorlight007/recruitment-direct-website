@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/environmental-carbon-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Environmental & Carbon Policy | Recruitment Direct UK",
     description: "Our environmental management policy, ISO 14001 alignment, and carbon reduction measures across UK recruitment operations.",
     url: "https://rd1.co.uk/environmental-carbon-policy",

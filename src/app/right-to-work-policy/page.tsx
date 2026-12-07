@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/right-to-work-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Right to Work & Immigration Policy | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd checks and verifies every candidate's right to work in the UK, in line with Home Office guidance.",

@@ -7,11 +7,12 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ArrowRight, CheckCircle2, Star, Shield, HardHat } from "lucide-react";
+import { titleCase } from "@/lib/titleCase";
 
 // Helper component for standard checklist items
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
   <li className="text-slate-600 text-[16.5px] mb-2.5 relative pl-7 leading-[1.6] list-none">
-    <span className="absolute left-0 text-[#C99A1F] font-black text-lg">✓</span>
+    <span className="absolute left-0 text-[#c9ced6] font-black text-lg">✓</span>
     {children}
   </li>
 );
@@ -46,11 +47,11 @@ export default function ConstructionAgencyPage() {
     },
     {
       question: "How does Hire Now work?",
-      answer: "Submit your staffing requirement online 24 hours a day. automation searches our candidate database before one of our recruitment consultants reviews your vacancy and contacts you to discuss your recruitment requirements."
+      answer: "Submit your staffing requirement online 24 hours a day. We search our candidate database before one of our recruitment consultants reviews your vacancy and contacts you to discuss your recruitment requirements."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has supported construction businesses with experienced recruitment consultants, technology-supported candidate search, consultant verified candidates and nationwide recruitment coverage across the UK and Republic of Ireland."
+      answer: "Since 2006, Recruitment Direct UK Ltd has supported construction businesses with experienced recruitment consultants, a well-maintained candidate database, consultant verified candidates and nationwide recruitment coverage across the UK and Republic of Ireland."
     }
   ];
 
@@ -67,12 +68,13 @@ export default function ConstructionAgencyPage() {
           <div className="lg:col-span-8">
             {/* Hero Section */}
             <section className="mb-6">
-              <span className="inline-block mb-3 px-3 py-1 bg-amber-50 text-[#C99A1F] border border-amber-200/50 rounded-full text-xs font-semibold uppercase tracking-wider">
+              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#0A0A0A] border border-[#3EB489]/40 rounded-full text-xs font-semibold uppercase tracking-wider">
                 Trusted Construction Recruitment Since 2006
               </span>
 
               <h1 className="text-black text-[38px] md:text-[54px] font-extrabold leading-[1.15] tracking-[-0.02em] mb-4">
-                Construction Recruitment Agency UK | Temporary & Permanent Staff
+                Construction Recruitment Agency UK
+                <span className="block mt-3 text-[22px] md:text-[28px] font-bold text-[#555555] tracking-normal">Temporary & Permanent Staff</span>
               </h1>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
@@ -188,8 +190,8 @@ export default function ConstructionAgencyPage() {
                   <p className="text-slate-600 text-sm leading-relaxed">We recruit permanent construction professionals across management, engineering, trades, technical and commercial disciplines.</p>
                 </div>
                 <div className="p-5 bg-white border border-slate-100 rounded-xl shadow-sm">
-                  <h3 className="text-black font-bold text-base mb-1.5">Technology-Assisted Candidate Skill Search</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">automation helps identify suitable candidates 24/7 from our database, while every shortlisted applicant is reviewed by one of our experienced recruitment consultants before being presented to your business.</p>
+                  <h3 className="text-black font-bold text-base mb-1.5">Fast Candidate Search</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed">We search our database for suitable candidates, and every shortlisted applicant is reviewed by one of our experienced recruitment consultants before being presented to your business.</p>
                 </div>
               </div>
             </section>
@@ -337,7 +339,7 @@ export default function ConstructionAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                Whether you require a single construction professional or a complete workforce, we combine experienced recruitment consultants with technology-supported candidate search to identify suitable candidates efficiently. Every shortlisted applicant is reviewed by a recruitment consultant before submission, ensuring quality remains at the centre of every recruitment campaign.
+                Whether you require a single construction professional or a complete workforce, we combine experienced recruitment consultants with a well-maintained candidate database to identify suitable candidates efficiently. Every shortlisted applicant is reviewed by a recruitment consultant before submission, ensuring quality remains at the centre of every recruitment campaign.
               </p>
             </section>
 
@@ -413,8 +415,8 @@ export default function ConstructionAgencyPage() {
                   <p className="text-slate-600 text-sm leading-relaxed">Every shortlisted applicant is reviewed by one of our recruitment consultants before submission, helping maintain quality throughout the recruitment process.</p>
                 </div>
                 <div>
-                  <h4 className="text-black font-bold text-base mb-1.5">Technology-Assisted Candidate Search</h4>
-                  <p className="text-slate-600 text-sm leading-relaxed">automation technology helps identify suitable candidates faster from our database, allowing our consultants to respond quickly while retaining human oversight throughout the recruitment process.</p>
+                  <h4 className="text-black font-bold text-base mb-1.5">Fast Candidate Search</h4>
+                  <p className="text-slate-600 text-sm leading-relaxed">Our candidate database helps us identify suitable candidates quickly, allowing our consultants to respond quickly while retaining human oversight throughout the recruitment process.</p>
                 </div>
                 <div>
                   <h4 className="text-black font-bold text-base mb-1.5">UK & Republic of Ireland Coverage</h4>
@@ -569,13 +571,13 @@ export default function ConstructionAgencyPage() {
               </h2>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-6">
-                Recruitment Direct UK Ltd combines experienced recruitment consultants with technology-supported candidate search to help construction businesses recruit skilled professionals quickly across the UK and Republic of Ireland.
+                Recruitment Direct UK Ltd combines experienced recruitment consultants with a well-maintained candidate database to help construction businesses recruit skilled professionals quickly across the UK and Republic of Ireland.
               </p>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                 {[
                   { num: "1", desc: "Submit your vacancy using Hire Now or contact our recruitment team." },
-                  { num: "2", desc: "automation searches our candidate database to identify suitable construction professionals." },
+                  { num: "2", desc: "We search our candidate database to identify suitable construction professionals." },
                   { num: "3", desc: "A recruitment consultant reviews your vacancy, confirms your requirements and refines the search." },
                   { num: "4", desc: "Suitable candidates are screened and every shortlisted applicant is consultant verified before submission." },
                   { num: "5", desc: "Candidate CVs are presented for interview or immediate placement." },
@@ -643,13 +645,14 @@ export default function ConstructionAgencyPage() {
                     >
                       <button
                         onClick={() => toggleFaq(index)}
-                        className="w-full flex justify-between items-center text-left py-2 group focus:outline-none !bg-gradient-to-r from-black/80 to-[#3c3c3c]"
+                        className="rd-faq-toggle group"
+                        aria-expanded={isOpen}
                       >
-                        <span className="font-bold text-white text-[17px] group-hover:text-[#ffffff]/80 transition-colors">
-                          {faq.question}
+                        <span className="font-bold text-[#121212] text-[17px] leading-snug">
+                          {titleCase(faq.question)}
                         </span>
                         <ChevronDown
-                          className={`w-5 h-5 text-white transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
+                          className={`w-5 h-5 flex-shrink-0 text-[#0B63CE] transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
                             }`}
                         />
                       </button>
@@ -676,12 +679,12 @@ export default function ConstructionAgencyPage() {
           </div>
 
           {/* Sidebar */}
-          <div className="lg:col-span-4 space-y-8">
+          <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-28 lg:self-start">
             <div className="bg-gradient-to-r from-black/80 to-[#3c3c3c] text-white p-6 rounded-2xl shadow-md border border-slate-200 mt-0 lg:mt-6">
-              <HardHat className="text-[#F7D774] w-10 h-10 mb-4" />
+              <HardHat className="text-[#3EB489] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. automation screens our database to match qualified construction workers in minutes.
+                Submit staffing requests 24/7 and a consultant will come back to you with qualified construction workers.
               </p>
               <div className="flex justify-center">
                 <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>
@@ -694,15 +697,15 @@ export default function ConstructionAgencyPage() {
               <h3 className="text-slate-800 text-lg font-bold mb-4">Why Choose RD?</h3>
               <div className="space-y-4">
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Consultant reviewed, verified candidates</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Strict compliance & reference checking</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Supplying UK contractors since 2006</span>
                 </div>
               </div>
@@ -712,19 +715,19 @@ export default function ConstructionAgencyPage() {
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
               <h3 className="text-slate-800 text-lg font-bold mb-4">Related Sector Agencies & Locations</h3>
               <div className="space-y-3 text-sm">
-                <Link href="/renewable-energy-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/renewable-energy-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Renewable Energy Recruitment
                 </Link>
-                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Engineering Recruitment
                 </Link>
-                <Link href="/locations/scotland/falkirk" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/locations/scotland/falkirk" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Recruitment Agency Falkirk
                 </Link>
-                <Link href="/" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Home
                 </Link>
-                <Link href="/#sectors" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/#sectors" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → All Sectors We Support
                 </Link>
               </div>

@@ -6,10 +6,15 @@ import FloatingElements from "@/components/FloatingElements";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import Image from "next/image";
+import { Fragment } from "react";
 import stevenImg from "../../public/images/steven.webp";
 import nicolaImg from "../../public/images/nicola.webp";
 import oliaImg from "../../public/images/olia.webp";
 import { getSectorHref } from "@/lib/sectors";
+import LazyMount from "@/components/LazyMount";
+import StatsBand from "@/components/StatsBand";
+
+const HERO_WORDS = ["UK", "Staffing", "You", "Can", "Rely", "On"];
 
 const UKCoverageMap = dynamic(() => import("@/components/UKCoverageMap"), {
   ssr: false,
@@ -110,20 +115,20 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             width: 100% !important;
             text-align: center !important;
             justify-content: center !important;
-            border-radius: 8px !important;
+            border-radius: 999px !important;
             text-transform: uppercase !important;
             display: flex !important;
             align-items: center !important;
           }
           .rd-hero .rd-btn-outline {
             color: #121212 !important;
-            border: 2px solid #d8ad48 !important;
+            border: 2px solid #0A0A0A !important;
             background: transparent !important;
           }
           .rd-hero .rd-btn-outline:hover {
-            background: rgba(216, 173, 72, 0.1) !important;
-            border-color: #f6d77d !important;
-            color: #b8860b !important;
+            background: transparent !important;
+            border-color: #5EEBB4 !important;
+            color: #121212 !important;
           }
           .rd-sector-card {
             aspect-ratio: 3 / 2 !important;
@@ -243,14 +248,27 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* HERO */}
           <section className="rd-hero">
             <div className="rd-overlay"></div>
+            <svg className="rd-hero-art" viewBox="0 0 1440 650" preserveAspectRatio="none" aria-hidden="true">
+              <path className="rd-art-line rd-art-blue" pathLength={100} d="M-40 520 C 240 420, 420 600, 720 470 S 1180 300, 1480 380" />
+              <path className="rd-art-line rd-art-mint" pathLength={100} d="M-40 560 C 280 470, 460 640, 760 510 S 1200 350, 1480 430" />
+              <path className="rd-art-line rd-art-red" pathLength={100} d="M-40 600 C 320 520, 500 680, 800 550 S 1220 400, 1480 480" />
+            </svg>
             <div className="rd-container relative z-10 w-full">
               <div className="rd-hero-inner">
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
-                  <h1 className="standard-h1 text-center lg:text-left w-full !text-[#121212]">
-                    UK staffing you can rely on
+                  <h1 className="standard-h1 rd-kinetic text-center lg:text-left w-full !text-[#121212]">
+                    {HERO_WORDS.map((w, i) => (
+                      <Fragment key={w + i}>
+                        <span className="rd-word">
+                          <span style={{ animationDelay: `${0.05 + i * 0.05}s` }}>{w}</span>
+                        </span>
+                        {i < HERO_WORDS.length - 1 ? " " : null}
+                      </Fragment>
+                    ))}
                   </h1>
+                  <p className="rd-hero-sub">Temporary, Contract and Permanent Staff Across the UK</p>
                   <p className="standard-body-p text-center lg:text-left !text-[#686868] mt-2">
-                    Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check Applicants’ suitability and qualifications before putting them forward.
+                    Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check every applicant’s experience and qualifications before putting them forward.
                   </p>
 
                   <div className="rd-button-grid">
@@ -258,42 +276,44 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                       <Link href="/find-staff" className="rd-btn rd-btn-gold standard-cta-btn">Request Staff</Link>
                     </div>
                     <div className="rd-hero-btn-col">
-                      <a href="tel:+441324613198" data-employer-contact="phone" className="rd-btn rd-btn-outline standard-cta-btn">
-                        Call 01324 613198
-                      </a>
+                      <Link href="/job-search" className="rd-btn rd-btn-outline standard-cta-btn">
+                        Search Jobs
+                      </Link>
                     </div>
                   </div>
                 </div>
 
-                <figure className="mx-auto w-full max-w-md">
-                  <Image
-                    src={stevenImg}
-                    alt="Steven Peddie, Director of Recruitment Direct UK"
-                    placeholder="blur"
-                    sizes="(max-width: 480px) 100vw, 448px"
-                    preload
-                    className="h-auto w-full rounded-xl object-cover"
-                  />
-                  <figcaption className="mt-3 text-center text-sm text-neutral-700">
-                    <strong className="text-neutral-900">Steven Peddie</strong> · Director
-                  </figcaption>
-                </figure>
+                <div className="rd-hero-visual mx-auto w-full max-w-md">
+                <figure className="rd-hero-photo mx-auto w-full max-w-md">
+                    <Image
+                      src={stevenImg}
+                      alt="Steven Peddie, Director of Recruitment Direct UK"
+                      placeholder="blur"
+                      sizes="(max-width: 480px) 100vw, 448px"
+                      preload
+                      className="h-auto w-full rounded-xl object-cover"
+                    />
+                    <figcaption className="mt-3 text-center text-sm text-neutral-700">
+                      <strong className="text-neutral-900">Steven Peddie</strong> · Director
+                    </figcaption>
+                  </figure>
+                  <div className="rd-hero-chip rd-chip-1" aria-hidden="true"><strong>Since 2006</strong><span>Supplying UK Employers</span></div>
+                  <div className="rd-hero-chip rd-chip-2" aria-hidden="true"><strong>REC Member</strong><span>ISO 9001 Certified</span></div>
+                  <div className="rd-hero-chip rd-chip-3" aria-hidden="true"><strong>24/7</strong><span>Online Staff Ordering</span></div>
+                </div>
               </div>
             </div>
           </section>
 
-          {/* TRUST BAR */}
-          <section className="rd-trust">
-            <div className="rd-container rd-trust-grid">
-              <div>Framework-approved supplier</div>
-              <div>Constructionline Gold</div>
-              <div>REC Corporate Member</div>
-              <div>ISO 9001 certified</div>
-            </div>
-          </section>
+          {/* FIGURES + ACCREDITATIONS */}
+          <StatsBand />
 
-          {/* NATIONWIDE COVERAGE MAP */}
-          <UKCoverageMap />
+          {/* NATIONWIDE COVERAGE MAP (mounted only when scrolled near, so Mapbox JS stays off the initial load) */}
+          <div className="rd-map-slot">
+            <LazyMount minHeight={0}>
+            <UKCoverageMap />
+          </LazyMount>
+          </div>
 
           {/* SECTORS */}
           <section className="rd-sectors standard-section" id="sectors">
@@ -373,53 +393,53 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* TEAM PAGE */}
           <section className="rd-team-page">
             <section className="process standard-section">
-              <h2 className="standard-h1">OUR RECRUITMENT PROCESS</h2>
+              <h2 className="standard-h1">Our Recruitment Process</h2>
 
               <div className="process-flow">
-                <div>Hiring brief<br />agreed</div>
+                <div>Hiring Brief<br />Agreed</div>
                 <span>→</span>
-                <div>Applicants<br />sourced</div>
+                <div>Applicants<br />Sourced</div>
                 <span>→</span>
-                <div>Consultant<br />screening</div>
+                <div>Consultant<br />Screening</div>
                 <span>→</span>
-                <div>Qualifications<br />verified</div>
+                <div>Qualifications<br />Verified</div>
                 <span>→</span>
-                <div>Compliance<br />checked</div>
+                <div>Compliance<br />Checked</div>
                 <span>→</span>
-                <div>Shortlist<br />shared</div>
+                <div>Shortlist<br />Shared</div>
               </div>
             </section>
 
             <section className="benefits standard-section">
-              <h2 className="standard-h1">WHY CLIENTS CHOOSE RECRUITMENT DIRECT</h2>
+              <h2 className="standard-h1">Why Clients Choose Recruitment Direct</h2>
 
               <div className="benefit-grid">
                 <div className="benefit-card standard-card">
-                  <h3>Flexible staffing</h3>
-                  <p className="standard-body-p">Book shift cover, build a project team or brief us on a permanent hire.</p>
+                  <h3>Flexible Staffing</h3>
+                  <p className="standard-body-p">Shift cover, project teams and permanent hires, arranged through one point of contact.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
-                  <h3>Consultant checks</h3>
-                  <p className="standard-body-p">Our team checks that experience and qualifications match your role.</p>
+                  <h3>Checked Applicants</h3>
+                  <p className="standard-body-p">Every applicant’s experience, tickets and qualifications are checked against your role.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
                   <h3>Digital Timesheets</h3>
-                  <p className="standard-body-p">Remote approvals with reduced paperwork.</p>
+                  <p className="standard-body-p">Approve hours online, with less paperwork and fewer invoice queries.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
-                  <h3>Technology that supports the team</h3>
-                  <p className="standard-body-p">Recruitment technology helps us find and contact Applicants sooner. A consultant reviews who is put forward.</p>
+                  <h3>Trusted Since 2006</h3>
+                  <p className="standard-body-p">Twenty years of supplying staff to employers across Scotland and the UK.</p>
                 </div>
               </div>
             </section>
 
             <section className="team standard-section">
               <div className="team-intro">
-                <h2 className="standard-h1">YOUR RECRUITMENT TEAM</h2>
-                <p className="standard-body-p">Meet the people supporting clients and applicants every day.</p>
+                <h2 className="standard-h1">Your Recruitment Team</h2>
+                <p className="standard-body-p">The people looking after our clients and applicants every day.</p>
               </div>
 
               <div className="team-card standard-card">
@@ -446,26 +466,26 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                 <div>
                   <h3>Olia</h3>
                   <span>Consultant</span>
-                  <p className="standard-body-p">Applicant support and vacancy fulfilment.</p>
+                  <p className="standard-body-p">Applicant support and filling client vacancies.</p>
                 </div>
               </div>
             </section>
 
             <section className="contact-strip">
               <div>
-                <span>CALL US</span>
+                <span>Call Us</span>
                 <a href="tel:+441324613198" data-employer-contact="phone" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>01324 613198</strong>
                 </a>
               </div>
               <div>
-                <span>WHATSAPP</span>
+                <span>WhatsApp</span>
                 <a href="https://wa.me/447590882626" data-employer-contact="whatsapp" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>Start Conversation</strong>
                 </a>
               </div>
               <div>
-                <span>EMAIL US</span>
+                <span>Email Us</span>
                 <a href="mailto:sales@rd1.co.uk" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>sales@rd1.co.uk</strong>
                 </a>
@@ -480,10 +500,10 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           --rd-dark: #111111;
           --rd-white: #ffffff;
           --rd-offwhite: #f8f6f1;
-          --rd-gold: #c89528;
-          --rd-gold-light: #f6d77d;
-          --rd-gold-dark: #8a6417;
-          --rd-border: #f7d98a;
+          --rd-gold: #5EEBB4;
+          --rd-gold-light: #5EEBB4;
+          --rd-gold-dark: #0B63CE;
+          --rd-border: #5EEBB4;
           --rd-text: #171717;
           --rd-muted: #555555;
         }
@@ -861,31 +881,36 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                 Trusted by businesses across the UK.
               </p>
 
+              <div className="rd-testimonial-grid">
               <div className="rd-testimonial-card standard-card">
-                <div className="rd-quote-mark">“</div>
+                <div className="rd-quote-mark" aria-hidden="true">“</div>
                 <p className="standard-body-p">
-                  “Professional, responsive and reliable. Recruitment Direct consistently delivers quality personnel when we need them.”
+                  Professional, responsive and reliable. Recruitment Direct consistently delivers quality personnel when we need them.
                 </p>
                 <div className="rd-card-line"></div>
-                <h3>John Henderson, Project Director — Civil Engineering</h3>
+                <p className="rd-testimonial-name">John Henderson</p>
+                <p className="rd-testimonial-role">Project Director, Civil Engineering</p>
               </div>
 
               <div className="rd-testimonial-card standard-card">
-                <div className="rd-quote-mark">“</div>
+                <div className="rd-quote-mark" aria-hidden="true">“</div>
                 <p className="standard-body-p">
-                  “A trusted recruitment partner that understands our industry and always provides an excellent service.”
+                  A trusted recruitment partner that understands our industry and always provides an excellent service.
                 </p>
                 <div className="rd-card-line"></div>
-                <h3>Adam Kowalski, Operations Manager — Manufacturing</h3>
+                <p className="rd-testimonial-name">Adam Kowalski</p>
+                <p className="rd-testimonial-role">Operations Manager, Manufacturing</p>
               </div>
 
               <div className="rd-testimonial-card standard-card">
-                <div className="rd-quote-mark">“</div>
+                <div className="rd-quote-mark" aria-hidden="true">“</div>
                 <p className="standard-body-p">
-                  “Easy to work with, highly responsive and committed to delivering results.”
+                  Easy to work with, highly responsive and committed to delivering results.
                 </p>
                 <div className="rd-card-line"></div>
-                <h3>Marcus Carter, Logistics &amp; Fleet Director — Logistics</h3>
+                <p className="rd-testimonial-name">Marcus Carter</p>
+                <p className="rd-testimonial-role">Logistics &amp; Fleet Director</p>
+              </div>
               </div>
             </div>
           </section>
@@ -895,7 +920,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
         :root {
           --rd-black: #111111;
           --rd-grey: #646464;
-          --rd-brass: #c8a24a;
+          --rd-brass: #5EEBB4;
           --rd-border: #e8e8e8;
           --rd-white: #ffffff;
         }
@@ -1022,11 +1047,102 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             </div>
 
             <div className="rd-contact-buttons">
-              <a href="/hire-now" className="rd-btn rd-btn-gold">HIRE NOW</a>
+              <a href="/hire-now" className="rd-btn rd-btn-gold">Hire Now</a>
               <a href="/place-enquiry" className="rd-btn rd-btn-gold">PLACE ENQUIRY</a>
             </div>
           </div>
         </section> */}
+
+          <style dangerouslySetInnerHTML={{
+            __html: `
+        /* Layout tidy-up: consistent headings, equal boxes, symmetrical rows */
+        @media (min-width: 1024px) {
+          .rd-hero h1.standard-h1, .rd-hero .standard-body-p { text-align: left !important; }
+        }
+        .rd-team-page .process h2,
+        .rd-team-page .benefits h2,
+        .rd-team-page .team-intro h2,
+        .rd-testimonials-section .rd-testimonials-container h2 {
+          font-size: clamp(28px, 3.4vw, 42px) !important;
+          line-height: 1.2 !important;
+          font-weight: 800 !important;
+          text-transform: none !important;
+          letter-spacing: -0.02em !important;
+        }
+        .rd-team-page .benefit-card {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: center !important;
+          justify-content: flex-start !important;
+          text-align: center !important;
+          height: 100% !important;
+          min-height: 0 !important;
+          padding: 32px 24px !important;
+        }
+        .rd-team-page .benefit-card h3 {
+          font-size: 20px !important;
+          line-height: 1.25 !important;
+          font-weight: 800 !important;
+          white-space: nowrap;
+          margin: 0 0 14px !important;
+          min-height: 0 !important;
+        }
+        .rd-team-page .benefit-card p { font-size: 16px !important; line-height: 1.6 !important; }
+        .rd-team-page .process-flow div { font-size: 16px !important; line-height: 1.35 !important; }
+        @media (min-width: 1101px) {
+          .rd-team-page .team {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 65px 0 !important;
+            align-items: stretch !important;
+          }
+          .rd-team-page .team-intro { align-self: center; }
+        }
+        .rd-team-page .team-card { height: 100% !important; align-items: stretch !important; }
+        .rd-team-page .team-card img { height: 100% !important; min-height: 300px !important; }
+        .rd-team-page .team-card > div { display: flex; flex-direction: column; justify-content: flex-start; }
+        @media (min-width: 1101px) { .rd-team-page .team-intro { text-align: left; } }
+        .rd-team-page .team-card h3 { font-size: 26px !important; line-height: 1.2 !important; }
+        .rd-team-page .team-card span { font-size: 16px !important; }
+        .rd-testimonials-section .rd-testimonials-container { max-width: 1180px !important; }
+        .rd-testimonial-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 24px;
+          align-items: stretch;
+        }
+        .rd-testimonials-section .rd-testimonial-card {
+          display: flex !important;
+          flex-direction: column !important;
+          height: 100% !important;
+          margin: 0 !important;
+          padding: 32px 28px !important;
+        }
+        .rd-testimonials-section .rd-testimonial-card p.standard-body-p {
+          font-size: 17px !important;
+          line-height: 1.6 !important;
+          font-style: italic;
+          flex: 1 1 auto;
+        }
+        .rd-testimonials-section .rd-testimonial-card p.rd-testimonial-name {
+          font-size: 17px !important;
+          font-weight: 700 !important;
+          font-style: normal;
+          color: #111111 !important;
+          margin: 0 !important;
+          line-height: 1.4 !important;
+        }
+        .rd-testimonials-section .rd-testimonial-card p.rd-testimonial-role {
+          font-size: 15px !important;
+          font-style: normal !important;
+          color: #646464 !important;
+          margin: 2px 0 0 !important;
+          line-height: 1.4 !important;
+        }
+        @media (max-width: 900px) {
+          .rd-testimonial-grid { grid-template-columns: 1fr; }
+        }
+        ` }} />
         </main>
 
         {/* Previous all sections from components folder */}
@@ -1076,7 +1192,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .gold{
-          color:#d8a126;
+          color:#0A7CFF;
       }
 
       .hero-points{
@@ -1093,7 +1209,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
 
       .hero-points li::before{
           content:"✓";
-          color:#d8a126;
+          color:#0A7CFF;
           margin-right:12px;
       }
 
@@ -1111,7 +1227,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .btn-gold{
-          background:#d8a126;
+          background:#0A7CFF;
           color:#ffffff;
           padding:20px 42px;
           border-radius:10px;
@@ -1121,7 +1237,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .btn-outline{
-          border:2px solid #d8a126;
+          border:2px solid #0A7CFF;
           color:#1b1b1b;
           padding:20px 42px;
           border-radius:10px;
@@ -1162,7 +1278,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           left:45px;
           z-index:2;
           color:#ffffff;
-          border-left:3px solid #d8a126;
+          border-left:3px solid #0A7CFF;
           padding-left:16px;
       }
 
@@ -1172,7 +1288,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .hero-overlay span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:20px;
           font-weight:700;
       }
@@ -1223,7 +1339,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .flow-card span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:44px;
           font-weight:800;
       }
@@ -1296,7 +1412,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .consultant-info span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:22px;
           font-weight:700;
       }

@@ -30,7 +30,7 @@ const aiFeatures = [
   },
   {
     title: "Ask Steve Widget",
-    description: "An interactive, intelligent chat assistant built on our proprietary database to answer candidate questions and screen applications in real time.",
+    description: "Answers common candidate questions at any hour and passes every application to our consultants for review.",
     link: "#",
     icon: Bot,
     isTrigger: true,
@@ -76,9 +76,9 @@ export default function AIRecruitmentPageClient() {
             {...fadeUp}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6"
           >
-            <Sparkles className="w-4 h-4 text-[#D4AF37]" />
+            <Sparkles className="w-4 h-4 text-[#0A7CFF]" />
             <span className="text-sm font-semibold text-primary">
-              Technology-Assisted Sourcing &amp; Screening
+              Sourcing &amp; Screening
             </span>
           </motion.div>
 
@@ -126,14 +126,14 @@ export default function AIRecruitmentPageClient() {
                 {feature.isTrigger ? (
                   <button
                     onClick={triggerAiSteve}
-                    className="inline-flex items-center text-sm font-semibold text-[#D4AF37] hover:text-white transition-colors cursor-pointer text-left"
+                    className="inline-flex items-center text-sm font-semibold text-[#0A7CFF] hover:text-white transition-colors cursor-pointer text-left"
                   >
                     Open Steve Chat &rarr;
                   </button>
                 ) : (
                   <Link
                     href={feature.link}
-                    className="inline-flex items-center text-sm font-semibold text-[#D4AF37] hover:text-white transition-colors"
+                    className="inline-flex items-center text-sm font-semibold text-[#0A7CFF] hover:text-white transition-colors"
                   >
                     Explore {feature.title.split(" ")[0]} &rarr;
                   </Link>
@@ -166,7 +166,7 @@ export default function AIRecruitmentPageClient() {
               >
                 <div>
                   <h4 className="text-lg font-bold text-white mb-2">{statement.title}</h4>
-                  <p className="text-white/50 text-xs leading-relaxed mb-4">{statement.description}</p>
+                  <p className="text-white/75 text-xs leading-relaxed mb-4">{statement.description}</p>
                 </div>
                 <Link
                   href={statement.link}

@@ -8,11 +8,12 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ArrowRight, CheckCircle2, Star, Shield, Cpu } from "lucide-react";
+import { titleCase } from "@/lib/titleCase";
 
 // Helper component for standard checklist items
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
   <li className="text-slate-600 text-[16.5px] mb-2.5 relative pl-7 leading-[1.6] list-none">
-    <span className="absolute left-0 text-[#C99A1F] font-black text-lg">✓</span>
+    <span className="absolute left-0 text-[#c9ced6] font-black text-lg">✓</span>
     {children}
   </li>
 );
@@ -47,11 +48,11 @@ export default function ITTechSectorPageClient() {
     },
     {
       question: "How does Hire Now work?",
-      answer: "Submit your IT staffing requirements online 24/7. automation searches our database before a dedicated recruitment consultant reviews the vacancy details and contacts you to discuss candidate matches."
+      answer: "Submit your IT staffing requirements online 24/7. We search our database before a dedicated recruitment consultant reviews the vacancy details and contacts you to discuss candidate matches."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has delivered reliable, compliant staffing. We combine technology-supported search with comprehensive human verification to supply skilled, verified IT staff when you need them."
+      answer: "Since 2006, Recruitment Direct UK Ltd has delivered reliable, compliant staffing. We combine a well-maintained candidate database with thorough consultant checks to supply skilled, verified IT staff when you need them."
     }
   ];
 
@@ -68,12 +69,13 @@ export default function ITTechSectorPageClient() {
           <div className="lg:col-span-8">
             {/* Hero Section */}
             <section className="mb-6">
-              <span className="inline-block mb-3 px-3 py-1 bg-amber-50 text-[#C99A1F] border border-amber-200/50 rounded-full text-xs font-semibold uppercase tracking-wider">
+              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#c9ced6] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
                 IT & Tech Recruitment
               </span>
 
               <h1 className="text-black text-[38px] md:text-[54px] font-extrabold leading-[1.15] tracking-[-0.02em] mb-4">
-                IT & Technology Professionals | IT Recruitment Agency
+                IT Recruitment Agency UK
+                <span className="block mt-3 text-[22px] md:text-[28px] font-bold text-[#555555] tracking-normal">IT & Technology Professionals</span>
               </h1>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
@@ -85,7 +87,7 @@ export default function ITTechSectorPageClient() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you require contract cover for specific digital projects or permanent team members, we combine technical recruitment expertise with technology-supported database searches to identify suitable staff quickly, with every shortlisted candidate reviewed and human verified by our consultants.
+                Whether you require contract cover for specific digital projects or permanent team members, we combine technical recruitment expertise with a well-maintained candidate database to identify suitable staff quickly, with every shortlisted candidate reviewed and human verified by our consultants.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
@@ -129,7 +131,7 @@ export default function ITTechSectorPageClient() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                We understand that speed and technical accuracy are critical in IT. Our automation recruitment technology monitors candidate availability 24/7, enabling our experienced consultants to present verified, compliant professionals to meet project requirements quickly.
+                We understand that speed and technical accuracy are critical in IT. We keep track of candidate availability, enabling our experienced consultants to present verified, compliant professionals to meet project requirements quickly.
               </p>
             </section>
 
@@ -172,7 +174,7 @@ export default function ITTechSectorPageClient() {
               </h2>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-6">
-                We design our services around the requirements of modern technology teams. We combine technical vetting with automation database search to ensure project delivery standards are consistently maintained.
+                We design our services around the requirements of modern technology teams. We combine technical vetting with careful database searching to ensure project delivery standards are consistently maintained.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -189,8 +191,8 @@ export default function ITTechSectorPageClient() {
                   <p className="text-slate-600 text-sm leading-relaxed">Connecting technology groups with qualified permanent professionals, from helpdesk engineers to IT project and program managers.</p>
                 </div>
                 <div className="p-5 bg-white border border-slate-100 rounded-xl shadow-sm">
-                  <h3 className="text-black font-bold text-base mb-1.5">Technology-Assisted Sourcing</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">automation screens availability and matches candidate qualifications to role requirements, before a consultant reviews and verifies each selection.</p>
+                  <h3 className="text-black font-bold text-base mb-1.5">Fast Candidate Search</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed">We check availability and match candidate qualifications to role requirements, before a consultant reviews and verifies each selection.</p>
                 </div>
               </div>
             </section>
@@ -319,13 +321,14 @@ export default function ITTechSectorPageClient() {
                     >
                       <button
                         onClick={() => toggleFaq(index)}
-                        className="w-full flex justify-between items-center text-left py-2 group focus:outline-none !bg-gradient-to-r from-black/80 to-[#3c3c3c]"
+                        className="rd-faq-toggle group"
+                        aria-expanded={isOpen}
                       >
-                        <span className="font-bold text-white text-[17px] group-hover:text-[#ffffff]/80 transition-colors">
-                          {faq.question}
+                        <span className="font-bold text-[#121212] text-[17px] leading-snug">
+                          {titleCase(faq.question)}
                         </span>
                         <ChevronDown
-                          className={`w-5 h-5 text-white transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
+                          className={`w-5 h-5 flex-shrink-0 text-[#0B63CE] transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
                             }`}
                         />
                       </button>
@@ -352,12 +355,12 @@ export default function ITTechSectorPageClient() {
           </div>
 
           {/* Sidebar */}
-          <div className="lg:col-span-4 space-y-8">
+          <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-28 lg:self-start">
             <div className="bg-gradient-to-r from-black/80 to-[#3c3c3c] text-white p-6 rounded-2xl shadow-md border border-slate-200 mt-0 lg:mt-6">
-              <Cpu className="text-[#F7D774] w-10 h-10 mb-4" />
+              <Cpu className="text-[#3EB489] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Tech Staff?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. automation screens our database to match qualified IT and software professionals in minutes.
+                Submit staffing requests 24/7 and a consultant will come back to you with qualified IT and software professionals.
               </p>
               <div className="flex justify-center">
                 <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>
@@ -370,15 +373,15 @@ export default function ITTechSectorPageClient() {
               <h3 className="text-slate-800 text-lg font-bold mb-4">Why Choose RD?</h3>
               <div className="space-y-4">
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Consultant reviewed, verified candidates</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Full technical & certification checks</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Contract & permanent ready</span>
                 </div>
               </div>
@@ -388,13 +391,13 @@ export default function ITTechSectorPageClient() {
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
               <h3 className="text-slate-800 text-lg font-bold mb-4">Related Sector Agencies</h3>
               <div className="space-y-3 text-sm">
-                <Link href="/commercial-office-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/commercial-office-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Commercial & Office Recruitment
                 </Link>
-                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Engineering Recruitment
                 </Link>
-                <Link href="/construction-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/construction-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Construction Recruitment
                 </Link>
               </div>

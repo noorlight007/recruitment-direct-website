@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/awr-compliance-statement",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "AWR Compliance Statement | Recruitment Direct UK",
     description:
       "Recruitment Direct UK Ltd's compliance with the Agency Workers Regulations 2010, covering day-one rights and equal treatment after 12 weeks.",

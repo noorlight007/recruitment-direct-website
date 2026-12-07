@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Policies & Compliance | Recruitment Direct UK",
     description:
       "Every policy and compliance statement covering how Recruitment Direct UK operates, in one searchable hub.",

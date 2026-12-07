@@ -208,9 +208,8 @@ export const civilEngineering: SectorPageData = {
 
   title: 'Civil Engineering Recruitment Agency | Groundworks Staff',
   metaDescription:
-    'Civil engineering recruitment agency supplying groundworkers, site ' +
-    'engineers, plant operators and project staff across the UK. Temporary, ' +
-    'contract and permanent.',
+    'Civil engineering recruitment agency for groundworkers, site engineers, ' +
+    'plant operators and project staff across the UK. Temporary or permanent.',
   h1: 'Civil Engineering Recruitment Agency',
 
   intro: [
@@ -371,7 +370,143 @@ export const civilEngineering: SectorPageData = {
   ],
 };
 
-export const NEW_SECTOR_PAGES = [facilitiesManagement, civilEngineering];
+// ---------------------------------------------------------------------------
+// COMMERCIAL & OFFICE
+// ---------------------------------------------------------------------------
+
+export const commercialOffice: SectorPageData = {
+  slug: 'commercial-office',
+  name: 'Commercial & Office',
+  path: '/commercial-office-recruitment-agency',
+
+  title: 'Commercial & Office Recruitment Agency | RDUK',
+  metaDescription:
+    'Recruitment Direct UK supplies temporary, contract and permanent office administrators, receptionists, customer service, accounts and payroll staff across the UK.',
+  h1: 'Commercial & Office Recruitment Agency',
+
+  intro: [
+    'Recruitment Direct UK supplies temporary, contract and permanent office staff ' +
+      'to employers across Scotland and the rest of the UK. We recruit for ' +
+      'administration, reception, customer service, accounts, payroll and office ' +
+      'management roles.',
+    'Tell us the role, the hours, the start date and the systems your team uses. ' +
+      'Your consultant will discuss the right candidates, availability and rates with you.',
+    'Every candidate is Right to Work checked and their experience and references ' +
+      'are confirmed before they are put forward.',
+  ],
+
+  roleGroups: [
+    {
+      heading: 'Administration and Reception',
+      roles: [
+        'Office administrators',
+        'Receptionists',
+        'Data entry clerks',
+        'Personal assistants',
+        'Team secretaries',
+        'Office juniors',
+      ],
+    },
+    {
+      heading: 'Customer Service and Sales',
+      roles: [
+        'Customer service advisers',
+        'Call centre agents',
+        'Sales administrators',
+        'Account coordinators',
+        'Sales executives',
+      ],
+    },
+    {
+      heading: 'Finance and Office Management',
+      roles: [
+        'Accounts assistants',
+        'Purchase and sales ledger clerks',
+        'Payroll administrators',
+        'Credit controllers',
+        'Office managers',
+        'HR administrators',
+      ],
+    },
+  ],
+
+  servedHeading: 'Businesses We Support',
+  served: [
+    {
+      title: 'Construction and Engineering Firms',
+      body: 'Site and head office administrators, estimators’ assistants and ' +
+        'accounts staff who understand project-based businesses.',
+    },
+    {
+      title: 'Facilities and Property Companies',
+      body: 'Helpdesk, scheduling and contract administration staff for ' +
+        'multi-site and managed property portfolios.',
+    },
+    {
+      title: 'Public Sector and Education',
+      body: 'Administrative and reception staff for councils, schools and ' +
+        'colleges, with PVG or DBS checks arranged where required.',
+    },
+    {
+      title: 'Logistics and Distribution',
+      body: 'Transport planners, traffic office and customer service staff for ' +
+        'depots and distribution centres.',
+    },
+    {
+      title: 'Professional Services',
+      body: 'Receptionists, secretaries and office managers for professional ' +
+        'and commercial offices.',
+    },
+    {
+      title: 'Small and Growing Businesses',
+      body: 'Flexible temporary cover and permanent hires for teams without ' +
+        'an in-house recruiter.',
+    },
+  ],
+
+  complianceHeading: 'Compliance and Accreditation',
+  compliance: [
+    'Right to Work verification on every candidate before submission',
+    'References and employment history confirmed',
+    'PVG, Disclosure Scotland or DBS checks where the role requires',
+    'ISO 9001:2015 certified quality management',
+    'Cyber Essentials certified',
+    'REC corporate member',
+  ],
+
+  faqs: [
+    {
+      question: 'Can you supply temporary office staff at short notice?',
+      answer:
+        'Yes. For holiday, sickness or busy periods we can often supply ' +
+        'temporary administrators, receptionists and customer service staff ' +
+        'within 24 to 48 hours, depending on location and the skills required.',
+    },
+    {
+      question: 'Do you recruit permanent office staff?',
+      answer:
+        'Yes. We recruit permanent administrators, accounts staff, payroll ' +
+        'administrators and office managers. Your consultant will agree the ' +
+        'brief with you, shortlist suitable candidates and arrange interviews.',
+    },
+    {
+      question: 'Which areas do you cover?',
+      answer:
+        'We cover Glasgow, Edinburgh, Falkirk, Stirling, Livingston, Aberdeen, ' +
+        'Dundee and the rest of Scotland from our office in Linlithgow, and we ' +
+        'also recruit across England, Wales and Northern Ireland.',
+    },
+    {
+      question: 'How do I request office staff?',
+      answer:
+        'Call 01324 613198, email sales@rd1.co.uk or send your requirement ' +
+        'through our online request form. A consultant will contact you to ' +
+        'confirm the details, rates and start date.',
+    },
+  ],
+};
+
+export const NEW_SECTOR_PAGES = [facilitiesManagement, civilEngineering, commercialOffice];
 
 export const getSectorPage = (slug: string) =>
   NEW_SECTOR_PAGES.find((s) => s.slug === slug);

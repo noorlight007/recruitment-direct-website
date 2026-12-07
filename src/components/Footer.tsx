@@ -79,15 +79,15 @@ export default function Footer() {
       items: [
         { name: "Framework & Tender Compliance", link: "/framework-and-tender-compliance" },
         { name: "Modern Slavery Policy", link: "/modern-slavery-policy" },
-        { name: "Equality & Diversity Policy", link: "/equality-diversity-policy" },
+        { name: "Equality & Diversity Policy", link: "/equality-diversity-inclusion-policy" },
         { name: "Anti-Harassment & Sexual Harassment Policy", link: "/anti-harassment-sexual-harassment-policy" },
         { name: "Health & Safety Policy", link: "/health-safety-policy" },
         { name: "Lone Working Policy", link: "/lone-working-policy" },
         { name: "Risk Management Policy", link: "/risk-management-policy" },
         { name: "Supplier & Subcontractor Policy", link: "/supplier-subcontractor-due-diligence-policy" },
         { name: "Carbon Reduction Plan", link: "/carbon-reduction-plan" },
-        { name: "Environmental & Carbon Policy", link: "/environmental-carbon-policy" },
-        { name: "Anti-Bribery Policy", link: "/anti-bribery-policy" },
+        { name: "Environmental & Sustainability Policy", link: "/environmental-sustainability-policy" },
+        { name: "Anti-Bribery Policy", link: "/anti-bribery-corruption-policy" },
         { name: "Whistleblowing Policy", link: "/whistleblowing-policy" },
         { name: "Data Protection & GDPR Policy", link: "/data-protection-gdpr-policy" },
       ]
@@ -114,7 +114,7 @@ export default function Footer() {
         { name: "Human Review Policy", link: "/human-review-statement" },
         { name: "Screening Fairness & Bias Statement", link: "/bias-fairness-statement" },
         { name: "Hire Now Statement", link: "/hire-now-statement" },
-        { name: "Automated Screening Call Statement", link: "/screening-call-statement" },
+        { name: "Screening Call Statement", link: "/screening-call-statement" },
       ]
     },
     {
@@ -132,7 +132,7 @@ export default function Footer() {
       items: [
         { name: "National Minimum Wage & Holiday Pay Policy", link: "/national-minimum-wage-holiday-pay-policy" },
         { name: "Working Time Regulations Policy", link: "/working-time-regulations-policy" },
-        { name: "AWR Policy", link: "/awr-policy" },
+        { name: "AWR Policy", link: "/awr-compliance-statement" },
         { name: "Right to Work Policy", link: "/right-to-work-policy" },
         { name: "TUPE Policy", link: "/tupe-policy" },
         { name: "Umbrella Company Policy", link: "/umbrella-company-policy" },
@@ -211,6 +211,8 @@ export default function Footer() {
           backdrop-filter: blur(8px);
           -webkit-backdrop-filter: blur(8px);
           text-align: center;
+          display: flex;
+          flex-direction: column;
           transition: transform 0.25s ease, box-shadow 0.25s ease,
             border-color 0.25s ease;
         }
@@ -262,6 +264,7 @@ export default function Footer() {
           line-height: 1.3 !important;
         }
         .rd-card .rd-btn-wrap {
+          margin-top: auto;
           padding-top: 16px;
           border-top: 1px solid rgba(255, 255, 255, 0.08);
         }
@@ -631,6 +634,10 @@ export default function Footer() {
 
         /* Bottom legal */
         .rd-footer-bottom {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: center !important;
+          justify-content: center !important;
           margin-top: 48px;
           padding-top: 24px;
           border-top: 1px solid rgba(255,255,255,0.18);
@@ -833,14 +840,14 @@ export default function Footer() {
             {/* Constructionline Gold */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/compliance/constructionline-gold.png"
                   alt="Constructionline Gold"
                   width="180"
                   height="92"
                 />
               </div>
-              <h3>Constructionline Gold</h3>
+              <h3 className="no-override">Constructionline Gold</h3>
               <p className="rd-sub">Gold Member</p>
               <p className="rd-num">1324569</p>
               <div className="rd-btn-wrap">
@@ -860,14 +867,14 @@ export default function Footer() {
             {/* Cyber Essentials */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/compliance/cyber-essentials.png"
                   alt="Cyber Essentials"
                   width="180"
                   height="92"
                 />
               </div>
-              <h3>Cyber <br className="rd-desktop-br" />Essentials</h3>
+              <h3 className="no-override">Cyber Essentials</h3>
               <p className="rd-sub">Certified</p>
               <p className="rd-num">4686a995</p>
               <div className="rd-btn-wrap">
@@ -887,9 +894,9 @@ export default function Footer() {
             {/* ISO 9001:2015 */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img src="/assets/compliance/cqs-iso9001.png" alt="ISO 9001:2015" width="180" height="92" />
+                <img loading="lazy" decoding="async" src="/assets/compliance/cqs-iso9001.png" alt="ISO 9001:2015" width="180" height="92" />
               </div>
-              <h3>ISO <br className="rd-desktop-br" />9001:2015</h3>
+              <h3 className="no-override">ISO 9001:2015</h3>
               <p className="rd-sub">Quality Management</p>
               <p className="rd-num">GB2006088</p>
               <div className="rd-btn-wrap">
@@ -909,9 +916,9 @@ export default function Footer() {
             {/* REC Membership */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img src="/rec_logo_new.png" alt="REC Membership" width="180" height="92" />
+                <img loading="lazy" decoding="async" src="/assets/compliance/rec-member.png" alt="REC Corporate Member logo" width="180" height="60" />
               </div>
-              <h3>REC <br className="rd-desktop-br" />Membership</h3>
+              <h3 className="no-override">REC Membership</h3>
               <p className="rd-sub">Corporate Member</p>
               <p className="rd-num">00207320</p>
               <div className="rd-btn-wrap">
@@ -983,8 +990,8 @@ export default function Footer() {
                       </div>
                     </button>
                     <div className={`footer-col-links ${openMobileSections.aiPlatform ? "open" : ""}`}>
-                      <a href="/hire-now">HIRE NOW</a>
-                      <a href="/screening-call-statement">Automated Screening Call</a>
+                      <a href="/hire-now">Hire Now</a>
+                      <a href="/screening-call-statement">Screening Call Statement</a>
                       <a href="/integrations">Integrations</a>
                       <a href="/security">Security</a>
                       <a href="/accreditations">Accreditations</a>
@@ -1072,12 +1079,12 @@ export default function Footer() {
                           </svg>
                         </a>
                         <a href="https://www.linkedin.com/company/recruitment-direct/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:opacity-80 transition-opacity">
-                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#222222]">
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#0A66C2]">
                             <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                           </svg>
                         </a>
                         <a href="https://www.facebook.com/recruitmentdirect/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="hover:opacity-80 transition-opacity">
-                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#222222]">
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#1877F2]">
                             <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                           </svg>
                         </a>
@@ -1100,8 +1107,7 @@ export default function Footer() {
                       </div>
 
                       <div>
-                        <h3>Ask Steve</h3>
-                        <p className="rd-live"><span></span> Live Now</p>
+                        <h3 className="no-override">Ask Steve</h3>
                         <p className="rd-ai-text text-white">Instant answers.</p>
                       </div>
                     </div>
@@ -1123,7 +1129,7 @@ export default function Footer() {
 
                     <Link
                       href="/find-staff"
-                      className="btn btn-primary btn-saas w-full mt-3 !justify-between cursor-pointer !bg-[#d3a94a] hover:!bg-[#b88e3a] border-none font-bold text-center flex items-center justify-between text-white"
+                      className="btn btn-primary btn-saas w-full mt-3 !justify-between cursor-pointer !bg-[#0A7CFF] hover:!bg-[#0A7CFF] border-none font-bold text-center flex items-center justify-between text-white"
                     >
                       <span className="rd-ai-btn-text">Find Staff</span>
                       <b className="rd-ai-btn-arrow">→</b>
@@ -1145,7 +1151,7 @@ export default function Footer() {
                   <div className="text-xs sm:text-sm text-[#CFCFCB] leading-relaxed">
                     Registered Office: Herkimer House, Mill Road Industrial Estate, Linlithgow, EH49 7SF
                   </div>
-                  <div className="mt-2 max-w-3xl text-xs text-white/40 font-normal italic leading-relaxed">
+                  <div className="mt-2 max-w-3xl text-xs text-white/70 font-normal italic leading-relaxed">
                     Recruitment Direct UK Ltd acts as an employment agency for permanent vacancies and an employment business for temporary and contract roles.
                   </div>
                 </div>
@@ -1160,7 +1166,7 @@ export default function Footer() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800">
           <DialogHeader className="sr-only">
-            <DialogTitle>Automated Screening Call Demo</DialogTitle>
+            <DialogTitle>Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

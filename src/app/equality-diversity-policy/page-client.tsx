@@ -207,10 +207,10 @@ export default function EqualityDiversityPolicyPage() {
             </div>
           </section>
 
-          {/* 7. Technology-Assisted Recruitment Processes */}
+          {/* 7. Technology in Recruitment Processes */}
           <section className="edi-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              7. Technology-Assisted Recruitment Processes
+              7. Technology in Recruitment Processes
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

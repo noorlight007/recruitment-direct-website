@@ -189,10 +189,10 @@ export default function AITransparencyStatementPage() {
             </div>
           </section>
 
-          {/* 7. Technology-Assisted GDPR Compliance */}
+          {/* 7. Technology in GDPR Compliance */}
           <section className="aits-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              7. Technology-Assisted GDPR Compliance
+              7. Technology in GDPR Compliance
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

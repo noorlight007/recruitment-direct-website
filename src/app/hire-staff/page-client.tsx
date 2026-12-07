@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
 import FindStaffForm from "@/components/FindStaffForm";
+import { titleCase } from "@/lib/titleCase";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -94,7 +95,7 @@ export default function HireStaffPage() {
                 <span className="text-white/60">Clients</span>
               </li>
               {/* <span className="separator text-white/40">/</span>
-              <li className="current text-[#D4AF37] font-semibold">Hire Staff</li> */}
+              <li className="current text-[#c9ced6] font-semibold">Hire Staff</li> */}
             </ol>
           </nav>
         </div>
@@ -111,18 +112,18 @@ export default function HireStaffPage() {
                 transition={{ duration: 0.5 }}
                 className="space-y-6"
               >
-                <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Hire Staff</span>
+                <span className="text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">Hire Staff</span>
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight">
                   Hire Staff UK-Wide
-                  <span className="text-[#d3a94a] block mt-2">Any Sector. Any Role. Fast.</span>
+                  <span className="text-[#c9ced6] block mt-2">Any Sector. Any Role. Fast.</span>
                 </h1>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
-                  From a x4 Pharmacist in Newcastle to 24 labourers in Liverpool — tell us who you need and we'll find them, fast. Backed by technology-supported screening, every candidate recruiter verified, and a UK-wide network built since 2006.
+                  From a single pharmacist in Newcastle to 24 labourers in Liverpool, tell us who you need and we will find them. Every candidate is checked by a consultant, backed by a UK-wide network built since 2006.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-2">
                   <button
                     onClick={scrollToForm}
-                    className="px-6 py-3.5 bg-[#d3a94a] text-slate-900 font-extrabold rounded-xl shadow-lg hover:bg-[#e6bb5c] transition-colors text-sm tracking-wide"
+                    className="px-6 py-3.5 bg-[#0A7CFF] text-slate-900 font-extrabold rounded-xl shadow-lg hover:bg-[#0A7CFF] transition-colors text-sm tracking-wide"
                   >
                     Find Staff Now
                   </button>
@@ -141,19 +142,19 @@ export default function HireStaffPage() {
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-300">
                     <div className="flex items-center gap-2">
-                      <span className="text-[9px] font-mono text-[#d3a94a] bg-[#d3a94a]/10 px-2 py-0.5 rounded">Healthcare</span>
+                      <span className="text-[9px] font-mono text-[#c9ced6] bg-[#0A7CFF]/10 px-2 py-0.5 rounded">Healthcare</span>
                       <span><strong>Pharmacist</strong> — Coventry</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-[9px] font-mono text-[#d3a94a] bg-[#d3a94a]/10 px-2 py-0.5 rounded">Facilities</span>
+                      <span className="text-[9px] font-mono text-[#c9ced6] bg-[#0A7CFF]/10 px-2 py-0.5 rounded">Facilities</span>
                       <span><strong>Facilities Manager</strong> — Durham</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-[9px] font-mono text-[#d3a94a] bg-[#d3a94a]/10 px-2 py-0.5 rounded">Construction</span>
+                      <span className="text-[9px] font-mono text-[#c9ced6] bg-[#0A7CFF]/10 px-2 py-0.5 rounded">Construction</span>
                       <span><strong>24× Labourers</strong> — Liverpool</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-[9px] font-mono text-[#d3a94a] bg-[#d3a94a]/10 px-2 py-0.5 rounded">Construction</span>
+                      <span className="text-[9px] font-mono text-[#c9ced6] bg-[#0A7CFF]/10 px-2 py-0.5 rounded">Construction</span>
                       <span><strong>ADT Operator</strong> — Inverness</span>
                     </div>
                   </div>
@@ -205,8 +206,8 @@ export default function HireStaffPage() {
         <section className="py-16 border-t border-white/5 bg-white/5">
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">How It Works</span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">From enquiry to shortlist, in minutes</h2>
+              <span className="text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">How It Works</span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">From Enquiry to Shortlist, in Minutes</h2>
               <p className="text-slate-400 text-sm sm:text-base mt-3">
                 No account setup, no lengthy forms — search a role or browse by sector, and select your preferred callback method.
               </p>
@@ -220,7 +221,7 @@ export default function HireStaffPage() {
                 { step: "04", title: "We get to work", desc: "Screened and compliance-checked Applicants, matched to your brief." }
               ].map((item) => (
                 <div key={item.step} className="bg-[#090909]/60 border border-white/10 rounded-xl p-6 space-y-3">
-                  <div className="font-mono text-sm text-[#d3a94a] font-bold">{item.step}</div>
+                  <div className="font-mono text-sm text-[#c9ced6] font-bold">{item.step}</div>
                   <h3 className="text-white font-bold text-base">{item.title}</h3>
                   <p className="text-slate-400 text-xs leading-relaxed">{item.desc}</p>
                 </div>
@@ -233,8 +234,8 @@ export default function HireStaffPage() {
         <section id="sectors-section" className="py-16 border-t border-white/5 bg-[#090909]/30">
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Every sector, one agency</span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">Hire staff in any of these sectors</h2>
+              <span className="text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">Every sector, one agency</span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">Hire Staff in Any of These Sectors</h2>
               <p className="text-slate-400 text-sm sm:text-base mt-3">
                 Twenty sectors, all backed by the same consultant-led, compliance-checked process. Whatever your industry, we can staff it.
               </p>
@@ -244,14 +245,14 @@ export default function HireStaffPage() {
               {Object.entries(SECTORS_DATA).map(([sector, roles]) => (
                 <div
                   key={sector}
-                  className={`bg-[#1a1a1a]/80 border rounded-xl p-5 space-y-3 hover:border-[#d3a94a]/30 transition-all ${
-                    CORE_SECTORS.includes(sector) ? "border-[#d3a94a]/30" : "border-white/10"
+                  className={`bg-[#1a1a1a]/80 border rounded-xl p-5 space-y-3 hover:border-[#0A7CFF]/30 transition-all ${
+                    CORE_SECTORS.includes(sector) ? "border-[#0A7CFF]/30" : "border-white/10"
                   }`}
                 >
                   <h3 className="text-white font-extrabold text-sm flex items-center justify-between">
                     <span>{sector}</span>
                     {CORE_SECTORS.includes(sector) && (
-                      <span className="text-[9px] font-mono text-[#d3a94a] bg-[#d3a94a]/10 px-2 py-0.5 rounded font-normal">Core</span>
+                      <span className="text-[9px] font-mono text-[#c9ced6] bg-[#0A7CFF]/10 px-2 py-0.5 rounded font-normal">Core</span>
                     )}
                   </h3>
                   <div className="text-xs text-slate-400 leading-relaxed">
@@ -273,9 +274,9 @@ export default function HireStaffPage() {
           <div className="max-w-4xl mx-auto px-6">
             <div className="bg-white border border-slate-200 rounded-3xl p-6 md:p-10 shadow-2xl">
               <div className="mb-6 border-b border-slate-100 pb-6 text-center">
-                <span className="text-[#d3a94a] text-xs font-mono font-bold tracking-wider uppercase">Find Staff</span>
+                <span className="text-[#c9ced6] text-xs font-mono font-bold tracking-wider uppercase">Find Staff</span>
                 <h2 className="text-2xl md:text-3xl font-extrabold text-[#1e1e1e] mt-1">
-                  Tell us who you need — takes around 15 seconds
+                  Tell Us Who You Need — Takes Around 15 Seconds
                 </h2>
                 <p className="text-sm text-slate-500 mt-2">
                   Fill in your requirements below, no account setup needed.
@@ -291,8 +292,8 @@ export default function HireStaffPage() {
         <section className="py-16 border-t border-white/5 bg-white/5">
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Why Choose Us</span>
-              <h2 className="text-3xl font-extrabold text-white mt-2">Compliance you can hand straight to your ops team</h2>
+              <span className="text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">Why Choose Us</span>
+              <h2 className="text-3xl font-extrabold text-white mt-2">Compliance You Can Hand Straight to Your Ops Team</h2>
             </div>
 
             <div className="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
@@ -305,7 +306,7 @@ export default function HireStaffPage() {
                 "UK Wide Coverage"
               ].map((badge) => (
                 <div key={badge} className="bg-white/5 border border-white/10 rounded-xl px-5 py-3 flex items-center gap-2 text-white font-bold text-sm">
-                  <span className="w-2 h-2 rounded-full bg-[#d3a94a]" />
+                  <span className="w-2 h-2 rounded-full bg-[#0A7CFF]" />
                   <span>{badge}</span>
                 </div>
               ))}
@@ -317,8 +318,8 @@ export default function HireStaffPage() {
         <section className="py-16 border-t border-white/5 bg-[#090909]/30">
           <div className="max-w-4xl mx-auto px-6">
             <div className="text-center mb-12">
-              <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Common Questions</span>
-              <h2 className="text-3xl font-extrabold text-white mt-2">Hiring staff through Recruitment Direct</h2>
+              <span className="text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">Common Questions</span>
+              <h2 className="text-3xl font-extrabold text-white mt-2">Hiring Staff Through Recruitment Direct</h2>
             </div>
 
             <div className="space-y-4">
@@ -328,8 +329,8 @@ export default function HireStaffPage() {
                   className="group border border-white/10 bg-[#090909]/60 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden"
                 >
                   <summary className="flex items-center justify-between cursor-pointer p-5 text-white font-bold text-sm sm:text-base select-none">
-                    <span>{faq.question}</span>
-                    <span className="text-[#d3a94a] text-lg font-mono group-open:rotate-45 transition-transform duration-200">
+                    <span>{titleCase(faq.question)}</span>
+                    <span className="text-[#c9ced6] text-lg font-mono group-open:rotate-45 transition-transform duration-200">
                       +
                     </span>
                   </summary>
@@ -345,13 +346,13 @@ export default function HireStaffPage() {
         {/* Final CTA Section */}
         <section className="py-20 border-t border-white/5 bg-radial-gradient text-center">
           <div className="max-w-4xl mx-auto px-6 space-y-6">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Ready to hire?</h2>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Ready to Hire?</h2>
             <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
               Search a role, browse by sector, or send your requirement straight through — whichever's quickest for you.
             </p>
             <button
               onClick={scrollToForm}
-              className="px-8 py-4 bg-[#d3a94a] text-slate-900 font-extrabold rounded-xl shadow-xl hover:bg-[#e6bb5c] transition-all transform hover:-translate-y-0.5 text-sm tracking-wide"
+              className="px-8 py-4 bg-[#0A7CFF] text-slate-900 font-extrabold rounded-xl shadow-xl hover:bg-[#0A7CFF] transition-all transform hover:-translate-y-0.5 text-sm tracking-wide"
             >
               Find Staff Now
             </button>

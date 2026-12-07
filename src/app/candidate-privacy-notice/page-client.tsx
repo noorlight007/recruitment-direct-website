@@ -83,7 +83,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 2. Who this notice applies to */}
           <section className="cpn-section">
-            <h2 className={H2}>2. Who this notice applies to</h2>
+            <h2 className={H2}>2. Who This Notice Applies To</h2>
             <div className={BODY}>
               <Bullets
                 items={[
@@ -98,7 +98,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 3. Information we collect */}
           <section className="cpn-section">
-            <h2 className={H2}>3. Information we collect</h2>
+            <h2 className={H2}>3. Information We Collect</h2>
             <div className={BODY}>
               <Bullets
                 columns
@@ -118,7 +118,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 4. How we use your information */}
           <section className="cpn-section">
-            <h2 className={H2}>4. How we use your information</h2>
+            <h2 className={H2}>4. How We Use Your Information</h2>
             <div className={BODY}>
               <Bullets
                 items={[
@@ -135,7 +135,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 5. technology-assisted recruitment */}
           <section className="cpn-section">
-            <h2 className={H2}>5. technology-assisted recruitment</h2>
+            <h2 className={H2}>5. Technology-Assisted Recruitment</h2>
             <div className={BODY}>
               <p>
                 <strong className="font-semibold text-gray-900">Automated telephone screening:</strong> after you apply, you may receive an automated screening call. The call asks yes/no questions taken from the job advert, starting with right to work. Calls are not recorded, and your answers are saved to your candidate record. If an answer shows a requirement of the role is not met, a consultant checks the outcome before your application is closed. If we cannot reach you after three attempts within 24 hours, your record is marked &ldquo;Screening Call &ndash; No Reply&rdquo; and you remain eligible for future vacancies.
@@ -176,7 +176,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 6. Lawful basis */}
           <section className="cpn-section">
-            <h2 className={H2}>6. Lawful basis</h2>
+            <h2 className={H2}>6. Lawful Basis</h2>
             <div className={BODY}>
               <Bullets
                 items={[
@@ -199,7 +199,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 7. Sharing your information */}
           <section className="cpn-section">
-            <h2 className={H2}>7. Sharing your information</h2>
+            <h2 className={H2}>7. Sharing Your Information</h2>
             <div className={BODY}>
               <p>We share information only where necessary and lawful, with:</p>
               <Bullets
@@ -218,7 +218,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 8. Data security */}
           <section className="cpn-section">
-            <h2 className={H2}>8. Data security</h2>
+            <h2 className={H2}>8. Data Security</h2>
             <div className={BODY}>
               <p>
                 We use technical and organisational measures to protect your information from unauthorised access, loss or misuse. RDUK holds Cyber Essentials certification.
@@ -228,7 +228,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 9. Data retention */}
           <section className="cpn-section">
-            <h2 className={H2}>9. Data retention</h2>
+            <h2 className={H2}>9. Data Retention</h2>
             <div className={BODY}>
               <p>
                 We keep your information only as long as needed for recruitment, legal and business purposes, in line with our{" "}
@@ -242,7 +242,7 @@ export default function CandidatePrivacyNoticePage() {
 
           {/* 10. Your rights */}
           <section className="cpn-section">
-            <h2 className={H2}>10. Your rights</h2>
+            <h2 className={H2}>10. Your Rights</h2>
             <div className={BODY}>
               <p>
                 You have the right to access, correct, delete or restrict your information, to object to processing (including automated processing), to data portability, and to withdraw consent.

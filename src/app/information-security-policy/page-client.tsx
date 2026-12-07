@@ -149,10 +149,10 @@ export default function InformationSecurityPolicyPage() {
             </div>
           </section>
 
-          {/* 5. Technology-Assisted Information Security */}
+          {/* 5. Technology in Information Security */}
           <section className="isp-section">
             <h2 className="text-xl md:text-2xl font-bold font-heading text-black mb-4">
-              5. Technology-Assisted Information Security
+              5. Technology in Information Security
             </h2>
             <div className="space-y-4 text-base md:text-lg text-gray-800 leading-relaxed">
               <p>

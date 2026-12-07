@@ -55,7 +55,7 @@ const STATUS_STYLES: Record<PolicyStatus, { label: string; classes: string }> = 
   },
   draft: {
     label: "In Development",
-    classes: "bg-amber-50 text-amber-700 ring-1 ring-amber-200",
+    classes: "bg-[#E8F7F0] text-[#0B63CE] ring-1 ring-amber-200",
   },
   "action-needed": {
     label: "Available on Request",
@@ -98,7 +98,7 @@ function PolicyCard({ policy, query }: { policy: PolicyItem; query: string }) {
       </p>
 
         {policy.effectiveDate && (
-          <p className="mt-2 text-xs text-slate-400">
+          <p className="mt-2 text-xs text-slate-600">
             Effective {policy.effectiveDate}
           </p>
         )}
@@ -210,7 +210,7 @@ export default function PoliciesHub() {
           Policies &amp; Compliance
         </p>
         <h1 className="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">
-          Everything you need for due diligence, in one place
+          Everything You Need for Due Diligence, in One Place
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-base text-slate-600">
           Every policy, certification and compliance statement covering how
@@ -288,7 +288,7 @@ export default function PoliciesHub() {
                     <span className="font-medium text-slate-900">
                       {highlight(s.title, query)}
                     </span>
-                    <span className="ml-2 text-xs text-slate-400">{s.category}</span>
+                    <span className="ml-2 text-xs text-slate-600">{s.category}</span>
                   </span>
                   <span
                     className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-medium ${STATUS_STYLES[s.status].classes}`}
@@ -351,7 +351,7 @@ export default function PoliciesHub() {
       )}
 
       {query && (
-        <p className="mt-8 text-center text-xs text-slate-400">
+        <p className="mt-8 text-center text-xs text-slate-600">
           {totalResults} result{totalResults === 1 ? "" : "s"} for “{query}”
         </p>
       )}

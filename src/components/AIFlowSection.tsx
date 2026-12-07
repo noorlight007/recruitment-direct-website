@@ -49,9 +49,9 @@ export default function AIFlowSection() {
             <div className="flow-card">
               <div className="step-badge">2</div>
               <div className="icon">☎</div>
-              <h3>Automated Screening Calls</h3>
+              <h3>Applicant Screening Calls</h3>
               <div className="flow-item">
-                <strong>24/7 Automated Screening</strong>
+                <strong>24/7 Applicant Screening</strong>
                 <span>automation calls applicants automatically</span>
               </div>
               <div className="flow-item">
@@ -104,7 +104,7 @@ export default function AIFlowSection() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800 lg:left-auto lg:right-10 lg:top-1/2 lg:-translate-y-1/2 lg:translate-x-0 lg:max-w-[45%] lg:h-auto">
           <DialogHeader className="sr-only">
-            <DialogTitle>Automated Screening Call Demo</DialogTitle>
+            <DialogTitle>Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

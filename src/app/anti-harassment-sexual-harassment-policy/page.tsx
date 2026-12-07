@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/anti-harassment-sexual-harassment-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Anti-Harassment & Sexual Harassment Policy | RDUK",
     description:
       "Recruitment Direct UK Ltd's zero-tolerance approach to harassment and sexual harassment, including the proactive duty under the Worker Protection Act 2023.",

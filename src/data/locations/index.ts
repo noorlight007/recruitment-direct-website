@@ -156,7 +156,7 @@ export const REAL_LOCATIONS: LocationData[] = cities.map((base) => {
 });
 
 // Merge enriched data over base locations
-export const LOCATIONS: LocationData[] = [
+const MERGED: LocationData[] = [
   ...REAL_LOCATIONS.map((base) => {
     const enriched = ENRICHED.find((e) => e.country === base.country && e.slug === base.slug);
     return enriched
@@ -165,3 +165,12 @@ export const LOCATIONS: LocationData[] = [
   }),
   ...ENRICHED.filter((e) => !REAL_LOCATIONS.some((base) => base.country === e.country && base.slug === e.slug)),
 ];
+
+// Only link to neighbouring towns that have their own page. Links to towns
+// without a page would redirect, which wastes crawl budget and link value.
+const PAGE_KEYS = new Set(MERGED.map((l) => `${l.country}/${l.slug}`));
+export const LOCATIONS: LocationData[] = MERGED.map((loc) =>
+  loc.neighbours
+    ? { ...loc, neighbours: loc.neighbours.filter((n) => PAGE_KEYS.has(`${n.country}/${n.slug}`)) }
+    : loc,
+);

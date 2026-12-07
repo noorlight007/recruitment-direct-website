@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/insurance-statement-of-cover",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Insurance & Statement of Cover | Recruitment Direct UK",
     description:
       "Recruitment Direct UK Ltd's Professional Indemnity, Employers' Liability and Public Liability insurance cover, underwritten by Aviva.",

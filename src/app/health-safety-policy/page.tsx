@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/health-safety-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Health & Safety Policy | Recruitment Direct UK",
     description:
       "Recruitment Direct UK Ltd's commitment to employee, worker and client health and safety under the Health and Safety at Work etc. Act 1974.",

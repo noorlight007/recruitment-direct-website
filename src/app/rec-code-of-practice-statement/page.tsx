@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/rec-code-of-practice-statement",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "REC Code of Practice Statement | Recruitment Direct UK",
     description:
       "Recruitment Direct UK Ltd is a Corporate Member of the REC (No. 00207320), committed to the REC Code of Professional Practice.",

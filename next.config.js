@@ -109,7 +109,10 @@ const LEGACY_URL_REDIRECTS = [
   ['/ai-screening-call-statement', '/screening-call-statement'],
   ['/ai-transparency-statement', '/screening-transparency-statement'],
   ['/ai-automated-decision-making-policy', '/automated-decision-making-policy'],
-  ['/ai-verify-cis', '/verify-cis'],
+  ['/ai-verify-cis', '/contact'],
+  ['/verify-cis', '/contact'],
+  ['/verify-supplier', '/contact'],
+  ['/verify-supplier-form', '/contact'],
   ['/ai-volume-hiring', '/volume-hiring'],
   ['/about-us',                                        '/about'],
   ['/contact-us',                                      '/contact'],
@@ -122,8 +125,8 @@ const LEGACY_URL_REDIRECTS = [
   ['/combining-ai-telephone-screening-with-experienced-recruiters-to-deliver-faster-and-more-cost-effective-hiring', '/news'],
   ['/how-to-attract-gen-z-candidates',                 '/news'],
   ['/sustainability-and-policies',                     '/policies-and-compliance'],
-  ['/sustainability-policy',                           '/environmental-carbon-policy'],
-  ['/sustainability',                                  '/environmental-carbon-policy'],
+  ['/sustainability-policy',                           '/environmental-sustainability-policy'],
+  ['/sustainability',                                  '/environmental-sustainability-policy'],
   ['/register-a-vacancy',                              '/hire-now'],
   ['/office-locations',                                '/locations'],
   ['/people-locations',                                '/locations'],
@@ -151,6 +154,17 @@ const nextConfig = {
 
   async headers() {
     return [
+      {
+        // Basic security headers for every page.
+        source: '/:path*',
+        headers: [
+          { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), geolocation=(), payment=(), usb=()' },
+        ],
+      },
       {
         source: '/certificates/:all*(pdf)',
         headers: [

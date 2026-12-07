@@ -83,7 +83,7 @@ export default function ClientsPageClient() {
             {...fadeUp}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6"
           >
-            <Sparkles className="w-4 h-4 text-[#D4AF37]" />
+            <Sparkles className="w-4 h-4 text-[#0A7CFF]" />
             <span className="text-sm font-semibold text-primary">
               UK Employer Staffing
             </span>
@@ -147,7 +147,7 @@ export default function ClientsPageClient() {
                 </div>
                 <Link
                   href={service.link}
-                  className="inline-flex items-center text-sm font-semibold text-[#D4AF37] hover:text-white transition-colors"
+                  className="inline-flex items-center text-sm font-semibold text-[#0A7CFF] hover:text-white transition-colors"
                 >
                   Learn More &rarr;
                 </Link>
@@ -206,7 +206,7 @@ export default function ClientsPageClient() {
           >
             <div className="relative">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
-                Ready to secure talent?
+                Ready to Secure Talent?
               </h2>
               <p className="text-white/70 text-base md:text-lg max-w-2xl mx-auto mb-8">
                 Speak directly with one of our recruitment branches to detail your personnel requirements.

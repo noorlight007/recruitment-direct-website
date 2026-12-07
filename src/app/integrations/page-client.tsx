@@ -46,12 +46,12 @@ export default function IntegrationsPage() {
 
         .integrations-page-content .btn-gold {
           color: #161616 !important;
-          background: linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%) !important;
-          border: 2px solid #f7d98a !important;
+          background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+          border: 2px solid #3EB489 !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.7),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.35),
-            0 8px 18px rgba(184, 134, 11, 0.25) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.35),
+            0 8px 18px rgba(10, 124, 255, 0.25) !important;
           transition: all 0.25s ease !important;
           font-weight: 800 !important;
           font-size: 16px !important;
@@ -77,8 +77,8 @@ export default function IntegrationsPage() {
           filter: brightness(1.15) !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, 0.8),
-            inset 0 -2px 0 rgba(70, 45, 5, 0.4),
-            0 10px 22px rgba(184, 134, 11, 0.38) !important;
+            inset 0 -2px 0 rgba(5, 40, 90, 0.4),
+            0 10px 22px rgba(10, 124, 255, 0.38) !important;
           transform: translateY(-2px) !important;
         }
 
@@ -87,8 +87,8 @@ export default function IntegrationsPage() {
         }
 
         .integrations-page-content .bg-gold-light {
-          background: linear-gradient(135deg, rgba(246, 215, 125, 0.08) 0%, rgba(200, 149, 40, 0.04) 100%);
-          border: 1px solid rgba(200, 149, 40, 0.15);
+          background: linear-gradient(135deg, rgba(62, 180, 137, 0.08) 0%, rgba(10, 124, 255, 0.04) 100%);
+          border: 1px solid rgba(10, 124, 255, 0.15);
         }
 
         .integrations-page-content .bg-gray-soft {
@@ -150,7 +150,7 @@ export default function IntegrationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Our connected workflow supports:
+                  Our Connected Workflow Supports:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -188,7 +188,7 @@ export default function IntegrationsPage() {
                 className="order-2 md:order-1 bg-white p-8 rounded-2xl border border-gray-100 shadow-sm"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Hire Now supports:
+                  Hire Now Supports:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -221,8 +221,8 @@ export default function IntegrationsPage() {
                 viewport={{ once: true }}
                 className="order-1 md:order-2"
               >
-                <div className="w-12 h-12 rounded-xl bg-[#c89528]/10 flex items-center justify-center mb-6">
-                  <Zap className="w-6 h-6 text-[#8a6417]" />
+                <div className="w-12 h-12 rounded-xl bg-[#0A7CFF]/10 flex items-center justify-center mb-6">
+                  <Zap className="w-6 h-6 text-[#0B63CE]" />
                 </div>
                 <h2 className="text-3xl font-bold font-heading mb-4 text-[#121212]">
                   Hire Now Integration
@@ -266,7 +266,7 @@ export default function IntegrationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Automated Applicant Matching supports:
+                  Automated Applicant Matching Supports:
                 </h3>
                 <ul className="space-y-3 mb-4">
                   {[
@@ -304,7 +304,7 @@ export default function IntegrationsPage() {
                 className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  CRM integration supports:
+                  CRM Integration Supports:
                 </h3>
                 <ul className="space-y-3 mb-4">
                   {[
@@ -386,11 +386,11 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation Verify Supplier Integration
+                    Verify Supplier Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported supplier verification workflows to help organise supplier information and support review.
-                    automation Verify Supplier integration is designed to improve visibility, reduce manual administration and help supplier information be checked in a more structured way.
+                    The Verify Supplier integration is designed to improve visibility, reduce manual administration and help supplier information be checked in a more structured way.
                   </p>
                 </div>
                 <div className="border-t border-gray-200 pt-4 mt-2">
@@ -408,7 +408,7 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation GDPR Compliance Integration
+                    GDPR Compliance Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported GDPR compliance workflows to help organise applicant, client and recruitment information within the process.
@@ -430,7 +430,7 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation AWR Compliance Integration
+                    AWR Compliance Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported AWR compliance workflows to help organise relevant assignment and worker information.
@@ -452,7 +452,7 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation Document Checking Integration
+                    Document Checking Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported document checking to help organise and review applicant documents more efficiently.
@@ -545,7 +545,7 @@ export default function IntegrationsPage() {
           </div>
         </section>
 
-        {/* Consultant-Led, Technology-Assisted */}
+        {/* Consultant-Led Recruitment */}
         <section className="py-20 bg-gold-light border-y border-gray-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
@@ -553,13 +553,13 @@ export default function IntegrationsPage() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
             >
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#f6d77d]/20 border border-[#c89528]/30 mb-6">
-                <Zap className="w-4 h-4 text-[#8a6417]" />
-                <span className="text-sm font-bold uppercase tracking-wider text-[#8a6417]">Human Checks</span>
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#3EB489]/20 border border-[#0A7CFF]/30 mb-6">
+                <Zap className="w-4 h-4 text-[#0B63CE]" />
+                <span className="text-sm font-bold uppercase tracking-wider text-[#555555]">Human Checks</span>
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
-                Consultant-Led, Technology-Assisted
+                Consultant-Led Recruitment
               </h2>
               
               <div className="space-y-6 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
@@ -567,7 +567,7 @@ export default function IntegrationsPage() {
                   Our integrations are designed to support the consultant team, not replace it.
                 </p>
                 <p>
-                  automation helps speed up matching, communication, screening, document collection, compliance organisation and CRM updates, while consultants remain responsible for reviewing applicants, checking suitability, confirming compliance and managing client relationships.
+                  Automation helps speed up matching, communication, screening, document collection, compliance organisation and CRM updates, while consultants remain responsible for reviewing applicants, checking suitability, confirming compliance and managing client relationships.
                 </p>
                 <p>
                   This gives clients the benefit of faster technology while keeping recruitment decisions in experienced hands.

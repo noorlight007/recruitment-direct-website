@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/awr-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Agency Workers Regulations (AWR) Policy | Recruitment Direct UK",
     description: "Recruitment Direct UK's policy on the Agency Workers Regulations 2010 ensuring fair pay, rights, and equal treatment.",
     url: "https://rd1.co.uk/awr-policy",

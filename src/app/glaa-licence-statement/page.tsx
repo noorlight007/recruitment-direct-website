@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/glaa-licence-statement",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "GLAA Licence Statement | Recruitment Direct UK",
     description:
       "A statement on the applicability of GLAA licensing to Recruitment Direct UK Ltd's recruitment activities.",

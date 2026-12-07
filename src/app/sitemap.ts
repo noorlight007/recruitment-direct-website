@@ -29,7 +29,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/applicant-screening",
     "/screening-call-statement",
     "/screening-transparency-statement",
-    "/verify-cis",
     "/volume-hiring",
     "/anti-bribery-corruption-policy",
     "/anti-harassment-sexual-harassment-policy",
@@ -101,7 +100,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/terms-of-use",
     "/tupe-policy",
     "/umbrella-company-policy",
-    "/verify-supplier",
     "/whistleblowing-policy",
     "/why-choose-us",
     "/working-time-regulations-policy"

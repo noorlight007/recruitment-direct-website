@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/tupe-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "TUPE Policy | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd manages the transfer of workers under TUPE when taking over or exiting a staffing contract.",

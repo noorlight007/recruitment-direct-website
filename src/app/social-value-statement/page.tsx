@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/social-value-statement",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Social Value Statement | Recruitment Direct UK",
     description:
       "How Recruitment Direct UK Ltd delivers social value through local employment, inclusive recruitment and community-focused client work.",

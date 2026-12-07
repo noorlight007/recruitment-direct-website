@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/talent-acquisition-consultancy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     type: "website",
     title: "Talent Acquisition Consultancy | Recruitment Direct UK",
     description:
@@ -165,7 +166,7 @@ export default function TalentAcquisitionConsultancyPage() {
 
           {/* Hero Section */}
           <section className="py-7 md:py-8">
-            <span className="inline-block font-heading font-bold text-xs tracking-[0.06em] uppercase text-[#121212] bg-[#faf3e2] border border-[#c89528] px-3.5 py-1.5 rounded-full mb-4">
+            <span className="inline-block font-heading font-bold text-xs tracking-[0.06em] uppercase text-[#121212] bg-[#faf3e2] border border-[#0A7CFF] px-3.5 py-1.5 rounded-full mb-4">
               Talent Acquisition Consultancy
             </span>
             <h1 className="font-heading font-extrabold text-[28px] sm:text-[34px] md:text-[42px] leading-[1.2] text-[#121212] mb-4">
@@ -185,16 +186,16 @@ export default function TalentAcquisitionConsultancyPage() {
             <div className="flex flex-wrap gap-3.5 mb-11">
               <Link
                 href="/hire-now"
-                className="inline-block px-6 py-3.5 rounded-lg font-heading font-extrabold text-[14.5px] uppercase tracking-[0.02em] text-[#161616] bg-gradient-to-r from-[#8a6417] via-[#f6d77d] to-[#6f4b10] border-2 border-[#f7d98a] shadow-sm hover:brightness-105 transition-all"
+                className="inline-block px-6 py-3.5 rounded-lg font-heading font-extrabold text-[14.5px] uppercase tracking-[0.02em] text-[#161616] bg-gradient-to-r from-[#0B63CE] via-[#3EB489] to-[#0B63CE] border-2 border-[#3EB489] shadow-sm hover:brightness-105 transition-all"
                 style={{
-                  background: "linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%)",
+                  background: "linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%)",
                 }}
               >
                 Discuss a Consultancy Engagement
               </Link>
               <Link
                 href="/accreditations"
-                className="inline-block px-6 py-3.5 rounded-lg font-heading font-extrabold text-[14.5px] uppercase tracking-[0.02em] text-[#121212] bg-white border-2 border-[#c89528] hover:bg-[#faf3e2] transition-colors"
+                className="inline-block px-6 py-3.5 rounded-lg font-heading font-extrabold text-[14.5px] uppercase tracking-[0.02em] text-[#121212] bg-white border-2 border-[#0A7CFF] hover:bg-[#faf3e2] transition-colors"
               >
                 See Our Accreditations
               </Link>
@@ -204,7 +205,7 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* What this covers */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              What this covers
+              What This Covers
             </h2>
             <p className="max-w-[760px] leading-relaxed mb-4">
               If your organisation needs recruitment expertise for a defined period, such as a hiring surge, a restructure, a new site opening, or a gap while you recruit internally, without signing up to a full outsourced HR function, this is built for that. You get direct, experienced talent acquisition support charged for the time used, not a percentage placement fee and not a long term managed service contract.
@@ -266,7 +267,7 @@ export default function TalentAcquisitionConsultancyPage() {
             </div>
             <p className="mt-5 text-[#767676] text-[14.5px]">
               Exact terms are confirmed at quote stage against the scope of work.{" "}
-              <Link href="/hire-now" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
+              <Link href="/hire-now" className="text-[#121212] underline decoration-[#0A7CFF] underline-offset-2 hover:text-[#0A7CFF]">
                 Get in touch
               </Link>{" "}
               to discuss what you need.
@@ -275,9 +276,9 @@ export default function TalentAcquisitionConsultancyPage() {
 
           {/* What this isn't */}
           <section className="py-10 border-t border-[#e7e5df]">
-            <div className="bg-[#f7f4ee] border-l-4 border-[#c89528] p-5 md:p-6 rounded-r-[10px] max-w-[760px]">
+            <div className="bg-[#f7f4ee] border-l-4 border-[#0A7CFF] p-5 md:p-6 rounded-r-[10px] max-w-[760px]">
               <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-2">
-                What this isn&apos;t
+                What This Isn&apos;t
               </h2>
               <p className="m-0 text-[#444444] leading-relaxed">
                 This is talent acquisition consultancy, not full HR outsourcing. Our consultants handle sourcing, screening, shortlisting, benchmarking and hiring process support, not employee relations, disciplinary or grievance casework, payroll, or ownership of your HR policies. If you need those, this isn&apos;t the right service to ask for. If you need hiring done well and flexibly, it is.
@@ -288,15 +289,15 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* Who this is for */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              Who this is for
+              Who This Is For
             </h2>
             <p className="max-w-[760px] leading-relaxed">
               Large and mid sized organisations UK wide: corporate HR and talent acquisition teams, universities and colleges, public sector bodies procuring through a framework, and businesses running a hiring project that doesn&apos;t justify a full RPO contract. If you need a benchmarked, accredited supplier rather than an unverified new relationship, this is where that sits. Explore support by{" "}
-              <Link href="/sectors" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
+              <Link href="/sectors" className="text-[#121212] underline decoration-[#0A7CFF] underline-offset-2 hover:text-[#0A7CFF]">
                 sector
               </Link>{" "}
               or find your nearest{" "}
-              <Link href="/locations" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
+              <Link href="/locations" className="text-[#121212] underline decoration-[#0A7CFF] underline-offset-2 hover:text-[#0A7CFF]">
                 local coverage
               </Link>{" "}
               if you would rather start with a standard staffing enquiry instead.
@@ -306,19 +307,19 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* Accredited and compliant */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              Accredited and compliant
+              Accredited and Compliant
             </h2>
             <p className="max-w-[760px] leading-relaxed">
               Recruitment Direct UK holds REC Corporate Membership, ISO 9001:2015 certification, Constructionline Gold and Cyber Essentials accreditation. These are independent points of assurance that our compliance and quality standards have already been through external scrutiny before you engage us. See the full detail on our{" "}
-              <Link href="/accreditations" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
+              <Link href="/accreditations" className="text-[#121212] underline decoration-[#0A7CFF] underline-offset-2 hover:text-[#0A7CFF]">
                 accreditations
               </Link>{" "}
               and{" "}
-              <Link href="/security" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
+              <Link href="/security" className="text-[#121212] underline decoration-[#0A7CFF] underline-offset-2 hover:text-[#0A7CFF]">
                 security
               </Link>{" "}
               pages, and our published{" "}
-              <Link href="/policies-and-compliance" className="text-[#121212] underline decoration-[#c89528] underline-offset-2 hover:text-[#c89528]">
+              <Link href="/policies-and-compliance" className="text-[#121212] underline decoration-[#0A7CFF] underline-offset-2 hover:text-[#0A7CFF]">
                 policies and compliance hub
               </Link>
               .
@@ -345,15 +346,15 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* Frequently asked questions */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              Frequently asked questions
+              Frequently Asked Questions
             </h2>
 
             <div className="divide-y divide-[#e7e5df]">
               <details open className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>What is talent acquisition consultancy?</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Talent acquisition consultancy is hands on recruitment support such as sourcing, screening, shortlisting and hiring process advice, provided by an external specialist on a paid for time basis rather than a percentage placement fee or a full outsourced HR contract.
@@ -363,8 +364,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>How is Recruitment Direct UK&apos;s talent acquisition consultancy billed?</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   It&apos;s billed hourly, half day or full day depending on the scope of the work, with exact terms confirmed at quote stage.
@@ -374,8 +375,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Does this include full HR outsourcing?</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   No. It covers talent acquisition only, including sourcing, screening and hiring support. It does not include employee relations, payroll, disciplinary or grievance handling, or HR policy management.
@@ -385,8 +386,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Is Recruitment Direct UK accredited?</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Yes. Recruitment Direct UK holds REC Corporate Membership, ISO 9001:2015 certification, Constructionline Gold and Cyber Essentials accreditation.
@@ -396,8 +397,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Is this service available UK wide?</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Yes. Recruitment Direct UK&apos;s talent acquisition consultancy is available to organisations across the UK and is not limited to any one region.
@@ -407,8 +408,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Who is talent acquisition consultancy for?</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#c89528] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Organisations that need experienced recruitment support for a defined period or project, such as a hiring surge, a restructure or a benchmarking exercise, without committing to a full RPO or HR outsourcing contract.
@@ -448,7 +449,7 @@ export default function TalentAcquisitionConsultancyPage() {
                 WebkitTextFillColor: "#ffffff",
               }}
             >
-              Talk to us about a consultancy engagement
+              Talk to Us About a Consultancy Engagement
             </h2>
             <p
               className="cta-sub max-w-[560px] mx-auto mb-6 text-sm sm:text-base leading-relaxed !text-[#cfcfcb]"
@@ -463,8 +464,8 @@ export default function TalentAcquisitionConsultancyPage() {
               href="/hire-now"
               className="cta-btn inline-block px-7 py-3.5 rounded-lg font-heading font-extrabold text-[14.5px] uppercase tracking-[0.02em] shadow-md hover:brightness-110 transition-all !text-[#161616]"
               style={{
-                background: "linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%)",
-                border: "2px solid #f7d98a",
+                background: "linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%)",
+                border: "2px solid #3EB489",
                 color: "#161616",
                 WebkitTextFillColor: "#161616",
               }}
@@ -476,31 +477,31 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* Related Links */}
           <p className="text-[14.5px] text-[#767676] max-w-[760px]">
             Related:{" "}
-            <Link href="/clients" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/clients" className="text-[#121212] hover:text-[#0A7CFF]">
               Client Staffing Services
             </Link>{" "}
             &middot;{" "}
-            <Link href="/find-staff" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/find-staff" className="text-[#121212] hover:text-[#0A7CFF]">
               Find Staff
             </Link>{" "}
             &middot;{" "}
-            <Link href="/applicant-screening" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/applicant-screening" className="text-[#121212] hover:text-[#0A7CFF]">
               Screening Technology
             </Link>{" "}
             &middot;{" "}
-            <Link href="/sectors" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/sectors" className="text-[#121212] hover:text-[#0A7CFF]">
               Sectors We Support
             </Link>{" "}
             &middot;{" "}
-            <Link href="/locations" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/locations" className="text-[#121212] hover:text-[#0A7CFF]">
               UK Locations
             </Link>{" "}
             &middot;{" "}
-            <Link href="/accreditations" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/accreditations" className="text-[#121212] hover:text-[#0A7CFF]">
               Accreditations
             </Link>{" "}
             &middot;{" "}
-            <Link href="/contact" className="text-[#121212] hover:text-[#c89528]">
+            <Link href="/contact" className="text-[#121212] hover:text-[#0A7CFF]">
               Contact
             </Link>
           </p>

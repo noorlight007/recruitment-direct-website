@@ -45,7 +45,11 @@ export function localEmployerContent(loc: LocationData) {
   const detail = district && district.toLowerCase() !== loc.name.toLowerCase()
     ? ` as well as ${district}`
     : '';
-  const description = `Hire temporary, contract or permanent staff in ${loc.name}${detail}. Speak to RD1 about ${focus} recruitment.`;
+  const withDetail = `Hire temporary, contract or permanent staff in ${loc.name}${detail}. Speak to RD1 about ${focus} recruitment.`;
+  // Search results cut descriptions at about 160 characters.
+  const description = withDetail.length > 160
+    ? `Hire temporary, contract or permanent staff in ${loc.name}. Speak to RD1 about ${focus} recruitment.`
+    : withDetail;
 
   const questions: Faq[] = [{
     question: `What should I include when booking staff in ${loc.name}?`,

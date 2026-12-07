@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/subject-access-request-procedure",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Subject Access Request Procedure | Recruitment Direct UK",
     description:
       "How to make a Subject Access Request to Recruitment Direct UK Ltd and how we respond, in line with UK GDPR.",

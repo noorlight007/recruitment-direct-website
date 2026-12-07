@@ -7,11 +7,12 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ArrowRight, CheckCircle2, Star, Shield, Utensils } from "lucide-react";
+import { titleCase } from "@/lib/titleCase";
 
 // Helper component for standard checklist items
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
   <li className="text-slate-600 text-[16.5px] mb-2.5 relative pl-7 leading-[1.6] list-none">
-    <span className="absolute left-0 text-[#C99A1F] font-black text-lg">✓</span>
+    <span className="absolute left-0 text-[#c9ced6] font-black text-lg">✓</span>
     {children}
   </li>
 );
@@ -46,11 +47,11 @@ export default function HospitalityAgencyPage() {
     },
     {
       question: "How does Hire Now work?",
-      answer: "Submit your staffing request online 24/7. automation screens our database to identify suitable candidates, and our recruitment team reviews and verifies the shortlist before introducing them."
+      answer: "Submit your staffing request online 24/7. We search our database to identify suitable candidates, and our recruitment team reviews and verifies the shortlist before introducing them."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has provided flexible and reliable staffing. We combine automation technology with comprehensive human verification to supply skilled hospitality personnel quickly."
+      answer: "Since 2006, Recruitment Direct UK Ltd has provided flexible and reliable staffing. We combine a well-maintained candidate database with thorough consultant checks to supply skilled hospitality personnel quickly."
     }
   ];
 
@@ -67,12 +68,13 @@ export default function HospitalityAgencyPage() {
           <div className="lg:col-span-8">
             {/* Hero Section */}
             <section className="mb-6">
-              <span className="inline-block mb-3 px-3 py-1 bg-amber-50 text-[#C99A1F] border border-amber-200/50 rounded-full text-xs font-semibold uppercase tracking-wider">
+              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#c9ced6] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
                 Reliable Hospitality Staffing Since 2006
               </span>
 
               <h1 className="text-black text-[38px] md:text-[54px] font-extrabold leading-[1.15] tracking-[-0.02em] mb-4">
-                Hospitality Recruitment Agency UK | Temporary & Permanent Catering Staff
+                Hospitality Recruitment Agency UK
+                <span className="block mt-3 text-[22px] md:text-[28px] font-bold text-[#555555] tracking-normal">Temporary & Permanent Catering Staff</span>
               </h1>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
@@ -84,7 +86,7 @@ export default function HospitalityAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you need a single chef cover for a weekend shift or an entire bar and waiting team for a corporate event, we combine automation database searching with consultant verification to match candidates quickly.
+                Whether you need a single chef cover for a weekend shift or an entire bar and waiting team for a corporate event, we combine our candidate database with consultant checks to match candidates quickly.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
@@ -128,7 +130,7 @@ export default function HospitalityAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                Our automation recruitment software operates 24/7, tracking candidate availability and matching their certificates with shift demands. This allows our consultants to cover unexpected chef shortages or build event teams rapidly.
+                We keep track of candidate availability and certificates, so we can match the right people to each shift. This allows our consultants to cover unexpected chef shortages or build event teams rapidly.
               </p>
             </section>
 
@@ -323,13 +325,14 @@ export default function HospitalityAgencyPage() {
                     >
                       <button
                         onClick={() => toggleFaq(index)}
-                        className="w-full flex justify-between items-center text-left py-2 group focus:outline-none !bg-gradient-to-r from-black/80 to-[#3c3c3c]"
+                        className="rd-faq-toggle group"
+                        aria-expanded={isOpen}
                       >
-                        <span className="font-bold text-white text-[17px] group-hover:text-[#ffffff]/80 transition-colors">
-                          {faq.question}
+                        <span className="font-bold text-[#121212] text-[17px] leading-snug">
+                          {titleCase(faq.question)}
                         </span>
                         <ChevronDown
-                          className={`w-5 h-5 text-white transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
+                          className={`w-5 h-5 flex-shrink-0 text-[#0B63CE] transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
                             }`}
                         />
                       </button>
@@ -356,12 +359,12 @@ export default function HospitalityAgencyPage() {
           </div>
 
           {/* Sidebar */}
-          <div className="lg:col-span-4 space-y-8">
+          <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-28 lg:self-start">
             <div className="bg-gradient-to-r from-black/80 to-[#3c3c3c] text-white p-6 rounded-2xl shadow-md border border-slate-200 mt-0 lg:mt-6">
-              <Utensils className="text-[#F7D774] w-10 h-10 mb-4" />
+              <Utensils className="text-[#3EB489] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Catering Staff?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. automation screens our database to match qualified chefs, servers, and kitchen porters in minutes.
+                Submit staffing requests 24/7 and a consultant will come back to you with qualified chefs, servers, and kitchen porters.
               </p>
               <div className="flex justify-center">
                 <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>
@@ -374,15 +377,15 @@ export default function HospitalityAgencyPage() {
               <h3 className="text-slate-800 text-lg font-bold mb-4">Why Choose RD?</h3>
               <div className="space-y-4">
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Consultant reviewed, verified candidates</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Strict qualification & hygiene checks</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Supplying UK venues since 2006</span>
                 </div>
               </div>
@@ -392,13 +395,13 @@ export default function HospitalityAgencyPage() {
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
               <h3 className="text-slate-800 text-lg font-bold mb-4">Related Sector Agencies</h3>
               <div className="space-y-3 text-sm">
-                <Link href="/healthcare-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/healthcare-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Healthcare Recruitment
                 </Link>
-                <Link href="/construction-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/construction-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Construction Recruitment
                 </Link>
-                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Engineering Recruitment
                 </Link>
               </div>

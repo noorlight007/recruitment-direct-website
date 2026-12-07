@@ -35,7 +35,7 @@ export default function ContactPage() {
             <h1 className="text-[32px] md:text-[52px] font-bold text-white mb-[10px]">
               Speak to Our Team
             </h1>
-            <p className="text-lg text-gray-400">
+            <p className="text-lg text-gray-300">
               Call us or send a quick enquiry — we’ll respond fast
             </p>
           </motion.div>
@@ -54,7 +54,7 @@ export default function ContactPage() {
 
                 <div className="space-y-[22px]">
                   <div className="flex flex-col">
-                    <strong className="text-[12px] uppercase tracking-[0.08em] font-[700] text-gray-500 mb-1.5">
+                    <strong className="text-[12px] uppercase tracking-[0.08em] font-[700] text-gray-400 mb-1.5">
                       Call
                     </strong>
                     <a
@@ -72,7 +72,7 @@ export default function ContactPage() {
                   </div>
 
                   <div className="flex flex-col border-t border-white/10 pt-4">
-                    <strong className="text-[12px] uppercase tracking-[0.08em] font-[700] text-gray-500 mb-1.5">
+                    <strong className="text-[12px] uppercase tracking-[0.08em] font-[700] text-gray-400 mb-1.5">
                       Email
                     </strong>
                     <a
@@ -84,7 +84,7 @@ export default function ContactPage() {
                   </div>
 
                   <div className="flex flex-col border-t border-white/10 pt-4">
-                    <strong className="text-[12px] uppercase tracking-[0.08em] font-[700] text-gray-500 mb-1.5">
+                    <strong className="text-[12px] uppercase tracking-[0.08em] font-[700] text-gray-400 mb-1.5">
                       Location
                     </strong>
                     <span className="text-white font-semibold text-lg leading-tight">
@@ -130,6 +130,7 @@ export default function ContactPage() {
                     src="https://www.google.com/maps?q=Herkimer%20House%20Mill%20Road%20Industrial%20Estate%20Linlithgow%20EH49%207SF&output=embed"
                     className="w-full h-[300px] border-0"
                     loading="lazy"
+                    title="Map showing the Recruitment Direct UK office in Linlithgow"
                   ></iframe>
                 </div>
               </motion.div>

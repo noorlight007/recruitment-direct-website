@@ -86,7 +86,7 @@ export default function GeneralSection() {
 
                   <div className="flow-card">
                       {/* <span>02</span> */}
-                      <h3>automation CALLS</h3>
+                      <h3>Automation CALLS</h3>
                       <p>Applicants contacted instantly.</p>
                   </div>
 
@@ -270,7 +270,7 @@ export default function GeneralSection() {
       }
 
       .gold{
-          color:#d8a126;
+          color:#0A7CFF;
       }
 
       .hero-points{
@@ -287,7 +287,7 @@ export default function GeneralSection() {
 
       .hero-points li::before{
           content:"✓";
-          color:#d8a126;
+          color:#0A7CFF;
           margin-right:12px;
       }
 
@@ -305,7 +305,7 @@ export default function GeneralSection() {
       }
 
       .btn-gold{
-          background:#d8a126;
+          background:#0A7CFF;
           color:#ffffff;
           padding:20px 42px;
           border-radius:10px;
@@ -315,7 +315,7 @@ export default function GeneralSection() {
       }
 
       .btn-outline{
-          border:2px solid #d8a126;
+          border:2px solid #0A7CFF;
           color:#1b1b1b;
           padding:20px 42px;
           border-radius:10px;
@@ -356,7 +356,7 @@ export default function GeneralSection() {
           left:45px;
           z-index:2;
           color:#ffffff;
-          border-left:3px solid #d8a126;
+          border-left:3px solid #0A7CFF;
           padding-left:16px;
       }
 
@@ -366,7 +366,7 @@ export default function GeneralSection() {
       }
 
       .hero-overlay span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:20px;
           font-weight:700;
       }
@@ -417,7 +417,7 @@ export default function GeneralSection() {
       }
 
       .flow-card span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:44px;
           font-weight:800;
       }
@@ -490,7 +490,7 @@ export default function GeneralSection() {
       }
 
       .consultant-info span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:22px;
           font-weight:700;
       }
